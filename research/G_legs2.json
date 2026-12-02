@@ -511,7 +511,7 @@
    "cite": "Plotkin DL et al. (2023) Hip thrust and back squat training elicit similar gluteus muscle hypertrophy and transfer similarly to the deadlift. Frontiers in Physiology 14:1279170.",
    "url": "https://public-pages-files-2025.frontiersin.org/journals/physiology/articles/10.3389/fphys.2023.1279170/text",
    "type": "hypertrophy-MRI",
-   "finding": "9 weeks in untrained adults: hip thrust and back squat produced similar growth of upper/middle/lower gluteus maximus and gluteus medius+minimus, the squat grew quadriceps and adductors more, and hamstrings showed little to no growth."
+   "finding": "9 weeks in untrained adults: hip thrust and back squat produced similar growth of upper/middle/lower gluteus maximus; gluteus medius+minimus and hamstrings showed little to no growth in either group, while the squat grew quadriceps and adductors more."
   },
   {
    "id": "s3",
@@ -616,7 +616,7 @@
    "cite": "Van Gelder LH et al. (2015) EMG analysis and sagittal plane kinematics of the two-handed and single-handed kettlebell swing: a descriptive study. International Journal of Sports Physical Therapy 10(6):811-826.",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4637916",
    "type": "EMG",
-   "finding": "During kettlebell swings, biceps femoris averaged ~79% MVIC, gluteus maximus ~75% and gluteus medius ~55%; erector spinae was not measured."
+   "finding": "During kettlebell swings, average peak EMG was ~79% MVIC for biceps femoris, ~75% for gluteus maximus and ~55% for gluteus medius (large between-subject variability); erector spinae was not measured."
   },
   {
    "id": "s18",
@@ -627,7 +627,7 @@
   },
   {
    "id": "s19",
-   "cite": "Kassiano W et al. (2023) Greater gastrocnemius muscle hypertrophy after partial range of motion training performed at long muscle lengths. Journal of Strength and Conditioning Research.",
+   "cite": "Kassiano W et al. (2023) Greater gastrocnemius muscle hypertrophy after partial range of motion training performed at long muscle lengths. Journal of Strength and Conditioning Research 37(9):1746-1753.",
    "url": "https://read.qxmd.com/read/37015016/greater-gastrocnemius-muscle-hypertrophy-after-partial-range-of-motion-training-performed-at-long-muscle-lengths",
    "type": "hypertrophy-US",
    "finding": "Calf raises in the stretched (initial) half of the ROM grew medial gastrocnemius ~15% vs ~7% full ROM and ~3% final ROM."
