@@ -563,7 +563,7 @@
    "cite": "Signorile JF et al. (2002) A comparative electromyographical investigation of muscle utilization patterns using various hand positions during the lat pull-down. Journal of Strength and Conditioning Research.",
    "url": "https://paulogentil.com/pdf/TREINO%20DE%20FORC%CC%A7A/Treinamento%20com%20pesos/S60.pdf",
    "type": "EMG",
-   "finding": "Wide-grip anterior pulldown produced the highest latissimus activity vs close (V-bar), supinated and behind-neck grips; close grip produced the most pectoralis major activity."
+   "finding": "Wide-grip anterior pulldown produced the highest latissimus activity vs close, supinated and behind-neck grips; pectoralis major activity was lowest with the behind-neck grip (close, supinated and wide-front similar)."
   },
   {
    "id": "s6",
@@ -623,16 +623,16 @@
   },
   {
    "cite": "Ekstrom RA, Donatelli RA, Soderberg GL. (2003) Surface electromyographic analysis of exercises for the trapezius and serratus anterior muscles. Journal of Orthopaedic & Sports Physical Therapy 33(5):247-258.",
-   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:12774999&resultType=core&format=json",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12774999/",
    "type": "EMG",
    "finding": "Of 10 exercises in 30 healthy subjects, the shoulder shrug produced the highest upper trapezius activity, whereas middle and lower trapezius were most active in prone horizontal extension / prone overhead raise, not in the shrug (abstract only read).",
    "id": "s14"
   },
   {
    "cite": "Pizzari T, Wickham J, Balster S, Ganderton C, Watson L. (2014) Modifying a shrug exercise can facilitate the upward rotator muscles of the scapula. Clinical Biomechanics 29(2):201-205.",
-   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24342452&resultType=core&format=json",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24342452/",
    "type": "EMG",
-   "finding": "A shrug performed at 30° shoulder abduction ('upward rotation shrug') produced significantly higher upper and lower trapezius activity than a standard shrug with arms at the sides (light-load rehab setting; abstract only read).",
+   "finding": "A shrug performed at 30° shoulder abduction ('upward rotation shrug') produced significantly higher upper and lower trapezius activity than a standard shrug with arms at the sides, in healthy and unstable-shoulder participants (rehab-oriented EMG study; abstract only read).",
    "id": "s15"
   },
   {
@@ -658,8 +658,8 @@
   },
   {
    "cite": "Szymanski DJ, Szymanski JM, Molloy JM, Pascoe DD. (2004) Effect of 12 weeks of wrist and forearm training on high school baseball players. Journal of Strength and Conditioning Research 18(3):432-440.",
-   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:15320673&resultType=core&format=json",
-   "type": "review",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15320673/",
+   "type": "strength-RCT (new type; not review)",
    "finding": "Adding wrist/forearm training to a general program gave greater gains in 10RM wrist flexion and extension and other forearm strength measures (not grip) over 12 weeks; muscle size was not measured (abstract only read; type is strength-RCT, not hypertrophy).",
    "id": "s19"
   },
@@ -673,8 +673,8 @@
   {
    "cite": "Kholinne E, Zulkarnain RF, Sun YC, Lim S, Chun JM, Jeon IH. (2018) The different role of each head of the triceps brachii muscle in elbow extension. Acta Orthopaedica et Traumatologica Turcica 52(3):201-205.",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6136322",
-   "type": "biomech",
-   "finding": "Describes the long head as the only bi-articular (shoulder-crossing) triceps head and shows its length changes with shoulder elevation; it does not test shoulder extension directly.",
+   "type": "EMG",
+   "finding": "In 10 adults doing elbow extension at five shoulder elevation angles (EMG + OpenSim model), the long head contributed most at 0° shoulder elevation and the medial head at 90-180°; it does not test shoulder extension or training effects.",
    "id": "s21"
   }
  ]

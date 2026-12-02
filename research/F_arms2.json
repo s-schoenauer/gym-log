@@ -111,7 +111,7 @@
       "brachioradialis": 0.5
      },
      "basis": "hypertrophy",
-     "summaryDe": "Durch den nach hinten gestreckten Arm ist der Bizeps-Langkopf gedehnt; Bizeps und Brachialis primär. Wachstumsstudien sind gemischt: bei Frauen eher proximales Wachstum (Stavinski 2025) bzw. kein signifikantes (Zabaleta-Korta 2023); der verwandte Bayesian Curl wuchs gleich wie Scottcurls.",
+     "summaryDe": "Durch den nach hinten gestreckten Arm ist der Bizeps-Langkopf gedehnt; Bizeps und Brachialis primär. Wachstumsstudien sind gemischt: bei Frauen eher proximales Wachstum (Kassiano 2025) bzw. kein signifikantes (Zabaleta-Korta 2023); der verwandte Bayesian Curl wuchs gleich wie Scottcurls.",
      "sourceIds": [
       "s6",
       "s12",
@@ -571,8 +571,8 @@
   },
   {
    "id": "s6",
-   "cite": "Stavinski N et al. (2025) Distinct muscle growth and strength adaptations after preacher and incline biceps curls. International Journal of Sports Medicine.",
-   "url": "https://nutrition-evidence.com/article/530213/distinct-muscle-growth-and-strength-adaptations-after-preacher-and-incline-biceps-curls",
+   "cite": "Kassiano W, et al. (2025) Distinct muscle growth and strength adaptations after preacher and incline biceps curls. International Journal of Sports Medicine.",
+   "url": "https://doi.org/10.1055/a-2517-0509",
    "type": "hypertrophy-US",
    "finding": "Over 8 weeks in women, incline curls grew the proximal elbow flexors more and preacher curls the distal elbow flexors more (muscle thickness)."
   },
@@ -686,7 +686,7 @@
    "cite": "Lehman GJ. (2005) The influence of grip width and forearm pronation/supination on upper-body myoelectric activity during the flat bench press. J Strength Cond Res 19(3):587-591.",
    "url": "https://europepmc.org/abstract/MED/16095407",
    "type": "EMG",
-   "finding": "Narrowing the bench press grip increased triceps EMG; forearm supination did not change this (abstract only read)."
+   "finding": "Narrowing the bench press grip increased triceps EMG (abstract not directly read; supination effects not summarised here)."
   }
  ]
 }

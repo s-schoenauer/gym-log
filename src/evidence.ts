@@ -2414,7 +2414,7 @@ export const EVIDENCE: Record<string, Evidence> = {
      "brachioradialis": 0.5
     },
     "basis": "hypertrophy",
-    "summaryDe": "Durch den nach hinten gestreckten Arm ist der Bizeps-Langkopf gedehnt; Bizeps und Brachialis primär. Wachstumsstudien sind gemischt: bei Frauen eher proximales Wachstum (Stavinski 2025) bzw. kein signifikantes (Zabaleta-Korta 2023); der verwandte Bayesian Curl wuchs gleich wie Scottcurls.",
+    "summaryDe": "Durch den nach hinten gestreckten Arm ist der Bizeps-Langkopf gedehnt; Bizeps und Brachialis primär. Wachstumsstudien sind gemischt: bei Frauen eher proximales Wachstum (Kassiano 2025) bzw. kein signifikantes (Zabaleta-Korta 2023); der verwandte Bayesian Curl wuchs gleich wie Scottcurls.",
     "sourceIds": [
      "F_s6",
      "F_s12",
@@ -3761,8 +3761,8 @@ export const SOURCES: Record<string, Source> = {
   "finding": "Preacher curl training in the initial (elbow-extended) range produced greater biceps CSA gain at the distal site (70% humerus length) than final-range training, with similar mid-belly gains."
  },
  "B_s14": {
-  "cite": "Stavinski N et al. (2025) Distinct muscle growth and strength adaptations after preacher and incline biceps curls. International Journal of Sports Medicine.",
-  "url": "https://nutrition-evidence.com/article/530213/distinct-muscle-growth-and-strength-adaptations-after-preacher-and-incline-biceps-curls",
+  "cite": "Kassiano W, et al. (2025) Distinct muscle growth and strength adaptations after preacher and incline biceps curls. International Journal of Sports Medicine.",
+  "url": "https://doi.org/10.1055/a-2517-0509",
   "type": "hypertrophy-US",
   "finding": "Over 8 weeks in women, incline curls grew the proximal elbow flexors more and preacher curls the distal elbow flexors more (muscle thickness)."
  },
@@ -4046,7 +4046,7 @@ export const SOURCES: Record<string, Source> = {
   "cite": "Campos YAC, Silva SF (2014) Comparison of electromyographic activity during the bench press and barbell pullover exercises. Motriz 20(2):200-205.",
   "url": "https://scielo.br/j/motriz/a/jbfGfJrRsXbfc9BrfXgVSPy/?lang=en",
   "type": "EMG",
-  "finding": "In 12 trained men, pec major activity in the barbell pullover was roughly half that of the bench press, while latissimus and triceps long head activity were slightly higher in the pullover (small effects)."
+  "finding": "In 12 trained men, pectoralis major (clavicular and sternal) activity was higher in the bench press than in the barbell pullover (moderate effects), while latissimus and triceps long head activity were slightly higher in the pullover (small effects)."
  },
  "D_s22": {
   "cite": "Muyor JM, López-Miñarro PÁ, Alacid F (2022) Comparison of Electromyographic Activity during Barbell Pullover and Straight Arm Pulldown Exercises. Applied Sciences 12(21):11138.",
@@ -4118,7 +4118,7 @@ export const SOURCES: Record<string, Source> = {
   "cite": "Signorile JF et al. (2002) A comparative electromyographical investigation of muscle utilization patterns using various hand positions during the lat pull-down. Journal of Strength and Conditioning Research.",
   "url": "https://paulogentil.com/pdf/TREINO%20DE%20FORC%CC%A7A/Treinamento%20com%20pesos/S60.pdf",
   "type": "EMG",
-  "finding": "Wide-grip anterior pulldown produced the highest latissimus activity vs close (V-bar), supinated and behind-neck grips; close grip produced the most pectoralis major activity."
+  "finding": "Wide-grip anterior pulldown produced the highest latissimus activity vs close, supinated and behind-neck grips; pectoralis major activity was lowest with the behind-neck grip (close, supinated and wide-front similar)."
  },
  "E_s6": {
   "cite": "Lehman GJ et al. (2004) Variations in muscle activation levels during traditional latissimus dorsi weight training exercises: an experimental study. Dynamic Medicine.",
@@ -4170,15 +4170,15 @@ export const SOURCES: Record<string, Source> = {
  },
  "E_s14": {
   "cite": "Ekstrom RA, Donatelli RA, Soderberg GL. (2003) Surface electromyographic analysis of exercises for the trapezius and serratus anterior muscles. Journal of Orthopaedic & Sports Physical Therapy 33(5):247-258.",
-  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:12774999&resultType=core&format=json",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12774999/",
   "type": "EMG",
   "finding": "Of 10 exercises in 30 healthy subjects, the shoulder shrug produced the highest upper trapezius activity, whereas middle and lower trapezius were most active in prone horizontal extension / prone overhead raise, not in the shrug (abstract only read)."
  },
  "E_s15": {
   "cite": "Pizzari T, Wickham J, Balster S, Ganderton C, Watson L. (2014) Modifying a shrug exercise can facilitate the upward rotator muscles of the scapula. Clinical Biomechanics 29(2):201-205.",
-  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24342452&resultType=core&format=json",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24342452/",
   "type": "EMG",
-  "finding": "A shrug performed at 30° shoulder abduction ('upward rotation shrug') produced significantly higher upper and lower trapezius activity than a standard shrug with arms at the sides (light-load rehab setting; abstract only read)."
+  "finding": "A shrug performed at 30° shoulder abduction ('upward rotation shrug') produced significantly higher upper and lower trapezius activity than a standard shrug with arms at the sides, in healthy and unstable-shoulder participants (rehab-oriented EMG study; abstract only read)."
  },
  "E_s16": {
   "cite": "Vigotsky AD, Harper EN, Ryan DR, Contreras B. (2015) Effects of load on good morning kinematics and EMG activity. PeerJ 3:e708.",
@@ -4200,8 +4200,8 @@ export const SOURCES: Record<string, Source> = {
  },
  "E_s19": {
   "cite": "Szymanski DJ, Szymanski JM, Molloy JM, Pascoe DD. (2004) Effect of 12 weeks of wrist and forearm training on high school baseball players. Journal of Strength and Conditioning Research 18(3):432-440.",
-  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:15320673&resultType=core&format=json",
-  "type": "review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15320673/",
+  "type": "strength-RCT (new type; not review)",
   "finding": "Adding wrist/forearm training to a general program gave greater gains in 10RM wrist flexion and extension and other forearm strength measures (not grip) over 12 weeks; muscle size was not measured (abstract only read; type is strength-RCT, not hypertrophy)."
  },
  "E_s20": {
@@ -4213,8 +4213,8 @@ export const SOURCES: Record<string, Source> = {
  "E_s21": {
   "cite": "Kholinne E, Zulkarnain RF, Sun YC, Lim S, Chun JM, Jeon IH. (2018) The different role of each head of the triceps brachii muscle in elbow extension. Acta Orthopaedica et Traumatologica Turcica 52(3):201-205.",
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6136322",
-  "type": "biomech",
-  "finding": "Describes the long head as the only bi-articular (shoulder-crossing) triceps head and shows its length changes with shoulder elevation; it does not test shoulder extension directly."
+  "type": "EMG",
+  "finding": "In 10 adults doing elbow extension at five shoulder elevation angles (EMG + OpenSim model), the long head contributed most at 0° shoulder elevation and the medial head at 90-180°; it does not test shoulder extension or training effects."
  },
  "F_s1": {
   "cite": "Maeo S, et al. (2023) Triceps brachii hypertrophy is substantially greater after elbow extension training performed in the overhead versus neutral arm position. European Journal of Sport Science.",
@@ -4247,8 +4247,8 @@ export const SOURCES: Record<string, Source> = {
   "finding": "Preacher curl training in the initial (elbow-extended) range produced greater biceps CSA gain at the distal site (70% humerus length) than final-range training, with similar mid-belly gains."
  },
  "F_s6": {
-  "cite": "Stavinski N et al. (2025) Distinct muscle growth and strength adaptations after preacher and incline biceps curls. International Journal of Sports Medicine.",
-  "url": "https://nutrition-evidence.com/article/530213/distinct-muscle-growth-and-strength-adaptations-after-preacher-and-incline-biceps-curls",
+  "cite": "Kassiano W, et al. (2025) Distinct muscle growth and strength adaptations after preacher and incline biceps curls. International Journal of Sports Medicine.",
+  "url": "https://doi.org/10.1055/a-2517-0509",
   "type": "hypertrophy-US",
   "finding": "Over 8 weeks in women, incline curls grew the proximal elbow flexors more and preacher curls the distal elbow flexors more (muscle thickness)."
  },
@@ -4346,7 +4346,7 @@ export const SOURCES: Record<string, Source> = {
   "cite": "Lehman GJ. (2005) The influence of grip width and forearm pronation/supination on upper-body myoelectric activity during the flat bench press. J Strength Cond Res 19(3):587-591.",
   "url": "https://europepmc.org/abstract/MED/16095407",
   "type": "EMG",
-  "finding": "Narrowing the bench press grip increased triceps EMG; forearm supination did not change this (abstract only read)."
+  "finding": "Narrowing the bench press grip increased triceps EMG (abstract not directly read; supination effects not summarised here)."
  },
  "G_s1": {
   "cite": "Kubo K et al. (2019) Effects of squat training with different depths on lower limb muscle volumes. European Journal of Applied Physiology 119:1933-1942.",
@@ -4358,7 +4358,7 @@ export const SOURCES: Record<string, Source> = {
   "cite": "Plotkin DL et al. (2023) Hip thrust and back squat training elicit similar gluteus muscle hypertrophy and transfer similarly to the deadlift. Frontiers in Physiology 14:1279170.",
   "url": "https://public-pages-files-2025.frontiersin.org/journals/physiology/articles/10.3389/fphys.2023.1279170/text",
   "type": "hypertrophy-MRI",
-  "finding": "9 weeks in untrained adults: hip thrust and back squat produced similar growth of upper/middle/lower gluteus maximus and gluteus medius+minimus, the squat grew quadriceps and adductors more, and hamstrings showed little to no growth."
+  "finding": "9 weeks in untrained adults: hip thrust and back squat produced similar growth of upper/middle/lower gluteus maximus; gluteus medius+minimus and hamstrings showed little to no growth in either group, while the squat grew quadriceps and adductors more."
  },
  "G_s3": {
   "cite": "Barbalho M et al. (2020) Back squat vs. hip thrust resistance-training programs in well-trained women. International Journal of Sports Medicine 41(5):306-310.",
@@ -4448,7 +4448,7 @@ export const SOURCES: Record<string, Source> = {
   "cite": "Van Gelder LH et al. (2015) EMG analysis and sagittal plane kinematics of the two-handed and single-handed kettlebell swing: a descriptive study. International Journal of Sports Physical Therapy 10(6):811-826.",
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4637916",
   "type": "EMG",
-  "finding": "During kettlebell swings, biceps femoris averaged ~79% MVIC, gluteus maximus ~75% and gluteus medius ~55%; erector spinae was not measured."
+  "finding": "During kettlebell swings, average peak EMG was ~79% MVIC for biceps femoris, ~75% for gluteus maximus and ~55% for gluteus medius (large between-subject variability); erector spinae was not measured."
  },
  "G_s18": {
   "cite": "Kinoshita M et al. (2023) Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training. Frontiers in Physiology 14:1272106.",
@@ -4457,7 +4457,7 @@ export const SOURCES: Record<string, Source> = {
   "finding": "12 weeks standing vs seated calf raises: gastrocnemius grew 9-12% vs ~1% (n.s.), soleus 2.1% vs 2.9% (no difference), whole triceps surae 5.6% vs 2.1%."
  },
  "G_s19": {
-  "cite": "Kassiano W et al. (2023) Greater gastrocnemius muscle hypertrophy after partial range of motion training performed at long muscle lengths. Journal of Strength and Conditioning Research.",
+  "cite": "Kassiano W et al. (2023) Greater gastrocnemius muscle hypertrophy after partial range of motion training performed at long muscle lengths. Journal of Strength and Conditioning Research 37(9):1746-1753.",
   "url": "https://read.qxmd.com/read/37015016/greater-gastrocnemius-muscle-hypertrophy-after-partial-range-of-motion-training-performed-at-long-muscle-lengths",
   "type": "hypertrophy-US",
   "finding": "Calf raises in the stretched (initial) half of the ROM grew medial gastrocnemius ~15% vs ~7% full ROM and ~3% final ROM."
