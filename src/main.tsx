@@ -6,9 +6,9 @@ import '@fontsource/barlow-condensed/700.css';
 import '@fontsource/barlow-condensed/800.css';
 import './styles.css';
 import { App } from './App';
-import { seedIfEmpty } from './seed';
+import { seedIfEmpty, syncLibrary } from './seed';
 
-seedIfEmpty().finally(() => {
+seedIfEmpty().then(syncLibrary).finally(() => {
   ReactDOM.createRoot(document.getElementById('root')!).render(
     <React.StrictMode>
       <App />

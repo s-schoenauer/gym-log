@@ -4,7 +4,9 @@ import {
   type Data, activeWorkout, exercisesOf, setsOf, lastPerformance, updateSet, stepSet, toggleSet, addSet, addRound, removeSet,
   setExerciseNote, setSkipped, contextOfWe, moveToEnd, swapExercise, finishWorkout, discardWorkout, addExerciseToWorkout, stations, toggleLink
 } from '../repo';
-import { useT, exName, num, setText, shortDate, ctxLabel } from '../i18n';
+import { useT, exName, num, setText, shortDate, ctxLabel, dicts } from '../i18n';
+import { similarity, fold, matchesQuery } from '../calc';
+import { SUB_MUSCLES, SUB_LABELS } from '../muscles';
 import { go } from '../App';
 import { Icon, Sheet, ask, NumField } from '../ui';
 
@@ -315,10 +317,15 @@ function SwapSheet({ d, we, ex, list, planId, onClose, onSkipped }: {
   const { t, lang } = useT();
   const [inPlan, setInPlan] = useState(false);
   const [q, setQ] = useState('');
-  const query = q.trim().toLowerCase();
+  const words = fold(q.trim()).split(/\s+/).filter(Boolean);
+  const muscleLabels = SUB_MUSCLES.map((m) => `${SUB_LABELS.de[m]} ${SUB_LABELS.en[m]}`);
+  // without a search: exercises with a similar muscle profile first (mine first among equals)
   const pool = d.exercises
-    .filter((e) => e.id !== ex.id && (query ? `${e.nameDe} ${e.nameEn}`.toLowerCase().includes(query) : e.muscle === ex.muscle))
-    .sort((a, b) => b.isMine - a.isMine || exName(a, lang).localeCompare(exName(b, lang)));
+    .filter((e) => e.id !== ex.id)
+    .map((e) => ({ e, sim: similarity(ex, e) }))
+    .filter(({ e, sim }) => (words.length ? matchesQuery(e, words, { equip: [dicts.de.equip[e.equipment], dicts.en.equip[e.equipment]], muscles: muscleLabels }) : sim >= 0.3))
+    .sort((a, b) => (words.length ? 0 : b.sim - a.sim) || b.e.isMine - a.e.isMine || exName(a.e, lang).localeCompare(exName(b.e, lang)))
+    .map(({ e }) => e);
 
   const i = list.findIndex((x) => x.id === we.id);
   const prev = list[i - 1], nxt = list[i + 1];
@@ -342,7 +349,7 @@ function SwapSheet({ d, we, ex, list, planId, onClose, onSkipped }: {
         </div>
       )}
       <label className="field">{Icon.search()}<input id="swap-search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t.search.toUpperCase()} aria-label={t.search} /></label>
-      {!query && <span className="eyebrow">{t.sameMuscle} · {t.muscles[ex.muscle]}</span>}
+      {!words.length && <span className="eyebrow">{t.similar}</span>}
       <div className="list">
         {pool.slice(0, 30).map((e) => {
           const lp = lastPerformance(d, e.id);

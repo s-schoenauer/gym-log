@@ -11,7 +11,7 @@ export interface Base {
 }
 
 export type Muscle = 'chest' | 'back' | 'shoulders' | 'arms' | 'legs' | 'core';
-export type Equipment = 'machine' | 'dumbbell' | 'barbell' | 'cable' | 'bodyweight';
+export type Equipment = 'machine' | 'dumbbell' | 'barbell' | 'cable' | 'bodyweight' | 'other';
 /** weight = total load · perHand = dumbbell weight per hand · bodyweightPlus = added weight on top of bodyweight */
 export type LoadType = 'weight' | 'perHand' | 'bodyweightPlus';
 export type ExtraKind = 'stretch' | 'cardio' | 'run' | 'football';

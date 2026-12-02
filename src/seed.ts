@@ -1,4 +1,5 @@
 import { USER_VARIANTS } from './evidence';
+import EXTRA from '../research/new-exercises.json';
 import { db, base, uuid7, slug, DEFAULT_SUPERSETS, type Exercise, type Muscle, type Equipment, type LoadType } from './db';
 
 // [de, en, muscle, equipment, loadType, step, mine]
@@ -50,6 +51,11 @@ const LIB: Row[] = [
   ['Bauchmaschine', 'Ab Crunch Machine', 'core', 'machine', 'weight', 5, 0]
 ];
 
+// Extended library (Dec 2026): research/new-exercises.json = [de, en, muscle, equipment, loadType, step]
+for (const [de, en, muscle, equipment, loadType, step] of EXTRA as [string, string, Muscle, Equipment, LoadType, number][]) {
+  LIB.push([de, en, muscle, equipment, loadType, step, 0]);
+}
+
 const PLANS: [string, 'active' | 'paused', string[]][] = [
   ['Push', 'active', ['Schrägbankdrücken KH', 'Dips', 'Butterfly', 'Schulterdrücken KH', 'Seitheben KH', 'Skullcrusher KH']],
   ['Pull', 'active', ['Klimmzüge', 'Latzug', 'Rudern Maschine', 'Bizepscurls KH', 'Seitheben KH']],
@@ -82,5 +88,23 @@ export async function seedIfEmpty() {
       );
     }
     await db.settings.add({ ...base(), id: 'settings', language: 'de', gymName: '' });
+  });
+}
+
+/**
+ * Adds library exercises that are missing in this database (e.g. exercises added in an app update).
+ * Matches by library key, so renamed or user-edited exercises are never duplicated.
+ */
+export async function syncLibrary() {
+  await db.transaction('rw', db.exercises, async () => {
+    const have = new Set((await db.exercises.toArray()).map((e) => e.key ?? slug(e.nameEn)));
+    const add: Exercise[] = [];
+    for (const [nameDe, nameEn, muscle, equipment, loadType, weightStep] of LIB) {
+      const key = slug(nameEn);
+      if (have.has(key)) continue;
+      add.push({ ...base(), nameDe, nameEn, muscle, equipment, loadType, weightStep, gymNote: '', isMine: 0, isCustom: 0, key, variant: USER_VARIANTS[key] ?? null, targets: null });
+      have.add(key);
+    }
+    if (add.length) await db.exercises.bulkAdd(add);
   });
 }

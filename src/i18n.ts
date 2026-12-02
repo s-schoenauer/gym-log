@@ -37,6 +37,8 @@ const de = {
   history: 'Verlauf', allWorkouts: 'Alle Trainings', noWorkouts: 'Noch keine abgeschlossenen Trainings.', edit: 'Bearbeiten',
   deleteWorkout: 'Training löschen', confirmDeleteWorkout: 'Training wirklich löschen? Alle Sätze gehen verloren.',
   editHint: 'Änderungen werden sofort gespeichert. Nur abgehakte Sätze (✓) zählen in Statistik und Rekorden.',
+  searchHint: 'z. B. Scott, Kabel Bizeps, Latissimus', allEquipment: 'Alle Geräte', hitsDirectly: 'trifft direkt', searchAll: 'Suche in allen',
+  similar: 'Ähnliches Muskelprofil',
   trains: 'Trainiert', muscleDetail: 'Muskeln im Detail', periods: { week: 'Diese Woche', '7d': '7 Tage', month: 'Monat', '30d': '30 Tage' } as Record<string, string>, perWeek: 'pro Woche', whereFrom: 'Woher die Sätze kommen', direct: 'direkt', indirect: 'unterstützend',
   countingNote: 'Ein Satz zählt 1 für direkt trainierte Muskeln und 0,5 für unterstützende.', countingSource: 'Zählweise nach Pelland et al. 2024',
   countingFull: 'Alle Sätze zählen voll; grau = Muskel hat nur unterstützt.',
@@ -50,7 +52,7 @@ const de = {
   months: ['Jan', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun', 'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Dez'],
   weekdays: ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'],
   muscles: { chest: 'Brust', back: 'Rücken', shoulders: 'Schulter', arms: 'Arme', legs: 'Beine', core: 'Bauch' } as Record<Muscle, string>,
-  equip: { machine: 'Maschine', dumbbell: 'Kurzhantel', barbell: 'Langhantel', cable: 'Kabelzug', bodyweight: 'Körpergewicht' } as Record<Equipment, string>,
+  equip: { machine: 'Maschine', dumbbell: 'Kurzhantel', barbell: 'Langhantel', cable: 'Kabelzug', bodyweight: 'Körpergewicht', other: 'Sonstiges' } as Record<Equipment, string>,
   extrasL: { stretch: 'Dehnen', cardio: 'Cardio', run: 'Laufen', football: 'Fußball' } as Record<ExtraKind, string>
 };
 
@@ -89,6 +91,8 @@ const en: Dict = {
   history: 'History', allWorkouts: 'All workouts', noWorkouts: 'No finished workouts yet.', edit: 'Edit',
   deleteWorkout: 'Delete workout', confirmDeleteWorkout: 'Really delete this workout? All sets will be lost.',
   editHint: 'Changes are saved right away. Only ticked sets (✓) count in stats and records.',
+  searchHint: 'e.g. preacher, cable biceps, lats', allEquipment: 'All equipment', hitsDirectly: 'hits directly', searchAll: 'searching all',
+  similar: 'Similar muscle profile',
   trains: 'Trains', muscleDetail: 'Muscles in detail', periods: { week: 'This week', '7d': '7 days', month: 'Month', '30d': '30 days' }, perWeek: 'per week', whereFrom: 'Where the sets come from', direct: 'direct', indirect: 'indirect',
   countingNote: 'A set counts 1 for directly trained muscles and 0.5 for assisting ones.', countingSource: 'Counting after Pelland et al. 2024',
   countingFull: 'All sets count fully; grey = the muscle only assisted.',
@@ -102,7 +106,7 @@ const en: Dict = {
   months: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
   weekdays: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
   muscles: { chest: 'Chest', back: 'Back', shoulders: 'Shoulders', arms: 'Arms', legs: 'Legs', core: 'Core' },
-  equip: { machine: 'Machine', dumbbell: 'Dumbbell', barbell: 'Barbell', cable: 'Cable', bodyweight: 'Bodyweight' },
+  equip: { machine: 'Machine', dumbbell: 'Dumbbell', barbell: 'Barbell', cable: 'Cable', bodyweight: 'Bodyweight', other: 'Other' },
   extrasL: { stretch: 'Stretch', cardio: 'Cardio', run: 'Run', football: 'Football' }
 };
 

@@ -202,3 +202,28 @@ export function subMuscleSets(d: Data, p: Period) {
   return out;
 }
 
+
+// ---------- library search ----------
+
+/** Lower case, umlauts/accents folded ("Schrägbank" → "schragbank", "ß" → "ss"). */
+export const fold = (s: string) => s.toLowerCase().replace(/ß/g, 'ss').normalize('NFD').replace(/[̀-ͯ]/g, '');
+
+/** Every word of the query must appear in the name (DE/EN), equipment or a trained muscle. */
+export function matchesQuery(e: Exercise, words: string[], labels: { equip: string[]; muscles: string[] }) {
+  if (!words.length) return true;
+  const t = effectiveTargets(e);
+  const hay = fold([e.nameDe, e.nameEn, e.gymNote, ...labels.equip, ...labels.muscles.filter((_, i) => t[SUB_MUSCLES[i]])].join(' '));
+  return words.every((w) => hay.includes(w));
+}
+
+/** 0–1: how much two exercises share their muscle profile (overlap of the weighted targets). */
+export function similarity(a: Exercise, b: Exercise) {
+  const ta = effectiveTargets(a), tb = effectiveTargets(b);
+  let both = 0, all = 0;
+  for (const m of SUB_MUSCLES) {
+    const x = ta[m] ?? 0, y = tb[m] ?? 0;
+    both += Math.min(x, y);
+    all += Math.max(x, y);
+  }
+  return all ? both / all : 0;
+}
