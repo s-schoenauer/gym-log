@@ -1,0 +1,692 @@
+{
+ "exercises": [
+  {
+   "nameEn": "Barbell Preacher Curl",
+   "variants": [
+    {
+     "key": "ez_bar",
+     "labelDe": "SZ-Stange",
+     "labelEn": "EZ bar",
+     "targets": {
+      "biceps": 1,
+      "brachialis": 1,
+      "brachioradialis": 0.5
+     },
+     "basis": "mixed",
+     "summaryDe": "Trainiert Bizeps und Brachialis gleichwertig, Brachioradialis als Helfer; Scottcurls belasten vor allem die gestreckte Position und haben Wachstum distal bzw. im ganzen Oberarm gezeigt. Der halb-proniert Griff der SZ-Stange verkleinert theoretisch den Bizeps-Hebel etwas zugunsten Brachialis/Brachioradialis, aber im Stehen-Curl-Vergleich (Marcolin 2018) gab es keinen messbaren EMG-Unterschied zur geraden Stange – daher gleiche Zuordnung.",
+     "sourceIds": [
+      "s13",
+      "s5",
+      "s12",
+      "s14",
+      "s10",
+      "s16",
+      "s15"
+     ]
+    },
+    {
+     "key": "straight_bar",
+     "labelDe": "Gerade Stange",
+     "labelEn": "Straight bar",
+     "targets": {
+      "biceps": 1,
+      "brachialis": 1,
+      "brachioradialis": 0.5
+     },
+     "basis": "mixed",
+     "summaryDe": "Wie mit SZ-Stange: Bizeps und Brachialis primär, Brachioradialis als Helfer. Der voll supinierte Griff gibt dem Bizeps den größten Hebel (Murray 1995), der Unterschied zur SZ-Stange ist aber zu klein, um die Gewichtung zu ändern; Wahl nach Handgelenk-Komfort.",
+     "sourceIds": [
+      "s13",
+      "s5",
+      "s12",
+      "s14",
+      "s10",
+      "s16"
+     ]
+    }
+   ],
+   "myths": [
+    "Mythos 'Scottcurls trainieren nur den kurzen Bizepskopf': Studien messen Regionen (proximal/distal), nicht Köpfe; Preacher und Bayesian Curls wuchsen im direkten Vergleich gleich (Attarieh 2025).",
+    "SZ- vs. gerade Stange ist laut EMG eher eine Komfortfrage als eine Frage der Muskelauswahl (Marcolin 2018, nur stehende Curls)."
+   ]
+  },
+  {
+   "nameEn": "Dumbbell Preacher Curl",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Einarmig an der Scottbank",
+     "labelEn": "One-arm on preacher bench",
+     "targets": {
+      "biceps": 1,
+      "brachialis": 1,
+      "brachioradialis": 0.5
+     },
+     "basis": "hypertrophy",
+     "summaryDe": "Einarmige Kurzhantel-Scottcurls belasten Bizeps und Brachialis vor allem nahe der Streckung; einarmige Scottcurl-Studien zeigten Dickenzuwachs von Bizeps und Brachialis, besonders distal bei Training im gestreckten Bereich. Brachioradialis hilft mit.",
+     "sourceIds": [
+      "s14",
+      "s13",
+      "s11",
+      "s5"
+     ]
+    }
+   ],
+   "myths": [
+    "Laut EMG (Oliveira 2009) ist der Bizeps beim Scottcurl nur im unteren, gestreckten Bereich stark gefordert; oben (Arm gebeugt) fällt die Spannung ab – die Gewichtung oben bringt wenig."
+   ]
+  },
+  {
+   "nameEn": "EZ-Bar Curl",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "biceps": 1,
+      "brachialis": 1,
+      "brachioradialis": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Klassischer Curl: Bizeps und Brachialis primär, Brachioradialis als Helfer. EMG zeigte keinen Unterschied zur geraden Stange und etwas mehr Aktivität als abwechselnde Kurzhantelcurls (EMG ≠ Wachstum).",
+     "sourceIds": [
+      "s10",
+      "s8",
+      "s15"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "Incline Dumbbell Curl",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "biceps": 1,
+      "brachialis": 1,
+      "brachioradialis": 0.5
+     },
+     "basis": "hypertrophy",
+     "summaryDe": "Durch den nach hinten gestreckten Arm ist der Bizeps-Langkopf gedehnt; Bizeps und Brachialis primär. Wachstumsstudien sind gemischt: bei Frauen eher proximales Wachstum (Stavinski 2025) bzw. kein signifikantes (Zabaleta-Korta 2023); der verwandte Bayesian Curl wuchs gleich wie Scottcurls.",
+     "sourceIds": [
+      "s6",
+      "s12",
+      "s13",
+      "s11",
+      "s9"
+     ]
+    }
+   ],
+   "myths": [
+    "'Schrägbankcurls = langer Kopf / Peak' ist nicht belegt: gemessen wurden Regionen, nicht Köpfe, und der direkte Schulter-gestreckt-vs.-gebeugt-Vergleich (Attarieh 2025) fand keinen Unterschied."
+   ]
+  },
+  {
+   "nameEn": "Cable Curl",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "biceps": 1,
+      "brachialis": 1,
+      "brachioradialis": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Bizeps und Brachialis primär, Brachioradialis als Helfer; Kabelcurls mit Untergriff zeigten bei Bodybuildern die höchste Bizeps- und auch Brachioradialis-Aktivität der getesteten Griffe (EMG).",
+     "sourceIds": [
+      "s8",
+      "s15"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "Bayesian Cable Curl",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "biceps": 1,
+      "brachialis": 1,
+      "brachioradialis": 0.5
+     },
+     "basis": "hypertrophy",
+     "summaryDe": "Kabelcurl mit dem Rücken zum Kabel, Arm hinter dem Körper (Schulter gestreckt): Bizeps (alle Regionen) und Brachialis wuchsen in einer 10-Wochen-Studie deutlich – aber nicht mehr als bei Kabel-Scottcurls.",
+     "sourceIds": [
+      "s13"
+     ]
+    }
+   ],
+   "myths": [
+    "Bayesian Curls sind nicht nachweislich besser als Scottcurls: gleiches Wachstum und gleiche Kraftzuwächse bei gleichem Widerstandsprofil (Attarieh 2025)."
+   ]
+  },
+  {
+   "nameEn": "Concentration Curl",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "biceps": 1,
+      "brachialis": 1,
+      "brachioradialis": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Keine direkte Wachstumsstudie; mechanisch ähnlich einem einarmigen Scottcurl (Oberarm abgestützt, Schulter leicht gebeugt). Daher Bizeps und Brachialis primär, Brachioradialis als Helfer.",
+     "sourceIds": [
+      "s11",
+      "s14",
+      "s15"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "Spider Curl",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "biceps": 1,
+      "brachialis": 1,
+      "brachioradialis": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Keine direkte Studie; bauchlings auf der Schrägbank hängt der Arm senkrecht, Schulter gebeugt wie beim Scott-/Konzentrationscurl, die größte Last liegt aber bei ~90° Ellbogenbeugung. Bizeps und Brachialis primär, Brachioradialis als Helfer.",
+     "sourceIds": [
+      "s11",
+      "s15"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "Reverse Curl",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Obergriff (proniert)",
+     "labelEn": "Pronated grip",
+     "targets": {
+      "brachialis": 1,
+      "brachioradialis": 1,
+      "biceps": 0.5
+     },
+     "basis": "mixed",
+     "summaryDe": "Mit Obergriff steigt der Brachioradialis-Anteil (EMG, Kleiber 2015), und der Bizeps verliert Hebel, weil sein Hebelarm in Supination am größten ist; der Brachialis beugt unabhängig von der Unterarmdrehung. Die Unterarm-/Handgelenksstrecker arbeiten haltend mit (nicht in der Taxonomie).",
+     "sourceIds": [
+      "s7",
+      "s16",
+      "s15"
+     ]
+    }
+   ],
+   "myths": [
+    "Achtung: Kleiber 2015 fand bei langsamen, leichten Beugungen keine geringere Bizeps-Aktivität im Obergriff – die Abwertung des Bizeps auf 0.5 beruht auf Hebelarm-Biomechanik, nicht auf Wachstumsdaten."
+   ]
+  },
+  {
+   "nameEn": "Cable Rope Hammer Curl",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Neutralgriff am Seil",
+     "labelEn": "Neutral grip, rope",
+     "targets": {
+      "biceps": 1,
+      "brachialis": 1,
+      "brachioradialis": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Gleiche Zuordnung wie normale Curls: Bizeps und Brachialis primär, Brachioradialis als Helfer. EMG-Studien zeigen, dass der Neutralgriff den Brachioradialis NICHT stärker fordert als der Untergriff – nur der Obergriff tut das.",
+     "sourceIds": [
+      "s7",
+      "s8",
+      "s15"
+     ]
+    }
+   ],
+   "myths": [
+    "Mythos 'Hammercurls = Brachioradialis/Brachialis-Übung': Laut EMG (Kleiber 2015, Coratella 2023) erhöht der Neutralgriff die Brachioradialis-Aktivität gegenüber Untergriff nicht."
+   ]
+  },
+  {
+   "nameEn": "Drag Curl",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "biceps": 1,
+      "brachialis": 1,
+      "brachioradialis": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Keine Studie; die Stange wird am Körper hochgezogen, die Ellbogen wandern nach hinten (Schulterstreckung), was den Bizeps-Langkopf oben verkürzt und den Widerstand im oberen Bereich reduziert. Zuordnung wie normale Curls (Bizeps, Brachialis, Brachioradialis als Helfer).",
+     "sourceIds": [
+      "s15",
+      "s16"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "Zottman Curl",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "biceps": 1,
+      "brachialis": 1,
+      "brachioradialis": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Keine direkte Studie: hoch mit Untergriff (Bizeps, Brachialis), ab mit Obergriff (mehr Brachioradialis laut EMG für Obergriff). Da die exzentrische Phase mit dem gleichen Gewicht submaximal ist, bleibt der Brachioradialis Helfer; die Handgelenksstrecker arbeiten zusätzlich (nicht in der Taxonomie).",
+     "sourceIds": [
+      "s7",
+      "s16"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "Rope Triceps Pushdown",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "tri_lat_med": 1,
+      "tri_long": 1
+     },
+     "basis": "hypertrophy",
+     "summaryDe": "Trizepsdrücken (Arm neben dem Körper) ließ in Maeo 2023 den langen Kopf um ~20 % und Lateral/Medial um ~10 % wachsen – also alle Köpfe, nur weniger als die Überkopf-Variante. Das Seil statt der Stange ist nicht separat untersucht.",
+     "sourceIds": [
+      "s1",
+      "s17",
+      "s20"
+     ]
+    }
+   ],
+   "myths": [
+    "Mythos 'Pushdowns trainieren den langen Kopf nicht': In Maeo 2023 wuchs der lange Kopf auch bei Pushdowns deutlich, nur weniger als überkopf."
+   ]
+  },
+  {
+   "nameEn": "Reverse-Grip Triceps Pushdown",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Untergriff",
+     "labelEn": "Supinated grip",
+     "targets": {
+      "tri_lat_med": 1,
+      "tri_long": 1
+     },
+     "basis": "emg",
+     "summaryDe": "Alle Trizepsköpfe arbeiten wie beim normalen Pushdown. Ein supinierter Griff mit Griff/Stange erhöhte im EMG die Aktivität des langen Kopfes, erlaubte aber weniger Wiederholungen; der mediale Kopf wurde nicht gemessen.",
+     "sourceIds": [
+      "s19",
+      "s1"
+     ]
+    }
+   ],
+   "myths": [
+    "'Untergriff trifft den medialen Kopf' ist nicht belegt – die einzige gefundene EMG-Studie (Villalba 2024) maß den medialen Kopf gar nicht und sah eher mehr langen Kopf."
+   ]
+  },
+  {
+   "nameEn": "Overhead Cable Triceps Extension",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "tri_long": 1,
+      "tri_lat_med": 1
+     },
+     "basis": "hypertrophy",
+     "summaryDe": "Arm über Kopf dehnt den langen Kopf; in Maeo 2023 wuchs der lange Kopf ~1,5-mal und Lateral/Medial ~1,4-mal so stark wie bei Pushdowns. Bei Anfängerinnen über 6 Wochen (Stasinaki 2018) war der Unterschied nicht signifikant.",
+     "sourceIds": [
+      "s1",
+      "s17"
+     ]
+    }
+   ],
+   "myths": [
+    "Überkopf-Extensionen wachsen nicht nur den langen Kopf besser: Maeo 2023 fand auch für Lateral+Medial mehr Wachstum."
+   ]
+  },
+  {
+   "nameEn": "EZ-Bar Skull Crusher",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "tri_lat_med": 1,
+      "tri_long": 1
+     },
+     "basis": "mixed",
+     "summaryDe": "Liegende Trizepsstreckung mit Schulter ~90° gebeugt: langer und medialer Kopf ähnlich aktiv (Wakahara 2012, MRI-Aktivierung), Lateral/Medial voll gefordert. Direkte Kopf-Wachstumsdaten fehlen; Schulterbeugung liegt zwischen Pushdown und Überkopf.",
+     "sourceIds": [
+      "s2",
+      "s1",
+      "s20"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "Close-Grip Bench Press",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "pec_sternal": 1,
+      "tri_lat_med": 1,
+      "pec_clav": 0.5,
+      "delt_ant": 0.5
+     },
+     "basis": "mixed",
+     "summaryDe": "Brust und Trizeps (Lateral/Medial) primär, vordere Schulter und obere Brust helfen. Engerer Griff erhöht die Trizeps-EMG gegenüber breitem Griff, aber nicht gegenüber mittlerem; der lange Trizepskopf wuchs nach Drückübungen nicht signifikant, daher nicht gezählt.",
+     "sourceIds": [
+      "s22",
+      "s21",
+      "s4",
+      "s2"
+     ]
+    }
+   ],
+   "myths": [
+    "Enges Bankdrücken ist weniger 'Trizepsübung' als gedacht: Saeterbakken 2021 fand keinen Trizeps-EMG-Unterschied zwischen engem und mittlerem Griff; der Vorteil gilt nur gegenüber breitem Griff."
+   ]
+  },
+  {
+   "nameEn": "Dumbbell Kickback",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "tri_lat_med": 1,
+      "tri_long": 1
+     },
+     "basis": "emg",
+     "summaryDe": "Oberarm nach hinten gestreckt: Lateral/Medial voll gefordert, der lange Kopf arbeitet in verkürzter Position (er streckt auch die Schulter). EMG zeigte für Kickbacks hohe Aktivität beider gemessenen Köpfe; Wachstumsdaten fehlen. Belastung ist nur nahe der Streckung hoch.",
+     "sourceIds": [
+      "s20",
+      "s18"
+     ]
+    }
+   ],
+   "myths": [
+    "'Kickbacks sind die beste Trizepsübung' (ACE-Meldung) beruht auf einer nicht peer-reviewten EMG-Masterarbeit ohne signifikante Unterschiede zu Dips/Diamond-Liegestützen – EMG ≠ Wachstum."
+   ]
+  },
+  {
+   "nameEn": "Cable Triceps Kickback",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "tri_lat_med": 1,
+      "tri_long": 1
+     },
+     "basis": "biomech",
+     "summaryDe": "Wie Kurzhantel-Kickbacks (Schulter gestreckt, langer Kopf verkürzt), aber das Kabel hält die Spannung auch im gebeugten Bereich. Keine eigene Studie; Zuordnung aus Kurzhantel-Kickback-EMG übertragen.",
+     "sourceIds": [
+      "s20",
+      "s18"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "Triceps Extension Machine",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "tri_lat_med": 1,
+      "tri_long": 1
+     },
+     "basis": "biomech",
+     "summaryDe": "Keine Studie zu der Maschine; bei den meisten Modellen liegt der Oberarm leicht vor dem Körper auf, mechanisch ähnlich einem Pushdown, für den Wachstum aller Köpfe belegt ist. Überkopf-Maschinen entsprechen eher der Überkopf-Extension.",
+     "sourceIds": [
+      "s1",
+      "s17"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "Bench Dips",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "tri_lat_med": 1,
+      "tri_long": 0.5,
+      "delt_ant": 0.5,
+      "pec_clav": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Trizeps primär, vordere Schulter und (obere) Brust helfen; Bank-Dips zeigten etwas geringere Brust-, Schulter- und Trizepsaktivität als Barren-Dips (EMG). Der lange Kopf ist durch die Schulterstreckung eher verkürzt.",
+     "sourceIds": [
+      "s3",
+      "s20"
+     ]
+    }
+   ],
+   "myths": [
+    "Die tiefe Schulterstreckung belastet die vordere Schulterkapsel; nicht Teil der Muskelzuordnung, aber in der Praxis relevant."
+   ]
+  },
+  {
+   "nameEn": "JM Press",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "tri_lat_med": 1,
+      "tri_long": 0.5,
+      "pec_sternal": 0.5,
+      "delt_ant": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Keine Studie; Mischung aus engem Bankdrücken und Skull Crusher mit viel Ellbogenbeugung, daher Trizeps (Lateral/Medial) primär, Brust und vordere Schulter als Helfer; langer Kopf nur geschätzt als Helfer.",
+     "sourceIds": [
+      "s22",
+      "s2"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "cite": "Maeo S, et al. (2023) Triceps brachii hypertrophy is substantially greater after elbow extension training performed in the overhead versus neutral arm position. European Journal of Sport Science.",
+   "url": "https://doi.org/10.1080/17461391.2022.2100279",
+   "type": "hypertrophy-MRI",
+   "finding": "12 weeks, arm-vs-arm: long head volume +28.5% overhead vs +19.6% neutral (pushdown-type), lateral+medial +14.6% vs +10.5%."
+  },
+  {
+   "id": "s2",
+   "cite": "Wakahara T, et al. (2013) Nonuniform Muscle Hypertrophy: Its Relation to Muscle Activation in Training Session. Med Sci Sports Exerc. (also summarises Wakahara 2012, Eur J Appl Physiol, lying triceps extension)",
+   "url": "https://paulogentil.com/pdf/Nonuniform%20Muscle%20Hypertrophy%20-%20Its%20Relation%20to%20Muscle%20Activation%20in%20Training%20Session.pdf",
+   "type": "hypertrophy-MRI",
+   "finding": "After 12 weeks of supine dumbbell pressing the triceps long head thickness did not change significantly; in lying triceps extension (2012 study) long-head activation was similar to the medial head."
+  },
+  {
+   "id": "s3",
+   "cite": "McKenzie A, et al. (2022) Bench, Bar, and Ring Dips: Do Kinematics and Muscle Activity Differ? Int J Environ Res Public Health.",
+   "url": "https://mdpi.com/1660-4601/19/20/13211",
+   "type": "EMG",
+   "finding": "Clavicular pec, anterior deltoid and triceps (lateral head) were active in all dips, higher on bar/ring than bench dips; trunk lean was measured but its effect on muscle activity was not tested; EMG not MVIC-normalised."
+  },
+  {
+   "id": "s4",
+   "cite": "Ogasawara R, et al. (2013) Low-Load Bench Press Training to Fatigue Results in Muscle Hypertrophy Similar to High-Load Bench Press Training. International Journal of Clinical Medicine.",
+   "url": "https://www.scirp.org/journal/paperinformation?paperid=28182",
+   "type": "hypertrophy-MRI",
+   "finding": "6 weeks bench press: pectoralis major CSA +17.6–21.1%, triceps CSA +9.8–11.9%."
+  },
+  {
+   "id": "s5",
+   "cite": "Pedrosa GF et al. (2023) Training in the initial range of motion promotes greater muscle adaptations than at final in the arm curl. Sports (Basel).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9960616",
+   "type": "hypertrophy-US",
+   "finding": "Preacher curl training in the initial (elbow-extended) range produced greater biceps CSA gain at the distal site (70% humerus length) than final-range training, with similar mid-belly gains."
+  },
+  {
+   "id": "s6",
+   "cite": "Stavinski N et al. (2025) Distinct muscle growth and strength adaptations after preacher and incline biceps curls. International Journal of Sports Medicine.",
+   "url": "https://nutrition-evidence.com/article/530213/distinct-muscle-growth-and-strength-adaptations-after-preacher-and-incline-biceps-curls",
+   "type": "hypertrophy-US",
+   "finding": "Over 8 weeks in women, incline curls grew the proximal elbow flexors more and preacher curls the distal elbow flexors more (muscle thickness)."
+  },
+  {
+   "id": "s7",
+   "cite": "Kleiber T et al. (2015) Muscular coordination of biceps brachii and brachioradialis in elbow flexion with respect to hand position. Frontiers in Physiology.",
+   "url": "https://frontiersin.org/journals/physiology/articles/10.3389/fphys.2015.00215/full",
+   "type": "EMG",
+   "finding": "Brachioradialis contribution was higher only with a pronated hand, not different between neutral and supinated; biceps activation was unchanged across hand positions (slow 20°/s flexion)."
+  },
+  {
+   "id": "s8",
+   "cite": "Coratella G et al. (2023) Biceps brachii and brachioradialis excitation in biceps curl exercise: different handgrips, different synergy. Sports (Basel).",
+   "url": "https://www.mdpi.com/2075-4663/11/3/64",
+   "type": "EMG",
+   "finding": "In bodybuilders doing 8-RM cable curls, the supinated grip produced the highest biceps and also the highest brachioradialis excitation in the lifting phase; neutral grip did not increase brachioradialis."
+  },
+  {
+   "id": "s9",
+   "cite": "Varovic D et al. (2024) Regional hypertrophy with resistance training - does muscle length matter? A systematic review and meta-analysis. SportRxiv (preprint).",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/464",
+   "type": "review",
+   "finding": "Across studies, training at longer vs shorter muscle lengths produced only trivial differences in regional (proximal/mid/distal) hypertrophy."
+  },
+  {
+   "id": "s10",
+   "cite": "Marcolin G, et al. (2018) Differences in electromyographic activity of biceps brachii and brachioradialis while performing three variants of curl. PeerJ 6:e5165.",
+   "url": "https://peerj.com/articles/5165",
+   "type": "EMG",
+   "finding": "12 trained men, standing curls at 65% 1RM: no significant EMG difference between EZ-bar and straight-bar curl for biceps or brachioradialis; EZ-bar was higher than alternating dumbbell curl for both muscles (preacher curls were not tested)."
+  },
+  {
+   "id": "s11",
+   "cite": "Oliveira LF, et al. (2009) Effect of the shoulder position on the biceps brachii EMG in different dumbbell curls. Journal of Sports Science and Medicine 8(1):24-29.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3737788/",
+   "type": "EMG",
+   "finding": "Standing and incline dumbbell curls kept high biceps activity through the whole range, whereas the dumbbell preacher curl (shoulder flexed) was highly active only near full elbow extension and had a shorter range of motion."
+  },
+  {
+   "id": "s12",
+   "cite": "Zabaleta-Korta A, et al. (2023) Regional Hypertrophy: The Effect of Exercises at Long and Short Muscle Lengths in Recreationally Trained Women. Journal of Human Kinetics 88:259-270.",
+   "url": "https://johk.pl/?p=7757",
+   "type": "hypertrophy-US",
+   "finding": "9 weeks in 38 trained women: preacher curls significantly increased elbow-flexor thickness only at the distal (70%) site, incline curls showed no significant regional growth, and there were no significant group, region or interaction effects."
+  },
+  {
+   "id": "s13",
+   "cite": "Attarieh P, et al. (2025) Comparison between shoulder flexed and extended positions in elbow flexion resistance training on regional hypertrophy and maximum strength: Preacher versus Bayesian cable curls. European Journal of Sport Science 25(4):e12279.",
+   "url": "https://ro.ecu.edu.au/ecuworks2022-2026/5998",
+   "type": "hypertrophy-US",
+   "finding": "10 weeks, arm-vs-arm in 15 men: unilateral cable preacher and Bayesian curls both grew biceps (proximal, mid, distal ~6-9%) and brachialis (~8-10%) with no significant differences between conditions, and similar 1RM gains."
+  },
+  {
+   "id": "s14",
+   "cite": "Sato S, et al. (2021) Elbow Joint Angles in Elbow Flexor Unilateral Resistance Exercise Training Determine Its Effects on Muscle Strength and Thickness of Trained and Non-trained Arms. Frontiers in Physiology 12:734509.",
+   "url": "https://www.frontiersin.org/articles/10.3389/fphys.2021.734509/full",
+   "type": "hypertrophy-US",
+   "finding": "5 weeks of one-arm dumbbell preacher curls: training at 0-50 deg elbow flexion (extended) increased biceps+brachialis thickness more (~9%) than at 80-130 deg (~3%), with distal (70%) growth only in the extended-range group."
+  },
+  {
+   "id": "s15",
+   "cite": "Murray WM, Buchanan TS, Delp SL. (2000) The isometric functional capacity of muscles that cross the elbow. Journal of Biomechanics 33:943-952.",
+   "url": "https://swap.stanford.edu/was/20151211033644mp_/http://nmbl.stanford.edu/publications/pdf/Murray2000.pdf",
+   "type": "biomech",
+   "finding": "Cadaver data (forearm neutral): biceps and brachialis have similar PCSA (~5 cm2) while brachioradialis is small (~1.2 cm2) but has the largest moment arm; biceps has the largest flexion moment potential of the flexors."
+  },
+  {
+   "id": "s16",
+   "cite": "Murray WM, Delp SL, Buchanan TS. (1995) Variation of muscle moment arms with elbow and forearm position. Journal of Biomechanics 28(5):513-525.",
+   "url": "https://europepmc.org/abstract/MED/7775488",
+   "type": "biomech",
+   "finding": "The biceps elbow-flexion moment arm has a larger peak when the forearm is supinated (abstract only read)."
+  },
+  {
+   "id": "s17",
+   "cite": "Stasinaki AN, et al. (2018) Triceps Brachii Muscle Strength and Architectural Adaptations with Resistance Training Exercises at Short or Long Fascicle Length. Journal of Functional Morphology and Kinesiology 3(2):28.",
+   "url": "https://mdpi.com/2411-5142/3/2/28",
+   "type": "hypertrophy-US",
+   "finding": "6 weeks, arm-vs-arm in 9 novice women: cable pushdowns and overhead cable extensions both increased triceps thickness (~11-16% vs ~14-19%) and 1RM similarly; no significant between-exercise differences."
+  },
+  {
+   "id": "s18",
+   "cite": "Kholinne E, et al. (2018) The different role of each head of the triceps brachii muscle in elbow extension. Acta Orthopaedica et Traumatologica Turcica 52(3):201-205.",
+   "url": "https://doaj.org/article/24ce3f1b270b4d65bc4ecdcf3b1c51a8",
+   "type": "EMG",
+   "finding": "In 10 adults doing elbow extension at five shoulder elevation angles (EMG + OpenSim model), the long head dominated at 0 deg shoulder elevation and the medial head at 90-180 deg; light/unloaded movements, not a training study."
+  },
+  {
+   "id": "s19",
+   "cite": "Villalba MM, et al. (2024) Forearm Position Influences Triceps Brachii Activation During Triceps Push-Down Exercise. International Journal of Strength and Conditioning 4(1).",
+   "url": "https://doaj.org/article/057b76722f1943c58c30d63d1b0533a1",
+   "type": "EMG",
+   "finding": "In single-arm pushdowns (22 adults), the supinated grip with a handle produced the highest long-head EMG of four conditions but fewer repetitions; lateral head was also measured, medial head was not."
+  },
+  {
+   "id": "s20",
+   "cite": "Boehler B. (2011) Electromyographic analysis of the triceps brachii muscle during a variety of triceps exercises. Master's thesis, University of Wisconsin-La Crosse (ACE-sponsored, not peer-reviewed).",
+   "url": "https://minds.wisc.edu/items/4876923b-3a14-47c3-9a69-decf731bd027/full",
+   "type": "EMG",
+   "finding": "Of eight triceps exercises, triangle push-ups, kickbacks and dips showed the highest long- and lateral-head EMG without significant differences among them; long and lateral head differed in rope/bar pushdowns and lying barbell extensions."
+  },
+  {
+   "id": "s21",
+   "cite": "Saeterbakken AH, et al. (2021) The Effect of Grip Width on Muscle Strength and Electromyographic Activity in Bench Press among Novice- and Resistance-Trained Men. Int J Environ Res Public Health 18(12):6444.",
+   "url": "https://ideas.repec.org/a/gam/jijerp/v18y2021i12p6444-d574831.html",
+   "type": "EMG",
+   "finding": "6-RM bench press in 28 men: wide grip produced lower triceps EMG than medium and narrow grips; narrow and medium grips did not differ."
+  },
+  {
+   "id": "s22",
+   "cite": "Lehman GJ. (2005) The influence of grip width and forearm pronation/supination on upper-body myoelectric activity during the flat bench press. J Strength Cond Res 19(3):587-591.",
+   "url": "https://europepmc.org/abstract/MED/16095407",
+   "type": "EMG",
+   "finding": "Narrowing the bench press grip increased triceps EMG; forearm supination did not change this (abstract only read)."
+  }
+ ]
+}
