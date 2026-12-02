@@ -1,0 +1,681 @@
+{
+ "exercises": [
+  {
+   "nameEn": "Chin-up",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "lats": 1,
+      "upper_back": 0.5,
+      "delt_post": 0.5,
+      "biceps": 0.5,
+      "brachialis": 0.5
+     },
+     "basis": "mixed",
+     "summaryDe": "Hauptziel ist der Latissimus; Bizeps und Brustmuskel waren im EMG beim Untergriff etwas aktiver als beim Obergriff, der untere Trapez etwas weniger. Dass Zugübungen die Armbeuger messbar wachsen lassen, zeigte eine Ultraschallstudie mit Latzug.",
+     "sourceIds": [
+      "s3",
+      "s4",
+      "s8"
+     ]
+    }
+   ],
+   "myths": [
+    "Untergriff ist kein reines 'Bizeps-Klimmziehen': Der Latissimus bleibt der aktivste Muskel (EMG)."
+   ]
+  },
+  {
+   "nameEn": "Neutral-Grip Pull-up",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "lats": 1,
+      "upper_back": 0.5,
+      "delt_post": 0.5,
+      "biceps": 0.5,
+      "brachialis": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Gleiche Hauptmuskeln wie bei anderen Klimmzügen: Latissimus vorn, Armbeuger und hintere Schulter helfen. Im EMG unterschieden sich Unter-, Ober- und Neutralgriff kaum; nur der mittlere Trapez war im Obergriff etwas aktiver.",
+     "sourceIds": [
+      "s4",
+      "s8"
+     ]
+    }
+   ],
+   "myths": [
+    "Dass der Neutralgriff den Brachioradialis besonders trainiert, ist nicht belegt: Seine Beteiligung war im EMG bei neutraler und supinierter Hand gleich."
+   ]
+  },
+  {
+   "nameEn": "Close-Grip Lat Pulldown",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "lats": 1,
+      "upper_back": 0.5,
+      "delt_post": 0.5,
+      "biceps": 0.5,
+      "brachialis": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Latissimus bleibt Hauptziel; enge und breite Griffe lieferten im EMG ähnliche Latissimus-Aktivität. Breiter Obergriff war in einer älteren Studie etwas höher, enger Griff aktivierte die Brust stärker.",
+     "sourceIds": [
+      "s1",
+      "s5",
+      "s8"
+     ]
+    }
+   ],
+   "myths": [
+    "'Enger Griff = untere Lats, breiter Griff = Breite' ist nicht belegt; die Griffbreite änderte die Latissimus-Aktivität kaum."
+   ]
+  },
+  {
+   "nameEn": "Underhand Lat Pulldown",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "lats": 1,
+      "upper_back": 0.5,
+      "delt_post": 0.5,
+      "biceps": 0.5,
+      "brachialis": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Latissimus ist Hauptziel, im EMG aber etwas weniger aktiv als mit Obergriff. Die Bizepsaktivität war in den Studien entgegen der Erwartung nicht signifikant höher als im Obergriff.",
+     "sourceIds": [
+      "s2",
+      "s5",
+      "s6",
+      "s8"
+     ]
+    }
+   ],
+   "myths": [
+    "Untergriff-Latzug trainiert den Bizeps laut EMG nicht deutlich mehr als Obergriff."
+   ]
+  },
+  {
+   "nameEn": "Single-Arm Cable Pulldown",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "lats": 1,
+      "upper_back": 0.5,
+      "delt_post": 0.5,
+      "biceps": 0.5,
+      "brachialis": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Gleiche Bewegung wie der Latzug, nur einarmig: Latissimus vorn, hintere Schulter, mittlerer Rücken und Armbeuger helfen. Keine eigene Studie gefunden; beim Rudern unterschied sich einarmig vs. beidarmig im EMG nicht.",
+     "sourceIds": [
+      "s1",
+      "s9"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "Iso-Lateral Lat Pulldown",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "lats": 1,
+      "upper_back": 0.5,
+      "delt_post": 0.5,
+      "biceps": 0.5,
+      "brachialis": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Plate-loaded Latzugmaschine mit getrennten Griffen: gleiche Zuordnung wie Latzug. Keine eigene Studie zur Maschine; Maschinen und freie Gewichte bringen laut Meta-Analyse ähnliches Wachstum.",
+     "sourceIds": [
+      "s1",
+      "s20"
+     ]
+    }
+   ],
+   "myths": [
+    "Herstellerangaben zu speziellen 'Lat-Regionen' auf der Maschine sind nicht durch Studien gestützt."
+   ]
+  },
+  {
+   "nameEn": "Straight-Arm Pulldown",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "lats": 1,
+      "delt_post": 0.5,
+      "tri_long": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Reine Schulterstreckung mit gestrecktem Arm: Latissimus und großer Rundmuskel sind die stärksten Strecker, die hintere Schulter hilft; der lange Trizepskopf kreuzt das Schultergelenk und arbeitet mit. Bizeps praktisch unbeteiligt. Keine EMG- oder Wachstumsstudie zur Übung selbst gefunden.",
+     "sourceIds": [
+      "s12",
+      "s21"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "T-Bar Row",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "lats": 1,
+      "upper_back": 1,
+      "delt_post": 0.5,
+      "biceps": 0.5,
+      "brachialis": 0.5,
+      "erectors": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Vorgebeugtes Rudern wie mit der Langhantel: Latissimus und mittlerer Rücken (Rhomboiden, mittlerer Trapez) vorn, hintere Schulter und Armbeuger helfen, der untere Rücken hält statisch. Keine eigene Studie zur T-Bar; abgeleitet vom vorgebeugten Langhantelrudern (EMG). Mit Brustauflage entfällt der Rückenstrecker.",
+     "sourceIds": [
+      "s7",
+      "s6"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "Chest-Supported Dumbbell Row",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "lats": 1,
+      "upper_back": 1,
+      "delt_post": 0.5,
+      "biceps": 0.5,
+      "brachialis": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Rudern mit Brustauflage: Latissimus und mittlerer Rücken vorn, hintere Schulter und Armbeuger helfen; der untere Rücken wird durch die Auflage entlastet. Keine eigene Studie; abgeleitet von Rudern-EMG (z. B. sitzendes Rudern).",
+     "sourceIds": [
+      "s6",
+      "s7",
+      "s11"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "Iso-Lateral Row",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "lats": 1,
+      "upper_back": 1,
+      "delt_post": 0.5,
+      "biceps": 0.5,
+      "brachialis": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Plate-loaded Rudermaschine mit Brustauflage: Zuordnung wie sitzendes Rudern. Keine eigene Studie; Maschinen bringen laut Meta-Analyse ähnliches Wachstum wie freie Gewichte. Ellbogen eng betont eher den Latissimus, weit eher mittleren Trapez und hintere Schulter.",
+     "sourceIds": [
+      "s6",
+      "s10",
+      "s20"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "Iso-Lateral High Row",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "lats": 1,
+      "upper_back": 0.5,
+      "delt_post": 0.5,
+      "biceps": 0.5,
+      "brachialis": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Zug schräg von oben, mechanisch zwischen Latzug und Rudern: Latissimus vorn, mittlerer Rücken, hintere Schulter und Armbeuger helfen. Keine Studie zur Maschine gefunden; reine Ableitung aus Latzug- und Rudern-EMG.",
+     "sourceIds": [
+      "s1",
+      "s6",
+      "s20"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "Pendlay Row",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "lats": 1,
+      "upper_back": 1,
+      "delt_post": 0.5,
+      "biceps": 0.5,
+      "brachialis": 0.5,
+      "erectors": 0.5
+     },
+     "basis": "mixed",
+     "summaryDe": "Vorgebeugtes Langhantelrudern mit Absetzen am Boden: Latissimus und mittlerer Rücken vorn, der untere Rücken arbeitet beim vorgebeugten Rudern deutlich mit (EMG ca. 43 % MVC, höchste Wirbelsäulenlast der verglichenen Ruderübungen). Zum Pendlay-Stil selbst keine eigene Studie.",
+     "sourceIds": [
+      "s7",
+      "s6"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "Seal Row",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "lats": 1,
+      "upper_back": 1,
+      "delt_post": 0.5,
+      "biceps": 0.5,
+      "brachialis": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Rudern bäuchlings auf einer hohen Bank: wie Rudern mit Brustauflage, Latissimus und mittlerer Rücken vorn, ohne Belastung des unteren Rückens. Keine eigene Studie.",
+     "sourceIds": [
+      "s6",
+      "s7"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "Meadows Row",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "lats": 1,
+      "upper_back": 1,
+      "delt_post": 0.5,
+      "biceps": 0.5,
+      "brachialis": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Einarmiges Rudern an der Landmine: Latissimus und mittlerer Rücken vorn, hintere Schulter und Armbeuger helfen; durch abgespreizten Ellbogen eher mehr mittlerer Rücken/hintere Schulter. Keine eigene Studie; einarmig vs. beidarmig unterschied sich im Rudern-EMG nicht. Der Rumpf wird meist abgestützt, daher kein Rückenstrecker.",
+     "sourceIds": [
+      "s9",
+      "s10"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "Single-Arm Cable Row",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "lats": 1,
+      "upper_back": 1,
+      "delt_post": 0.5,
+      "biceps": 0.5,
+      "brachialis": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Einarmiges Kabelrudern: Zuordnung wie sitzendes Kabelrudern (Latissimus und mittlerer Rücken vorn). Achtung: Stehend einarmig zeigte der Latissimus in einer Studie nur geringe Aktivität (ca. 15 % MVC), weil die Last durch die Rumpfstabilität begrenzt ist; die Bewertung gilt eher für die sitzende Variante.",
+     "sourceIds": [
+      "s6",
+      "s7",
+      "s9"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "Inverted Row",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "lats": 1,
+      "upper_back": 1,
+      "delt_post": 0.5,
+      "biceps": 0.5,
+      "brachialis": 0.5,
+      "erectors": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Rudern im Hang mit Körpergewicht: Latissimus, mittlerer Trapez und hintere Schulter waren im EMG sehr hoch aktiv (ca. 100 % MVC), der Bizeps etwas weniger. Der obere Rückenstrecker war sogar aktiver als beim Langhantelrudern (statisches Halten); Wachstumsstudien fehlen.",
+     "sourceIds": [
+      "s13",
+      "s7"
+     ]
+    }
+   ],
+   "myths": [
+    "Rudern im Hang ist keine 'leichte Anfängerübung' ohne Rückenbelastung: Latissimus- und obere Rückenstrecker-Aktivität lagen im EMG über dem Langhantelrudern, die Lendenwirbel-Last war aber geringer."
+   ]
+  },
+  {
+   "nameEn": "Dumbbell Shrug",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "traps_upper": 1,
+      "forearm_flex": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Hauptziel ist der obere Trapez: Das Schulterheben erzeugte im EMG die höchste Aktivität des oberen Trapez von zehn untersuchten Übungen; mittlerer und unterer Trapez werden dagegen kaum gezielt trainiert. Der Levator scapulae (nicht in der Liste) hilft; die Unterarmbeuger halten das Gewicht. Wachstumsstudien zu Shrugs gibt es nicht.",
+     "sourceIds": [
+      "s14",
+      "s15"
+     ]
+    }
+   ],
+   "myths": [
+    "Schulterkreisen beim Shrug bringt keinen nachgewiesenen Vorteil; das Heben nach oben ist die Arbeit.",
+    "Shrugs trainieren nicht 'den ganzen Trapez': mittlerer/unterer Trapez sind in anderen Übungen (z. B. Rudern, Reverse Fly) aktiver."
+   ]
+  },
+  {
+   "nameEn": "Barbell Shrug",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "traps_upper": 1,
+      "forearm_flex": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Wie Kurzhantel-Shrugs: oberer Trapez ist Hauptziel (höchste EMG-Aktivität beim Schulterheben), die Unterarmbeuger halten die Last. Shrugs mit leicht abgespreizten Armen (ca. 30°) aktivierten in einer Reha-Studie oberen und unteren Trapez stärker als die Standardausführung.",
+     "sourceIds": [
+      "s14",
+      "s15"
+     ]
+    }
+   ],
+   "myths": [
+    "Schulterkreisen beim Shrug bringt keinen nachgewiesenen Vorteil."
+   ]
+  },
+  {
+   "nameEn": "Good Morning",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "hamstrings": 1,
+      "erectors": 1,
+      "glutes": 0.5,
+      "adductors": 0.5
+     },
+     "basis": "mixed",
+     "summaryDe": "Hüftstreckung mit Last auf dem Rücken: Beinbeuger und Rückenstrecker waren im EMG stark aktiv und stiegen mit der Last; der Beinbeuger war aber weniger aktiv als beim Rumänischen Kreuzheben. Gesäß und großer Adduktor helfen als Hüftstrecker (biomechanisch; das Gesäß wurde nicht gemessen). Wachstumsstudien fehlen.",
+     "sourceIds": [
+      "s16",
+      "s17"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "Rack Pull",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "glutes": 1,
+      "erectors": 1,
+      "hamstrings": 0.5,
+      "traps_upper": 0.5,
+      "forearm_flex": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Teilkreuzheben ab Kniehöhe: vor allem Hüftstreckung (Gesäß, Beinbeuger) und Rückenstrecker; der Quadrizeps fällt weitgehend weg, weil die Kniestreckung ab Boden fehlt. Oberer Trapez und Griff halten die schwere Last. Keine eigene Studie; abgeleitet vom Kreuzheben-EMG, in dem Quadrizeps und Adduktoren vor allem bei stark gebeugtem Knie aktiv waren.",
+     "sourceIds": [
+      "s18"
+     ]
+    }
+   ],
+   "myths": [
+    "Dass Rack Pulls den oberen Rücken 'massiv' aufbauen, ist nicht durch Studien belegt; Trapez und Rücken arbeiten vor allem statisch."
+   ]
+  },
+  {
+   "nameEn": "Wrist Curl",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "forearm_flex": 1
+     },
+     "basis": "biomech",
+     "summaryDe": "Handgelenkbeugen trainiert die Handgelenk- und Fingerbeuger an der Unterarm-Innenseite. Wachstumsstudien fehlen; in einer Trainingsstudie steigerte zusätzliches Handgelenktraining die Kraft im Handgelenkbeugen, die Muskelgröße wurde nicht gemessen.",
+     "sourceIds": [
+      "s19"
+     ]
+    }
+   ]
+  },
+  {
+   "nameEn": "Reverse Wrist Curl",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "forearm_flex": 1
+     },
+     "basis": "biomech",
+     "summaryDe": "Trainiert die Handgelenkstrecker an der Unterarm-Außenseite (z. B. Extensor carpi radialis/ulnaris). Diese Muskeln sind nicht in der Muskelliste und keiner Kategorie sinnvoll zuzuordnen ('forearm_flex' sind die Beuger, der Brachioradialis bewegt das Handgelenk nicht); daher keine Zuordnung. Training steigerte in einer Studie die Kraft im Handgelenkstrecken, Muskelgröße wurde nicht gemessen.",
+     "sourceIds": [
+      "s19"
+     ]
+    }
+   ],
+   "myths": [
+    "Reverse Wrist Curls trainieren nicht den Brachioradialis gezielt; der wird über Ellbogenbeugen (z. B. Hammer-/Reverse-Curls) trainiert."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "cite": "Andersen V et al. (2014) Effects of grip width on muscle strength and activation in the lat pull-down. Journal of Strength and Conditioning Research.",
+   "url": "https://www.pubmed.gov/24662157/",
+   "type": "EMG",
+   "finding": "Narrow, medium and wide pronated grips (1-2x biacromial width) produced similar latissimus, trapezius and infraspinatus activation over the whole movement; wide grip was slightly higher only in the eccentric phase and allowed less load."
+  },
+  {
+   "id": "s2",
+   "cite": "Lusk SJ et al. (2010) Grip width and forearm orientation effects on muscle activity during the lat pull-down. Journal of Strength and Conditioning Research.",
+   "url": "https://europepmc.org/abstract/MED/20543740",
+   "type": "EMG",
+   "finding": "Pronated grips produced greater latissimus activity than supinated grips regardless of width; grip had no significant effect on middle trapezius or biceps."
+  },
+  {
+   "id": "s3",
+   "cite": "Youdas JW et al. (2010) Surface electromyographic activation patterns and elbow joint motion during a pull-up, chin-up, or perfect-pullup rotational exercise. Journal of Strength and Conditioning Research.",
+   "url": "https://europepmc.org/abstract/MED/21068680",
+   "type": "EMG",
+   "finding": "Latissimus was the most active muscle in both; biceps and pectoralis major were more active in the chin-up, lower trapezius more active in the pull-up."
+  },
+  {
+   "id": "s4",
+   "cite": "Dickie JA et al. (2017) Electromyographic analysis of muscle activation during pull-up variations. Journal of Electromyography and Kinesiology.",
+   "url": "https://europepmc.org/abstract/MED/28011412",
+   "type": "EMG",
+   "finding": "Across supinated, pronated, neutral and rope pull-ups, activation was mostly similar; only middle trapezius was higher with pronated vs neutral grip."
+  },
+  {
+   "id": "s5",
+   "cite": "Signorile JF et al. (2002) A comparative electromyographical investigation of muscle utilization patterns using various hand positions during the lat pull-down. Journal of Strength and Conditioning Research.",
+   "url": "https://paulogentil.com/pdf/TREINO%20DE%20FORC%CC%A7A/Treinamento%20com%20pesos/S60.pdf",
+   "type": "EMG",
+   "finding": "Wide-grip anterior pulldown produced the highest latissimus activity vs close (V-bar), supinated and behind-neck grips; close grip produced the most pectoralis major activity."
+  },
+  {
+   "id": "s6",
+   "cite": "Lehman GJ et al. (2004) Variations in muscle activation levels during traditional latissimus dorsi weight training exercises: an experimental study. Dynamic Medicine.",
+   "url": "https://doi.org/10.1186/1476-5918-3-4",
+   "type": "EMG",
+   "finding": "The seated row (protracted) produced higher latissimus activity than both pulldowns and seated rows more middle trapezius/rhomboid activity than the reverse-grip pulldown; biceps activity did not differ significantly between wide-grip, reverse-grip pulldowns and rows; scapular retraction did not significantly change activity."
+  },
+  {
+   "id": "s7",
+   "cite": "Fenwick CMJ et al. (2009) Comparison of different rowing exercises: trunk muscle activation and lumbar spine motion, load, and stiffness. Journal of Strength and Conditioning Research.",
+   "url": "https://www.backfitpro.com/medical-scientific-articles/2009/[80]Fenwick,C.M.J.(2009)Comparison-of-different-rowing-exercises[J.Strength-and-Cond.].pdf",
+   "type": "EMG",
+   "finding": "Compared inverted row, standing bent-over barbell row and standing one-arm cable row: the inverted row produced the highest latissimus (~65% MVC) and thoracic erector (~91% MVC) activity, the bent-over row the highest lumbar erector activity (~43% MVC) and spine load; the standing one-arm cable row had low latissimus activity (~15% MVC); gluteal/hamstring activity was low in all (<=26% MVC)."
+  },
+  {
+   "id": "s8",
+   "cite": "Gentil P et al. (2015) Single vs. multi-joint resistance exercises: effects on muscle strength and hypertrophy. Asian Journal of Sports Medicine.",
+   "url": "https://brieflands.com/articles/asjsm-21609.html",
+   "type": "hypertrophy-US",
+   "finding": "In untrained men, 10 weeks of lat pulldown vs barbell curl produced similar elbow flexor thickness gains (+6.1% vs +5.8%, ultrasound) and similar strength gains."
+  },
+  {
+   "id": "s9",
+   "cite": "Lee ELY et al. (2024) Electromyographic activation during unilateral and bilateral bent over row exercises among trained men. AIP Conference Proceedings.",
+   "url": "https://update.library.uitm.edu.my/Record/2-s2.0-85189340484/Details",
+   "type": "EMG",
+   "finding": "No significant EMG differences in latissimus, posterior deltoid or biceps between unilateral and bilateral bent-over rows (low-quality conference paper)."
+  },
+  {
+   "id": "s10",
+   "cite": "Padovan R et al. (2025) High-density surface electromyography excitation of prime movers in the narrow vs. wide grip seated row exercise. Journal of Human Kinetics (epub).",
+   "url": "https://johk.pl/?p=9499",
+   "type": "EMG",
+   "finding": "Narrow-grip seated row produced greater latissimus excitation, while wide grip produced greater upper, middle and lower trapezius and lateral deltoid excitation."
+  },
+  {
+   "id": "s11",
+   "cite": "Botton CE et al. (2013) Electromyographical analysis of the deltoid between different strength training exercises. Medicina Sportiva.",
+   "url": "https://www.bisp-surf.de/Record/PU201312008451",
+   "type": "EMG",
+   "finding": "Reverse pec deck produced the highest posterior deltoid activation (~90%) of eight exercises, ahead of incline lat pulldown (~58%) and seated row (~54%)."
+  },
+  {
+   "cite": "Ackland DC, Pak P, Richardson M, Pandy MG. (2008) Moment arms of the muscles crossing the anatomical shoulder. Journal of Anatomy 213(4):383-390.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/2644775/",
+   "type": "biomech",
+   "finding": "Cadaver study: in the sagittal plane teres major had the largest shoulder-extensor moment arm, posterior deltoid was the other main extensor, and the superior (thoracic) latissimus was the largest extensor over the first ~60° of flexion; triceps long head was not analysed.",
+   "id": "s12"
+  },
+  {
+   "cite": "Snarr RL, Esco MR. (2013) Comparison of electromyographic activity when performing an inverted row with and without a suspension device. Journal of Exercise Physiology online 16(6):51-58.",
+   "url": "https://www.asep.org/asep/asep/JEPonlineDecember2013_Snarr_Esco.pdf",
+   "type": "EMG",
+   "finding": "Inverted rows on a bar and with suspension handles produced similar, very high latissimus, middle trapezius and posterior deltoid activity (~100% MVC); biceps was lower (~70-77% MVC) and somewhat lower with suspension handles.",
+   "id": "s13"
+  },
+  {
+   "cite": "Ekstrom RA, Donatelli RA, Soderberg GL. (2003) Surface electromyographic analysis of exercises for the trapezius and serratus anterior muscles. Journal of Orthopaedic & Sports Physical Therapy 33(5):247-258.",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:12774999&resultType=core&format=json",
+   "type": "EMG",
+   "finding": "Of 10 exercises in 30 healthy subjects, the shoulder shrug produced the highest upper trapezius activity, whereas middle and lower trapezius were most active in prone horizontal extension / prone overhead raise, not in the shrug (abstract only read).",
+   "id": "s14"
+  },
+  {
+   "cite": "Pizzari T, Wickham J, Balster S, Ganderton C, Watson L. (2014) Modifying a shrug exercise can facilitate the upward rotator muscles of the scapula. Clinical Biomechanics 29(2):201-205.",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24342452&resultType=core&format=json",
+   "type": "EMG",
+   "finding": "A shrug performed at 30° shoulder abduction ('upward rotation shrug') produced significantly higher upper and lower trapezius activity than a standard shrug with arms at the sides (light-load rehab setting; abstract only read).",
+   "id": "s15"
+  },
+  {
+   "cite": "Vigotsky AD, Harper EN, Ryan DR, Contreras B. (2015) Effects of load on good morning kinematics and EMG activity. PeerJ 3:e708.",
+   "url": "https://peerj.com/articles/708",
+   "type": "EMG",
+   "finding": "In the good morning, medial/lateral hamstring and thoracic/lumbar erector EMG generally rose with load (hamstring mean EMG plateaued at 80-90% 1RM); gluteus maximus was not measured.",
+   "id": "s16"
+  },
+  {
+   "id": "s17",
+   "cite": "McAllister MJ et al. (2014) Muscle activation during various hamstring exercises. Journal of Strength and Conditioning Research 28(6):1573-1580.",
+   "url": "https://www.unboundmedicine.com/medline/citation/24149748/Muscle_activation_during_various_hamstring_exercises_",
+   "type": "EMG",
+   "finding": "Among leg curl, good morning, glute-ham raise and RDL at 85% 1RM, hamstring activity was maximized in the RDL and glute-ham raise."
+  },
+  {
+   "id": "s18",
+   "cite": "Escamilla RF et al. (2002) An electromyographic analysis of sumo and conventional style deadlifts. Medicine and Science in Sports and Exercise.",
+   "url": "https://read.qxmd.com/read/11932579/an-electromyographic-analysis-of-sumo-and-conventional-style-deadlifts",
+   "type": "EMG",
+   "finding": "Deadlifts activated quadriceps, gluteus maximus, adductors and erector spinae mainly at greater knee flexion and hamstrings/gastrocnemius at smaller knee angles; sumo increased vasti activity."
+  },
+  {
+   "cite": "Szymanski DJ, Szymanski JM, Molloy JM, Pascoe DD. (2004) Effect of 12 weeks of wrist and forearm training on high school baseball players. Journal of Strength and Conditioning Research 18(3):432-440.",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:15320673&resultType=core&format=json",
+   "type": "review",
+   "finding": "Adding wrist/forearm training to a general program gave greater gains in 10RM wrist flexion and extension and other forearm strength measures (not grip) over 12 weeks; muscle size was not measured (abstract only read; type is strength-RCT, not hypertrophy).",
+   "id": "s19"
+  },
+  {
+   "id": "s20",
+   "cite": "Haugen ME, et al. (2023) Effect of free-weight vs. machine-based strength training on maximal strength, hypertrophy and jump performance: a systematic review and meta-analysis. BMC Sports Sci Med Rehabil.",
+   "url": "https://doaj.org/article/a7282dba5e674176bde2a8239832d2f7",
+   "type": "review",
+   "finding": "Meta-analysis of 13 studies; in the 5 studies measuring hypertrophy, no difference between free-weight and machine training (SMD -0.055, p=0.75)."
+  },
+  {
+   "cite": "Kholinne E, Zulkarnain RF, Sun YC, Lim S, Chun JM, Jeon IH. (2018) The different role of each head of the triceps brachii muscle in elbow extension. Acta Orthopaedica et Traumatologica Turcica 52(3):201-205.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6136322",
+   "type": "biomech",
+   "finding": "Describes the long head as the only bi-articular (shoulder-crossing) triceps head and shows its length changes with shoulder elevation; it does not test shoulder extension directly.",
+   "id": "s21"
+  }
+ ]
+}
