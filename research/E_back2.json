@@ -518,7 +518,7 @@
       "forearm_flex": 1
      },
      "basis": "biomech",
-     "summaryDe": "Trainiert die Handgelenkstrecker an der Unterarm-Außenseite (z. B. Extensor carpi radialis/ulnaris). Diese Muskeln sind nicht in der Muskelliste und keiner Kategorie sinnvoll zuzuordnen ('forearm_flex' sind die Beuger, der Brachioradialis bewegt das Handgelenk nicht); daher keine Zuordnung. Training steigerte in einer Studie die Kraft im Handgelenkstrecken, Muskelgröße wurde nicht gemessen.",
+     "summaryDe": "Trainiert die Handgelenkstrecker an der Unterarm-Außenseite (z. B. Extensor carpi radialis/ulnaris). In der App zählt das unter „Unterarm“, weil die Strecker keine eigene Kategorie haben. Eine Studie zeigte mehr Kraft beim Handgelenkstrecken; Muskelwachstum wurde nicht gemessen.",
      "sourceIds": [
       "s19"
      ]
