@@ -1,0 +1,364 @@
+{
+ "exercises": [
+  {
+   "nameEn": "Dragon Flag",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Dragon Flag",
+     "labelEn": "Dragon Flag",
+     "targets": {
+      "abs": 1,
+      "obliques": 0.5,
+      "lats": 0.5,
+      "rectus_femoris": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Keine Studie zum Dragon Flag gefunden; abgeleitet aus Ab-Wheel/Roll-out und beidseitigem Beinheben: Der gerade Bauchmuskel muss den gestreckten Körper gegen ein sehr langes Hebelgewicht halten (Anti-Hohlkreuz), die Schrägen helfen. Die Latissimus-Muskeln halten den Körper über die Schultern hoch, die Hüftbeuger (Iliopsoas, nicht in der Liste; Rectus femoris nur anteilig) verhindern, dass die Beine absacken.",
+     "sourceIds": [
+      "s1",
+      "s2",
+      "s4"
+     ]
+    }
+   ],
+   "myths": [
+    "Es gibt keine EMG- oder Wachstumsstudie zum Dragon Flag – Aussagen wie 'die beste Bauchübung überhaupt' sind nicht belegt; sie ist vor allem sehr schwer."
+   ]
+  },
+  {
+   "nameEn": "Cable Crunch",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Kabel-Crunch",
+     "labelEn": "Cable Crunch",
+     "targets": {
+      "abs": 1,
+      "obliques": 0.5
+     },
+     "basis": "mixed",
+     "summaryDe": "Ein Crunch mit Zusatzlast: Ziel ist der gerade Bauchmuskel (Wirbelsäule einrollen, nicht aus der Hüfte beugen), die Schrägen helfen. Eigene Studien zum Kabel-Crunch fehlen; der normale Crunch aktivierte den geraden Bauchmuskel stark und ließ die Hüftbeuger vergleichsweise ruhig.",
+     "sourceIds": [
+      "s3",
+      "s5",
+      "s6"
+     ]
+    }
+   ],
+   "myths": []
+  },
+  {
+   "nameEn": "Ab Wheel Rollout",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Ab Wheel (Rollout)",
+     "labelEn": "Ab Wheel Rollout",
+     "targets": {
+      "abs": 1,
+      "obliques": 0.5,
+      "lats": 0.5
+     },
+     "basis": "mixed",
+     "summaryDe": "Roll-outs gehörten in EMG-Studien zu den stärksten Übungen für geraden und schrägen Bauchmuskel bei geringer Hüftbeuger-Aktivität, und 10 Wochen Training auf Rollplattformen ließen den geraden Bauchmuskel (und den inneren Schrägen) im Ultraschall wachsen. Der Latissimus arbeitet mit, weil er die Arme gegen das Wegrollen zurückzieht.",
+     "sourceIds": [
+      "s1",
+      "s2",
+      "s7",
+      "s5"
+     ]
+    }
+   ],
+   "myths": [
+    "Eine unveröffentlichte Masterarbeit fand beim knienden Ab Wheel sogar weniger Aktivität im oberen geraden Bauchmuskel als beim Crunch – die Datenlage zur Aktivierung ist also nicht einheitlich, die Wachstumsdaten (Rollplattformen) sprechen aber für die Übung."
+   ]
+  },
+  {
+   "nameEn": "Russian Twist",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Russian Twist",
+     "labelEn": "Russian Twist",
+     "targets": {
+      "obliques": 1,
+      "abs": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Keine EMG- oder Wachstumsstudie gefunden; die Rumpfdrehung erfolgt anatomisch durch äußeren und inneren schrägen Bauchmuskel, der gerade Bauchmuskel hält die zurückgelehnte Position. Mit angehobenen Füßen arbeiten zusätzlich die Hüftbeuger statisch (nicht in der Liste). Eine kleine Trainingsstudie (Gangal & Raj 2025, IJFMR) maß nur Rumpfausdauer/Leistung, keine Muskeln.",
+     "sourceIds": []
+    }
+   ],
+   "myths": [
+    "Muskelbezogene Aussagen zum Russian Twist stammen fast nur aus Fitness-Webseiten; belastbare EMG-Daten aus Fachzeitschriften wurden nicht gefunden."
+   ]
+  },
+  {
+   "nameEn": "Lying Leg Raise",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Beinheben liegend",
+     "labelEn": "Lying Leg Raise",
+     "targets": {
+      "abs": 1,
+      "obliques": 0.5,
+      "rectus_femoris": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Die Beine heben eigentlich die Hüftbeuger (vor allem Iliopsoas, nicht in der Liste; Rectus femoris anteilig). Der gerade Bauchmuskel arbeitet beim beidseitigen Beinheben deutlich mit, um das Becken zu stabilisieren, wurde aber im Ultraschall weniger stark verkürzt als beim Crunch oder Sit-up.",
+     "sourceIds": [
+      "s4",
+      "s6"
+     ]
+    }
+   ],
+   "myths": [
+    "'Beinheben trainiert den unteren Bauch': Akut zeigte sich nur eine leichte Verschiebung zum unteren Abschnitt, insgesamt arbeitet der gerade Bauchmuskel beim Crunch stärker; Studien zu regional unterschiedlichem Wachstum fehlen."
+   ]
+  },
+  {
+   "nameEn": "Hanging Knee Raise",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Knieheben hängend",
+     "labelEn": "Hanging Knee Raise",
+     "targets": {
+      "abs": 1,
+      "obliques": 0.5,
+      "rectus_femoris": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Hängendes Knieheben (in Schlaufen) gehörte zu den Übungen mit der höchsten Aktivität des geraden und beider schrägen Bauchmuskeln. Die Hüftbeuger (Iliopsoas, Rectus femoris) heben die Knie; der Bauch arbeitet vor allem, wenn das Becken am Ende eingerollt wird. Unterarme/Griff und Latissimus halten den Körper.",
+     "sourceIds": [
+      "s1",
+      "s5",
+      "s4"
+     ]
+    }
+   ],
+   "myths": []
+  },
+  {
+   "nameEn": "Captain's Chair Knee Raise",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Knieheben am Dipbarren",
+     "labelEn": "Captain's Chair Knee Raise",
+     "targets": {
+      "abs": 1,
+      "obliques": 0.5,
+      "rectus_femoris": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Am Captain's Chair war die Aktivität des äußeren Schrägen und des Rectus femoris höher als beim Crunch, die des geraden Bauchmuskels ähnlich (nur unveröffentlichte Masterarbeit). Mechanisch wie hängendes Knieheben: Hüftbeuger bewegen die Beine, der Bauch rollt das Becken ein.",
+     "sourceIds": [
+      "s5",
+      "s1"
+     ]
+    }
+   ],
+   "myths": []
+  },
+  {
+   "nameEn": "Pallof Press",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Pallof Press",
+     "labelEn": "Pallof Press",
+     "targets": {
+      "obliques": 1,
+      "abs": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Keine belastbare EMG- oder Wachstumsstudie zur Pallof Press gefunden. Als Anti-Rotations-Übung müssen vor allem die schrägen Bauchmuskeln (v. a. innerer Schräger der Gegenseite) die Drehung verhindern; beim verwandten einarmigen Kabeldrücken im Stand waren der innere Schräge und der Latissimus der Gegenseite stark aktiv. Die Last ist meist gering, der Wachstumsreiz daher vermutlich klein.",
+     "sourceIds": [
+      "s8"
+     ]
+    }
+   ],
+   "myths": [
+    "Pallof Press als 'beste Oblique-Übung' ist nicht belegt; die einzige gefundene Trainingsstudie maß keine Muskeln, und eine Pilotstudie (4 Personen) deutete eher auf mehr Aktivität bei rotierender als bei anti-rotierender Ausführung hin."
+   ]
+  },
+  {
+   "nameEn": "Dumbbell Side Bend",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Seitbeugen KH",
+     "labelEn": "Dumbbell Side Bend",
+     "targets": {
+      "obliques": 1
+     },
+     "basis": "biomech",
+     "summaryDe": "Keine Studie zum Seitbeugen mit Kurzhantel gefunden; anatomisch erzeugen die schrägen Bauchmuskeln der Gegenseite zur Hantel die Seitneigung, unterstützt vom Quadratus lumborum (nicht in der Liste) und seitlichen Rückenstreckerfasern. Der gerade Bauchmuskel trägt wenig bei.",
+     "sourceIds": []
+    }
+   ],
+   "myths": [
+    "Die Behauptung, Seitbeugen machten die Taille 'breit', ist nicht untersucht – es gibt weder Belege dafür noch dagegen."
+   ]
+  },
+  {
+   "nameEn": "Cable Woodchopper",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Holzhacker Kabel",
+     "labelEn": "Cable Woodchopper",
+     "targets": {
+      "obliques": 1,
+      "abs": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Keine EMG- oder Wachstumsstudie zum Kabel-Holzhacker gefunden (nur Studien zur Messzuverlässigkeit). Die diagonale Rumpfdrehung mit Beugung trainiert anatomisch vor allem die schrägen Bauchmuskeln, der gerade Bauchmuskel hilft bei der Beugung; Schultern, Latissimus und Hüfte bewegen je nach Ausführung mit.",
+     "sourceIds": []
+    }
+   ],
+   "myths": []
+  },
+  {
+   "nameEn": "Sit-up",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Sit-ups",
+     "labelEn": "Sit-up",
+     "targets": {
+      "abs": 1,
+      "obliques": 0.5,
+      "rectus_femoris": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Der gerade Bauchmuskel arbeitet beim Sit-up stark (im Ultraschall ähnlich wie beim Crunch), die Schrägen helfen. Der zweite Teil der Bewegung (Oberkörper aufrichten) kommt aber aus den Hüftbeugern: Iliopsoas (nicht in der Liste) und Rectus femoris sind deutlich aktiver als beim Crunch, besonders mit fixierten Füßen.",
+     "sourceIds": [
+      "s4",
+      "s3",
+      "s6",
+      "s9"
+     ]
+    }
+   ],
+   "myths": [
+    "'Sit-ups trainieren nur die Hüftbeuger' stimmt nicht: Die Bauchmuskeln waren in Studien bei Sit-ups stark aktiv; die Hüftbeuger kommen nur zusätzlich hinzu."
+   ]
+  },
+  {
+   "nameEn": "Decline Sit-up",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Sit-ups Negativbank",
+     "labelEn": "Decline Sit-up",
+     "targets": {
+      "abs": 1,
+      "obliques": 0.5,
+      "rectus_femoris": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Auf der Negativbank war die Aktivität des äußeren Schrägen höher und die des Rectus femoris etwa fünfmal so hoch wie beim Crunch, der gerade Bauchmuskel war ähnlich aktiv (unveröffentlichte Masterarbeit). Die Schräglage macht die Übung also vor allem für die Hüftbeuger schwerer.",
+     "sourceIds": [
+      "s5",
+      "s4"
+     ]
+    }
+   ],
+   "myths": [
+    "Mehr Neigung = mehr Bauch? Laut den vorhandenen Daten steigt vor allem die Hüftbeuger-Arbeit, nicht die des geraden Bauchmuskels."
+   ]
+  },
+  {
+   "nameEn": "Bicycle Crunch",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Fahrrad-Crunches",
+     "labelEn": "Bicycle Crunch",
+     "targets": {
+      "abs": 1,
+      "obliques": 0.5,
+      "rectus_femoris": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Trainiert den geraden Bauchmuskel etwa wie ein normaler Crunch; die schrägen Bauchmuskeln helfen bei der Drehung, waren aber nicht signifikant aktiver als beim Crunch. Durch das Radeln der Beine arbeitet der Rectus femoris (Hüftbeuger) deutlich mehr.",
+     "sourceIds": [
+      "s5"
+     ]
+    }
+   ],
+   "myths": [
+    "Der Ruf als 'beste Bauchübung' geht auf eine nicht begutachtete ACE-Untersuchung zurück; in der späteren UW-La-Crosse-Masterarbeit lag der Fahrrad-Crunch für den geraden Bauchmuskel und den äußeren Schrägen nicht über dem normalen Crunch, nur der Rectus femoris war höher."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "cite": "Escamilla RF et al. (2006) Electromyographic analysis of traditional and nontraditional abdominal exercises: implications for rehabilitation and training. Physical Therapy 86(5):656-671.",
+   "url": "https://scholars.csus.edu/esploro/outputs/journalArticle/Electromyographic-Analysis-of-Traditional-and-Nontraditional/99257847129401671",
+   "type": "EMG",
+   "finding": "In 21 adults, Power Wheel exercises (roll-out, pike, knee-up), hanging knee-up with straps and 30-degree reverse crunch produced the highest rectus abdominis, oblique and latissimus activity; rectus femoris was highest in Power Wheel pike/knee-up, reverse crunch and bent-knee sit-up (abstract read; roll-out values not reported separately)."
+  },
+  {
+   "id": "s2",
+   "cite": "Escamilla RF et al. (2010) Core muscle activation during Swiss ball and traditional abdominal exercises. Journal of Orthopaedic & Sports Physical Therapy 40(5):265-276.",
+   "url": "https://data.zhenzhi.com/details/1/910696228",
+   "type": "EMG",
+   "finding": "Swiss-ball roll-out and pike were the most effective of 10 exercises for upper/lower rectus abdominis, obliques and latissimus, while rectus femoris and lumbar paraspinal activity stayed low in the roll-out."
+  },
+  {
+   "id": "s3",
+   "cite": "Escamilla RF et al. (2006) An electromyographic analysis of commercial and common abdominal exercises: implications for rehabilitation and training. Journal of Orthopaedic & Sports Physical Therapy 36(2):45-57.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16494072/",
+   "type": "EMG",
+   "finding": "Rectus abdominis activity was highest for Ab Slide, Torso Track, crunch and Ab Roller; obliques were high in crunch and bent-knee sit-up; rectus femoris was among the highest in the bent-knee sit-up."
+  },
+  {
+   "id": "s4",
+   "cite": "Andersson EA, Nilsson J, Ma Z, Thorstensson A (1997) Abdominal and hip flexor muscle activation during various training exercises. European Journal of Applied Physiology 75:115-123.",
+   "url": "https://data.zhenzhi.com/details/1/896420912",
+   "type": "EMG",
+   "finding": "In 38 sit-up and leg-lift variants, hip flexors (iliacus, rectus femoris, sartorius) were highly active only when the hip flexed; abdominals were strongly active in both trunk- and hip-flexion sit-ups; bilateral (not unilateral) leg lifts required abdominal activation; fixed/flexed legs increased hip flexor but not abdominal activity."
+  },
+  {
+   "id": "s5",
+   "cite": "Stenger EM (2013) Electromyographic comparison of a variety of abdominal exercises to the traditional crunch. Master's thesis, University of Wisconsin-La Crosse (unpublished, not peer-reviewed).",
+   "url": "https://minds.wisc.edu/items/13f23340-bc92-4049-9c47-6fcc60df9852",
+   "type": "EMG",
+   "finding": "In 14 subjects no exercise exceeded the crunch for upper/lower rectus abdominis; bicycle crunch had higher rectus femoris only, captain's chair and decline curl-up higher external oblique and rectus femoris (decline ~5x crunch RF), kneeling ab wheel lower upper-RA but higher external oblique."
+  },
+  {
+   "id": "s6",
+   "cite": "Gomirato AP, Grenier SG (2023) Diagnostic ultrasound shows preferential activation of rectus abdominis segments with exercises targeting upper versus lower segments. International Journal of Exercise Science 16(1):1077-1086.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10824285/",
+   "type": "EMG",
+   "finding": "Acute ultrasound in 15 subjects: rectus abdominis thickening was ~36% greater in a crunch and ~32% greater in a sit-up than in a leg raise, with a slight bias toward the segment nearest the moving load."
+  },
+  {
+   "id": "s7",
+   "cite": "Takai Y et al. (2017) Effect of core training on trunk flexor musculature in male soccer players. Sports Medicine International Open 1:E147-E154.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226075",
+   "type": "hypertrophy-US",
+   "finding": "10 weeks of wheeled-platform training (roll-outs and related exercises) increased rectus abdominis thickness at all sites and internal oblique thickness, whereas plank/push-up training increased only internal oblique; external oblique did not change."
+  },
+  {
+   "id": "s8",
+   "cite": "Vera-Garcia FJ, Santana JC, Gray JR, McGill SM (2005) Trunk and shoulder muscle response comparing one repetition maximum bench and standing cable press. ISB XXth Congress / ASB 29th Annual Meeting (conference abstract).",
+   "url": "https://media.isbweb.org/images/conf/2005/abstracts/0108.pdf",
+   "type": "EMG",
+   "finding": "In a single-arm standing cable press (an anti-rotation load related to, not identical with, the Pallof press), the contralateral abdominals and latissimus were more active than in bench press, with left internal oblique about as active as the anterior deltoid."
+  },
+  {
+   "id": "s9",
+   "cite": "Andersson E, Oddsson L, Grundström H, Thorstensson A (1995) The role of the psoas and iliacus muscles for stability and movement of the lumbar spine, pelvis and hip. Scandinavian Journal of Medicine & Science in Sports 5(1):10-16.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7882121/",
+   "type": "EMG",
+   "finding": "Fine-wire EMG showed psoas and iliacus are coactivated when hip flexor torque is needed, and their contributions during sit-ups changed with range of motion and leg position/support."
+  }
+ ]
+}

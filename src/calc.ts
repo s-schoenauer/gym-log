@@ -208,13 +208,19 @@ export function subMuscleSets(d: Data, p: Period) {
 /** Lower case, umlauts/accents folded ("Schrägbank" → "schragbank", "ß" → "ss"). */
 export const fold = (s: string) => s.toLowerCase().replace(/ß/g, 'ss').normalize('NFD').replace(/[̀-ͯ]/g, '');
 
-/** Every word of the query must appear in the name (DE/EN), equipment or a trained muscle. */
+/** Every word of the query must appear in the name (DE/EN), equipment or a directly trained muscle. */
 export function matchesQuery(e: Exercise, words: string[], labels: { equip: string[]; muscles: string[] }) {
   if (!words.length) return true;
   const t = effectiveTargets(e);
-  const hay = fold([e.nameDe, e.nameEn, e.gymNote, ...labels.equip, ...labels.muscles.filter((_, i) => t[SUB_MUSCLES[i]])].join(' '));
+  const hay = fold([e.nameDe, e.nameEn, e.gymNote, ...labels.equip, ...labels.muscles.filter((_, i) => t[SUB_MUSCLES[i]] === 1)].join(' '));
   return words.every((w) => hay.includes(w));
 }
+
+/** Search hits in the exercise name rank above hits via muscle or equipment. */
+export const nameMatches = (e: Exercise, words: string[]) => {
+  const n = fold(`${e.nameDe} ${e.nameEn}`);
+  return words.length > 0 && words.every((w) => n.includes(w));
+};
 
 /** 0–1: how much two exercises share their muscle profile (overlap of the weighted targets). */
 export function similarity(a: Exercise, b: Exercise) {

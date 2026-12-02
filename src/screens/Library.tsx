@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { db, type Exercise, type Muscle, type Equipment } from '../db';
 import { type Data, activeWorkout, addExerciseToWorkout, addPlanItem, createExercise, updateExercise, lastPerformance, setLanguage, planItemsOf } from '../repo';
 import { useT, exName, setText, num, dicts } from '../i18n';
-import { effectiveTargets, fold, matchesQuery } from '../calc';
+import { effectiveTargets, fold, matchesQuery, nameMatches } from '../calc';
 import { SUB_MUSCLES, SUB_LABELS, GROUP_OF, type SubMuscle } from '../muscles';
 import { go } from '../App';
 import { Icon, Sheet, Toaster, toast } from '../ui';
@@ -35,7 +35,7 @@ export function Library({ d, q }: { d: Data; q: URLSearchParams }) {
       if (subM && effectiveTargets(e)[subM] !== 1) return false;
       return true;
     })
-    .sort((a, b) => (pick ? b.isMine - a.isMine : 0) || exName(a, lang).localeCompare(exName(b, lang)));
+    .sort((a, b) => Number(nameMatches(b, words)) - Number(nameMatches(a, words)) || (pick ? b.isMine - a.isMine : 0) || exName(a, lang).localeCompare(exName(b, lang)));
   const primaries = (e: Exercise) => (Object.entries(effectiveTargets(e)) as [SubMuscle, number][]).filter(([, w]) => w === 1).map(([m]) => SUB_LABELS[lang][m]).slice(0, 3).join(', ');
   const pickGroup = (g: 'mine' | 'all' | Muscle) => { setFilter(g); setSubM(null); setQuery(''); };
 

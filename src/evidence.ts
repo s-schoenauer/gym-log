@@ -1197,6 +1197,2391 @@ export const EVIDENCE: Record<string, Evidence> = {
    }
   ],
   "myths": []
+ },
+ "incline_chest_press_machine": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Schrägbank-Brustpresse (Maschine)",
+    "labelEn": "Incline machine chest press",
+    "targets": {
+     "pec_clav": 1,
+     "pec_sternal": 1,
+     "delt_ant": 0.5,
+     "tri_lat_med": 0.5
+    },
+    "basis": "mixed",
+    "summaryDe": "Wie beim Schrägbankdrücken mit Hantel: Um 30° ist die obere Brust im EMG am aktivsten, und im Trainingsversuch wuchs die obere Brust mit Schrägbank stärker. Ist die Maschine deutlich steiler (≥45°), übernimmt zunehmend die vordere Schulter; Maschinen bauen laut Meta-Analyse genauso Muskeln auf wie freie Gewichte.",
+    "sourceIds": [
+     "D_s1",
+     "D_s2",
+     "D_s3",
+     "D_s4",
+     "D_s6"
+    ]
+   }
+  ],
+  "myths": [
+   "Eine direkte Studie zur Schrägbank-Maschine gibt es nicht; die Zuordnung ist von der Schrägbank mit Langhantel/Kurzhantel übertragen."
+  ]
+ },
+ "iso_lateral_chest_press": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Iso-Lateral Brustpresse (konvergierend)",
+    "labelEn": "Iso-lateral converging chest press",
+    "targets": {
+     "pec_sternal": 1,
+     "pec_clav": 0.5,
+     "delt_ant": 0.5,
+     "tri_lat_med": 0.5
+    },
+    "basis": "mixed",
+    "summaryDe": "Trainiert wie jede Brustpresse vor allem die Brust, dazu vordere Schulter und Trizeps. Zur plate-loaded, konvergierenden Maschine selbst gibt es keine Studie; Maschinen- und Freihanteltraining führten in einer Meta-Analyse zu gleichem Muskelwachstum.",
+    "sourceIds": [
+     "D_s6",
+     "D_s5"
+    ]
+   }
+  ],
+  "myths": [
+   "‚Die konvergierende Bewegungsbahn trifft die innere Brust stärker‘ ist nicht belegt – keine Studie zeigt, dass sich der innere Brustrand gezielt trainieren lässt."
+  ]
+ },
+ "decline_bench_press": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Negativbank (ca. -15° bis -30°)",
+    "labelEn": "Decline bench",
+    "targets": {
+     "pec_sternal": 1,
+     "pec_clav": 0.5,
+     "delt_ant": 0.5,
+     "tri_lat_med": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Trainiert die Brust ähnlich wie Flachbankdrücken; die vordere Schulter ist im EMG weniger aktiv als bei Schrägbank. Dass die untere Brust bei Negativbank deutlich mehr arbeitet als flach, zeigte sich in den EMG-Studien nicht klar.",
+    "sourceIds": [
+     "D_s4",
+     "D_s16",
+     "D_s1"
+    ]
+   }
+  ],
+  "myths": [
+   "‚Negativbankdrücken ist DIE Übung für die untere Brust‘: Im EMG war der untere Brustanteil bei -15° etwa gleich aktiv wie flach (Lauver 2016). Wachstumsstudien zur Negativbank fehlen ganz."
+  ]
+ },
+ "dumbbell_fly": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Fliegende mit Kurzhanteln (Flachbank)",
+    "labelEn": "Flat dumbbell fly",
+    "targets": {
+     "pec_sternal": 1,
+     "pec_clav": 0.5,
+     "delt_ant": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Brust und vordere Schulter sind ähnlich aktiv wie beim Bankdrücken (EMG), der Trizeps arbeitet kaum, die seitliche Schulter praktisch gar nicht. Wachstumsdaten speziell zu Fliegenden fehlen.",
+    "sourceIds": [
+     "D_s7",
+     "D_s26",
+     "D_s8"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "incline_dumbbell_fly": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Fliegende Schrägbank (ca. 30°)",
+    "labelEn": "Incline dumbbell fly (~30°)",
+    "targets": {
+     "pec_clav": 1,
+     "pec_sternal": 0.5,
+     "delt_ant": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Keine direkte Studie. Abgeleitet von Schrägbankdrücken (obere Brust im EMG bei ca. 30° am aktivsten, mittlere/untere Brust nimmt mit Neigung ab) und vom EMG flacher Fliegender.",
+    "sourceIds": [
+     "D_s1",
+     "D_s3",
+     "D_s7"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "low_to_high_cable_fly": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Kabel von unten nach oben",
+    "labelEn": "Cable fly low to high",
+    "targets": {
+     "pec_clav": 1,
+     "pec_sternal": 0.5,
+     "delt_ant": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Keine Studie hat diese Kabelvariante direkt gemessen. Die Armbahn nach vorn-oben entspricht der Faserrichtung des oberen (klavikulären) Brustanteils; gestützt nur indirekt durch Schrägbank-EMG und eine Studie zu regionaler Brustaktivierung, in der der klavikuläre Teil bei Armvorheben nur leicht stärker war.",
+    "sourceIds": [
+     "D_s1",
+     "D_s28"
+    ]
+   }
+  ],
+  "myths": [
+   "‚Tief nach hoch = obere Brust‘ ist plausibel (Faserrichtung), aber nicht direkt untersucht; die einzige regionale EMG-Studie fand bei Vorheben nur kleine Unterschiede zwischen den Brustanteilen."
+  ]
+ },
+ "high_to_low_cable_fly": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Kabel von oben nach unten",
+    "labelEn": "Cable fly high to low",
+    "targets": {
+     "pec_sternal": 1,
+     "pec_clav": 0.5,
+     "delt_ant": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Keine direkte Studie. Die Bewegung nach vorn-unten entspricht den unteren/mittleren (sternokostalen) Fasern; in einer regionalen EMG-Studie war der mittlere sternokostale Teil bei Streck- und Adduktionsaufgaben aktiver als der klavikuläre.",
+    "sourceIds": [
+     "D_s28",
+     "D_s7"
+    ]
+   }
+  ],
+  "myths": [
+   "‚Hoch nach tief = untere Brust‘ ist nur biomechanisch und durch isometrisches EMG gestützt, nicht durch Wachstumsstudien."
+  ]
+ },
+ "smith_machine_bench_press": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Bankdrücken an der Multipresse",
+    "labelEn": "Smith machine bench press",
+    "targets": {
+     "pec_sternal": 1,
+     "pec_clav": 0.5,
+     "delt_ant": 0.5,
+     "tri_lat_med": 0.5
+    },
+    "basis": "mixed",
+    "summaryDe": "Trainiert wie das Langhantel-Bankdrücken vor allem die Brust plus vordere Schulter und Trizeps. Nur die stabilisierende seitliche Schulter ist an der Multipresse weniger aktiv; Maschinen bauen laut Meta-Analyse gleich viel Muskel auf.",
+    "sourceIds": [
+     "D_s17",
+     "D_s6",
+     "D_s5"
+    ]
+   }
+  ],
+  "myths": [
+   "‚Multipresse baut weniger Muskeln als die freie Langhantel‘: Wachstumsdaten zeigen keinen Unterschied zwischen Maschinen und freien Gewichten; weniger Stabilisierungsarbeit betrifft vor allem Hilfsmuskeln."
+  ]
+ },
+ "smith_machine_incline_press": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Schrägbank an der Multipresse (ca. 30°)",
+    "labelEn": "Smith machine incline press (~30°)",
+    "targets": {
+     "pec_clav": 1,
+     "pec_sternal": 1,
+     "delt_ant": 0.5,
+     "tri_lat_med": 0.5
+    },
+    "basis": "mixed",
+    "summaryDe": "Wie Schrägbankdrücken mit Langhantel: obere Brust im EMG bei ca. 30° am aktivsten, im Trainingsversuch wuchs die obere Brust mit Schrägbank stärker. Steiler eingestellt (≥45°) wird es zunehmend eine Schulterübung.",
+    "sourceIds": [
+     "D_s1",
+     "D_s2",
+     "D_s3",
+     "D_s4",
+     "D_s17",
+     "D_s6"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "seated_dip_machine": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Dip-Maschine sitzend",
+    "labelEn": "Seated dip machine",
+    "targets": {
+     "tri_lat_med": 1,
+     "tri_long": 0.5,
+     "pec_sternal": 0.5,
+     "delt_ant": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Keine Studie zur Maschine selbst. Die Bewegung (Ellbogenstrecken, Oberarm von hinten nach unten an den Körper) entspricht dem aufrechten Barren-Dip, bei dem Trizeps, Brust und vordere Schulter im EMG aktiv sind; da kein Körpergewicht stabilisiert werden muss, ist der Trizeps die Hauptlast.",
+    "sourceIds": [
+     "D_s9"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "dumbbell_pullover": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Überzüge mit Kurzhantel",
+    "labelEn": "Dumbbell pullover",
+    "targets": {
+     "pec_sternal": 1,
+     "lats": 0.5,
+     "tri_long": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Ehrlich gesagt umstritten: Brust und Latissimus arbeiten beide. Im Vergleich zum Bankdrücken ist die Brust nur etwa halb so aktiv, Latissimus und langer Trizepskopf etwas mehr; gegenüber dem Latzug mit gestreckten Armen ist die Brust beim Pullover aktiver, der Latissimus weniger. Keine Wachstumsstudie.",
+    "sourceIds": [
+     "D_s21",
+     "D_s22",
+     "D_s23"
+    ]
+   }
+  ],
+  "myths": [
+   "Weder ‚reine Brustübung‘ noch ‚reine Rückenübung‘: EMG zeigt beide Muskeln aktiv, je nach Schulterwinkel unterschiedlich. Für den Latissimus ist Latzug mit gestreckten Armen im EMG stärker, für die Brust ist Bankdrücken stärker.",
+   "Dass Überzüge den Brustkorb ‚weiten‘, wird in keiner der gefundenen Studien untersucht."
+  ]
+ },
+ "cable_chest_press": {
+  "variants": [
+   {
+    "key": "seated",
+    "labelDe": "Sitzend/liegend (mit Rückenlehne oder Bank)",
+    "labelEn": "Seated or on a bench",
+    "targets": {
+     "pec_sternal": 1,
+     "pec_clav": 0.5,
+     "delt_ant": 0.5,
+     "tri_lat_med": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Mit Rückenstütze entspricht das Kabeldrücken mechanisch einer Brustpresse: Brust primär, vordere Schulter und Trizeps helfen. Keine eigene Studie; Maschinen-/Freihantelvergleiche zeigen gleiche Wachstumseffekte.",
+    "sourceIds": [
+     "D_s6"
+    ]
+   },
+   {
+    "key": "standing",
+    "labelDe": "Stehend (ohne Rückenstütze)",
+    "labelEn": "Standing",
+    "targets": {
+     "pec_sternal": 1,
+     "delt_ant": 1,
+     "pec_clav": 0.5,
+     "tri_lat_med": 0.5,
+     "obliques": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Stehend ist die Brust deutlich weniger aktiv als beim Bankdrücken, die vordere Schulter ähnlich stark, und die Rumpfmuskeln (v. a. schräge Bauchmuskeln) arbeiten viel mit. Das mögliche Gewicht wird durch die Rumpfstabilität begrenzt (EMG, einarmige Variante).",
+    "sourceIds": [
+     "D_s27"
+    ]
+   }
+  ],
+  "myths": [
+   "Stehendes Kabeldrücken ist kein vollwertiger Bankdrück-Ersatz für die Brust: Die Last ist durch die Stabilität begrenzt (1RM nur ca. ein Drittel des Körpergewichts)."
+  ]
+ },
+ "diamond_push_up": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Enge Liegestütze (Hände unter dem Brustbein)",
+    "labelEn": "Diamond / narrow push-up",
+    "targets": {
+     "pec_sternal": 1,
+     "tri_lat_med": 1,
+     "tri_long": 0.5,
+     "pec_clav": 0.5,
+     "delt_ant": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Enge Handstellung erhöht im EMG die Trizepsaktivität – aber auch die der Brust (beide Anteile) gegenüber weiten Liegestützen. Die vordere Schulter blieb gleich. Liegestütze allgemein bauen Brust und Trizeps ähnlich auf wie Bankdrücken.",
+    "sourceIds": [
+     "D_s18",
+     "D_s10"
+    ]
+   }
+  ],
+  "myths": [
+   "‚Enge Liegestütze sind eine reine Trizepsübung‘: Im EMG war auch die Brust bei enger Handstellung stärker aktiv als bei weiter (kleine Pilotstudie, n=8)."
+  ]
+ },
+ "overhead_press": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Schulterdrücken stehend mit Langhantel (vor dem Kopf)",
+    "labelEn": "Standing barbell overhead press",
+    "targets": {
+     "delt_ant": 1,
+     "delt_lat": 0.5,
+     "tri_lat_med": 0.5,
+     "pec_clav": 0.5,
+     "traps_upper": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Hauptmuskel ist die vordere Schulter; seitliche Schulter und Trizeps helfen deutlich (im Stehen ist die seitliche Schulter aktiver als im Sitzen). Vor dem Kopf arbeitet auch die Brust mit (gemessen als Brustmuskel insgesamt; obere Brust anatomisch begründet), der obere Trapez dreht das Schulterblatt nach oben.",
+    "sourceIds": [
+     "D_s20",
+     "D_s11",
+     "D_s26"
+    ]
+   }
+  ],
+  "myths": [
+   "Die hintere Schulter wird beim Schulterdrücken kaum trainiert (EMG ca. 11% MVIC); sie braucht eigene Übungen."
+  ]
+ },
+ "arnold_press": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Arnold Press (Kurzhanteln mit Drehung)",
+    "labelEn": "Arnold press",
+    "targets": {
+     "delt_ant": 1,
+     "delt_lat": 0.5,
+     "tri_lat_med": 0.5,
+     "pec_clav": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Keine Studie zur Arnold Press gefunden. Abgeleitet vom Kurzhantel-Schulterdrücken (vordere Schulter primär, seitliche Schulter und Trizeps als Helfer); die Startposition mit Ellbogen vorn betont zusätzlich das Armvorheben (vordere Schulter, obere Brust).",
+    "sourceIds": [
+     "D_s11",
+     "D_s26"
+    ]
+   }
+  ],
+  "myths": [
+   "‚Die Arnold Press trifft alle drei Schulterköpfe‘ ist nicht belegt – Drückübungen aktivieren die hintere Schulter im EMG nur wenig, und zur Drehung gibt es keine Daten."
+  ]
+ },
+ "smith_machine_shoulder_press": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Schulterdrücken an der Multipresse (sitzend)",
+    "labelEn": "Smith machine shoulder press (seated)",
+    "targets": {
+     "delt_ant": 1,
+     "delt_lat": 0.5,
+     "tri_lat_med": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Vordere Schulter primär, seitliche Schulter und Trizeps helfen. Geführte Stangen und Sitzen senken im EMG die Aktivität der stabilisierenden Muskeln etwas, Wachstumsunterschiede zu freien Gewichten sind aber nicht belegt.",
+    "sourceIds": [
+     "D_s20",
+     "D_s11",
+     "D_s6"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "lateral_raise_machine": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Seitheben an der Maschine",
+    "labelEn": "Machine lateral raise",
+    "targets": {
+     "delt_lat": 1,
+     "traps_upper": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Gleiche Gelenkbewegung wie Seitheben mit Hantel oder Kabel, bei denen die seitliche Schulter im EMG am aktivsten ist und gleich stark wuchs. Zur Maschine selbst gibt es keine Studie; der Widerstandsverlauf hängt vom Hersteller ab.",
+    "sourceIds": [
+     "D_s12",
+     "D_s13"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "bent_over_dumbbell_reverse_fly": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Vorgebeugt mit Kurzhanteln",
+    "labelEn": "Bent-over dumbbell reverse fly",
+    "targets": {
+     "delt_post": 1,
+     "upper_back": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Horizontales Abspreizen trainiert vor allem die hintere Schulter; mittlerer/unterer Trapez und Rhomboiden arbeiten beim Zurückführen deutlich mit. Gestützt durch EMG der Reverse-Butterfly-Maschine und der Bauchlage-Variante; ein neutraler Griff erhöhte die Aktivität der hinteren Schulter leicht.",
+    "sourceIds": [
+     "D_s15",
+     "D_s14",
+     "D_s25"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "cable_reverse_fly": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Reverse Flys am Kabelzug",
+    "labelEn": "Cable reverse fly",
+    "targets": {
+     "delt_post": 1,
+     "upper_back": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Gleiche Bewegung wie Reverse Butterfly/Reverse Flys: hintere Schulter primär, mittlerer/unterer Trapez und Rhomboiden helfen. Zum Kabel selbst keine Studie; die Zuordnung stützt sich auf EMG verwandter Varianten.",
+    "sourceIds": [
+     "D_s15",
+     "D_s14",
+     "D_s25"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "cable_upright_row": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Aufrechtes Rudern am Kabel",
+    "labelEn": "Cable upright row",
+    "targets": {
+     "delt_lat": 1,
+     "traps_upper": 1,
+     "delt_ant": 0.5,
+     "biceps": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Gleiche Bewegung wie mit Langhantel: seitliche Schulter und oberer Trapez sind die Hauptmuskeln, Bizeps hilft beim Beugen. Breiterer Griff erhöhte im EMG Schulter- und Trapezaktivität und senkte die Bizepsaktivität; zum Kabel gibt es keine eigene Studie.",
+    "sourceIds": [
+     "D_s19"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "barbell_upright_row": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Aufrechtes Rudern mit Langhantel",
+    "labelEn": "Barbell upright row",
+    "targets": {
+     "delt_lat": 1,
+     "traps_upper": 1,
+     "delt_ant": 0.5,
+     "biceps": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Seitliche Schulter und oberer Trapez arbeiten am stärksten, vordere Schulter und Bizeps helfen. Mit breiterem Griff (ca. doppelte Schulterbreite) stiegen Schulter- und Trapezaktivität, der Bizepsanteil sank.",
+    "sourceIds": [
+     "D_s19"
+    ]
+   }
+  ],
+  "myths": [
+   "‚Enger Griff trifft die Schultern besser‘: Im EMG war es umgekehrt – breiter Griff ergab mehr Aktivität in Schulter und Trapez."
+  ]
+ },
+ "landmine_press": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Landmine Press (stehend/kniend)",
+    "labelEn": "Landmine press",
+    "targets": {
+     "delt_ant": 1,
+     "pec_clav": 0.5,
+     "tri_lat_med": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Keine Studie zur Landmine Press gefunden. Die schräge Druckrichtung liegt zwischen Schrägbank und Überkopfdrücken; dort sind laut EMG vordere Schulter und obere Brust die Hauptmuskeln, der Trizeps hilft. Einarmig arbeiten zusätzlich die Rumpfmuskeln, der Sägemuskel (nicht in der Liste) wohl auch.",
+    "sourceIds": [
+     "D_s1"
+    ]
+   }
+  ],
+  "myths": [
+   "Beliebte Aussagen (z. B. ‚schulterschonender‘ oder ‚besser für den Serratus‘) sind für die Landmine Press nicht durch Studien belegt."
+  ]
+ },
+ "cable_front_raise": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Frontheben am Kabel",
+    "labelEn": "Cable front raise",
+    "targets": {
+     "delt_ant": 1,
+     "pec_clav": 0.5
+    },
+    "basis": "mixed",
+    "summaryDe": "Frontheben aktiviert im EMG die vordere Schulter am stärksten, die seitliche kaum. Die Mitarbeit der oberen Brust ist anatomisch begründet; zum Kabel gibt es keine eigene Studie.",
+    "sourceIds": [
+     "D_s13"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "plate_front_raise": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Frontheben mit Hantelscheibe",
+    "labelEn": "Plate front raise",
+    "targets": {
+     "delt_ant": 1,
+     "pec_clav": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Gleiche Bewegung wie Frontheben mit Hanteln (vordere Schulter im EMG am aktivsten); der neutrale Griff an der Scheibe ändert daran nach Gelenkmechanik wenig. Zur Scheibenvariante gibt es keine Studie.",
+    "sourceIds": [
+     "D_s13"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "cable_y_raise": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Y-Raise am Kabel (Arme schräg über Kopf)",
+    "labelEn": "Cable Y-raise",
+    "targets": {
+     "delt_lat": 1,
+     "delt_ant": 0.5,
+     "traps_upper": 0.5,
+     "upper_back": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Keine Studie zur Kabelvariante. Armheben schräg über Kopf (zwischen Seit- und Frontheben) trainiert seitliche und vordere Schulter; beim Hochrotieren des Schulterblatts helfen oberer und unterer Trapez. Die bekannte Y-Übung im EMG (Ekstrom 2003) wurde in Bauchlage gemacht, dort war der untere Trapez am aktivsten – stehend am Kabel ist der Zugwinkel ein anderer.",
+    "sourceIds": [
+     "D_s24",
+     "D_s13"
+    ]
+   }
+  ],
+  "myths": [
+   "‚Y-Raise = Übung für den unteren Trapez‘ stammt aus EMG in Bauchlage; ob das für die stehende Kabelvariante gilt, ist nicht untersucht."
+  ]
+ },
+ "chin_up": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "lats": 1,
+     "upper_back": 0.5,
+     "delt_post": 0.5,
+     "biceps": 0.5,
+     "brachialis": 0.5
+    },
+    "basis": "mixed",
+    "summaryDe": "Hauptziel ist der Latissimus; Bizeps und Brustmuskel waren im EMG beim Untergriff etwas aktiver als beim Obergriff, der untere Trapez etwas weniger. Dass Zugübungen die Armbeuger messbar wachsen lassen, zeigte eine Ultraschallstudie mit Latzug.",
+    "sourceIds": [
+     "E_s3",
+     "E_s4",
+     "E_s8"
+    ]
+   }
+  ],
+  "myths": [
+   "Untergriff ist kein reines 'Bizeps-Klimmziehen': Der Latissimus bleibt der aktivste Muskel (EMG)."
+  ]
+ },
+ "neutral_grip_pull_up": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "lats": 1,
+     "upper_back": 0.5,
+     "delt_post": 0.5,
+     "biceps": 0.5,
+     "brachialis": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Gleiche Hauptmuskeln wie bei anderen Klimmzügen: Latissimus vorn, Armbeuger und hintere Schulter helfen. Im EMG unterschieden sich Unter-, Ober- und Neutralgriff kaum; nur der mittlere Trapez war im Obergriff etwas aktiver.",
+    "sourceIds": [
+     "E_s4",
+     "E_s8"
+    ]
+   }
+  ],
+  "myths": [
+   "Dass der Neutralgriff den Brachioradialis besonders trainiert, ist nicht belegt: Seine Beteiligung war im EMG bei neutraler und supinierter Hand gleich."
+  ]
+ },
+ "close_grip_lat_pulldown": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "lats": 1,
+     "upper_back": 0.5,
+     "delt_post": 0.5,
+     "biceps": 0.5,
+     "brachialis": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Latissimus bleibt Hauptziel; enge und breite Griffe lieferten im EMG ähnliche Latissimus-Aktivität. Breiter Obergriff war in einer älteren Studie etwas höher, enger Griff aktivierte die Brust stärker.",
+    "sourceIds": [
+     "E_s1",
+     "E_s5",
+     "E_s8"
+    ]
+   }
+  ],
+  "myths": [
+   "'Enger Griff = untere Lats, breiter Griff = Breite' ist nicht belegt; die Griffbreite änderte die Latissimus-Aktivität kaum."
+  ]
+ },
+ "underhand_lat_pulldown": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "lats": 1,
+     "upper_back": 0.5,
+     "delt_post": 0.5,
+     "biceps": 0.5,
+     "brachialis": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Latissimus ist Hauptziel, im EMG aber etwas weniger aktiv als mit Obergriff. Die Bizepsaktivität war in den Studien entgegen der Erwartung nicht signifikant höher als im Obergriff.",
+    "sourceIds": [
+     "E_s2",
+     "E_s5",
+     "E_s6",
+     "E_s8"
+    ]
+   }
+  ],
+  "myths": [
+   "Untergriff-Latzug trainiert den Bizeps laut EMG nicht deutlich mehr als Obergriff."
+  ]
+ },
+ "single_arm_cable_pulldown": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "lats": 1,
+     "upper_back": 0.5,
+     "delt_post": 0.5,
+     "biceps": 0.5,
+     "brachialis": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Gleiche Bewegung wie der Latzug, nur einarmig: Latissimus vorn, hintere Schulter, mittlerer Rücken und Armbeuger helfen. Keine eigene Studie gefunden; beim Rudern unterschied sich einarmig vs. beidarmig im EMG nicht.",
+    "sourceIds": [
+     "E_s1",
+     "E_s9"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "iso_lateral_lat_pulldown": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "lats": 1,
+     "upper_back": 0.5,
+     "delt_post": 0.5,
+     "biceps": 0.5,
+     "brachialis": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Plate-loaded Latzugmaschine mit getrennten Griffen: gleiche Zuordnung wie Latzug. Keine eigene Studie zur Maschine; Maschinen und freie Gewichte bringen laut Meta-Analyse ähnliches Wachstum.",
+    "sourceIds": [
+     "E_s1",
+     "E_s20"
+    ]
+   }
+  ],
+  "myths": [
+   "Herstellerangaben zu speziellen 'Lat-Regionen' auf der Maschine sind nicht durch Studien gestützt."
+  ]
+ },
+ "straight_arm_pulldown": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "lats": 1,
+     "delt_post": 0.5,
+     "tri_long": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Reine Schulterstreckung mit gestrecktem Arm: Latissimus und großer Rundmuskel sind die stärksten Strecker, die hintere Schulter hilft; der lange Trizepskopf kreuzt das Schultergelenk und arbeitet mit. Bizeps praktisch unbeteiligt. Keine EMG- oder Wachstumsstudie zur Übung selbst gefunden.",
+    "sourceIds": [
+     "E_s12",
+     "E_s21"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "t_bar_row": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "lats": 1,
+     "upper_back": 1,
+     "delt_post": 0.5,
+     "biceps": 0.5,
+     "brachialis": 0.5,
+     "erectors": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Vorgebeugtes Rudern wie mit der Langhantel: Latissimus und mittlerer Rücken (Rhomboiden, mittlerer Trapez) vorn, hintere Schulter und Armbeuger helfen, der untere Rücken hält statisch. Keine eigene Studie zur T-Bar; abgeleitet vom vorgebeugten Langhantelrudern (EMG). Mit Brustauflage entfällt der Rückenstrecker.",
+    "sourceIds": [
+     "E_s7",
+     "E_s6"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "chest_supported_dumbbell_row": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "lats": 1,
+     "upper_back": 1,
+     "delt_post": 0.5,
+     "biceps": 0.5,
+     "brachialis": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Rudern mit Brustauflage: Latissimus und mittlerer Rücken vorn, hintere Schulter und Armbeuger helfen; der untere Rücken wird durch die Auflage entlastet. Keine eigene Studie; abgeleitet von Rudern-EMG (z. B. sitzendes Rudern).",
+    "sourceIds": [
+     "E_s6",
+     "E_s7",
+     "E_s11"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "iso_lateral_row": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "lats": 1,
+     "upper_back": 1,
+     "delt_post": 0.5,
+     "biceps": 0.5,
+     "brachialis": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Plate-loaded Rudermaschine mit Brustauflage: Zuordnung wie sitzendes Rudern. Keine eigene Studie; Maschinen bringen laut Meta-Analyse ähnliches Wachstum wie freie Gewichte. Ellbogen eng betont eher den Latissimus, weit eher mittleren Trapez und hintere Schulter.",
+    "sourceIds": [
+     "E_s6",
+     "E_s10",
+     "E_s20"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "iso_lateral_high_row": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "lats": 1,
+     "upper_back": 0.5,
+     "delt_post": 0.5,
+     "biceps": 0.5,
+     "brachialis": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Zug schräg von oben, mechanisch zwischen Latzug und Rudern: Latissimus vorn, mittlerer Rücken, hintere Schulter und Armbeuger helfen. Keine Studie zur Maschine gefunden; reine Ableitung aus Latzug- und Rudern-EMG.",
+    "sourceIds": [
+     "E_s1",
+     "E_s6",
+     "E_s20"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "pendlay_row": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "lats": 1,
+     "upper_back": 1,
+     "delt_post": 0.5,
+     "biceps": 0.5,
+     "brachialis": 0.5,
+     "erectors": 0.5
+    },
+    "basis": "mixed",
+    "summaryDe": "Vorgebeugtes Langhantelrudern mit Absetzen am Boden: Latissimus und mittlerer Rücken vorn, der untere Rücken arbeitet beim vorgebeugten Rudern deutlich mit (EMG ca. 43 % MVC, höchste Wirbelsäulenlast der verglichenen Ruderübungen). Zum Pendlay-Stil selbst keine eigene Studie.",
+    "sourceIds": [
+     "E_s7",
+     "E_s6"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "seal_row": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "lats": 1,
+     "upper_back": 1,
+     "delt_post": 0.5,
+     "biceps": 0.5,
+     "brachialis": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Rudern bäuchlings auf einer hohen Bank: wie Rudern mit Brustauflage, Latissimus und mittlerer Rücken vorn, ohne Belastung des unteren Rückens. Keine eigene Studie.",
+    "sourceIds": [
+     "E_s6",
+     "E_s7"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "meadows_row": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "lats": 1,
+     "upper_back": 1,
+     "delt_post": 0.5,
+     "biceps": 0.5,
+     "brachialis": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Einarmiges Rudern an der Landmine: Latissimus und mittlerer Rücken vorn, hintere Schulter und Armbeuger helfen; durch abgespreizten Ellbogen eher mehr mittlerer Rücken/hintere Schulter. Keine eigene Studie; einarmig vs. beidarmig unterschied sich im Rudern-EMG nicht. Der Rumpf wird meist abgestützt, daher kein Rückenstrecker.",
+    "sourceIds": [
+     "E_s9",
+     "E_s10"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "single_arm_cable_row": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "lats": 1,
+     "upper_back": 1,
+     "delt_post": 0.5,
+     "biceps": 0.5,
+     "brachialis": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Einarmiges Kabelrudern: Zuordnung wie sitzendes Kabelrudern (Latissimus und mittlerer Rücken vorn). Achtung: Stehend einarmig zeigte der Latissimus in einer Studie nur geringe Aktivität (ca. 15 % MVC), weil die Last durch die Rumpfstabilität begrenzt ist; die Bewertung gilt eher für die sitzende Variante.",
+    "sourceIds": [
+     "E_s6",
+     "E_s7",
+     "E_s9"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "inverted_row": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "lats": 1,
+     "upper_back": 1,
+     "delt_post": 0.5,
+     "biceps": 0.5,
+     "brachialis": 0.5,
+     "erectors": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Rudern im Hang mit Körpergewicht: Latissimus, mittlerer Trapez und hintere Schulter waren im EMG sehr hoch aktiv (ca. 100 % MVC), der Bizeps etwas weniger. Der obere Rückenstrecker war sogar aktiver als beim Langhantelrudern (statisches Halten); Wachstumsstudien fehlen.",
+    "sourceIds": [
+     "E_s13",
+     "E_s7"
+    ]
+   }
+  ],
+  "myths": [
+   "Rudern im Hang ist keine 'leichte Anfängerübung' ohne Rückenbelastung: Latissimus- und obere Rückenstrecker-Aktivität lagen im EMG über dem Langhantelrudern, die Lendenwirbel-Last war aber geringer."
+  ]
+ },
+ "dumbbell_shrug": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "traps_upper": 1,
+     "forearm_flex": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Hauptziel ist der obere Trapez: Das Schulterheben erzeugte im EMG die höchste Aktivität des oberen Trapez von zehn untersuchten Übungen; mittlerer und unterer Trapez werden dagegen kaum gezielt trainiert. Der Levator scapulae (nicht in der Liste) hilft; die Unterarmbeuger halten das Gewicht. Wachstumsstudien zu Shrugs gibt es nicht.",
+    "sourceIds": [
+     "E_s14",
+     "E_s15"
+    ]
+   }
+  ],
+  "myths": [
+   "Schulterkreisen beim Shrug bringt keinen nachgewiesenen Vorteil; das Heben nach oben ist die Arbeit.",
+   "Shrugs trainieren nicht 'den ganzen Trapez': mittlerer/unterer Trapez sind in anderen Übungen (z. B. Rudern, Reverse Fly) aktiver."
+  ]
+ },
+ "barbell_shrug": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "traps_upper": 1,
+     "forearm_flex": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Wie Kurzhantel-Shrugs: oberer Trapez ist Hauptziel (höchste EMG-Aktivität beim Schulterheben), die Unterarmbeuger halten die Last. Shrugs mit leicht abgespreizten Armen (ca. 30°) aktivierten in einer Reha-Studie oberen und unteren Trapez stärker als die Standardausführung.",
+    "sourceIds": [
+     "E_s14",
+     "E_s15"
+    ]
+   }
+  ],
+  "myths": [
+   "Schulterkreisen beim Shrug bringt keinen nachgewiesenen Vorteil."
+  ]
+ },
+ "good_morning": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "hamstrings": 1,
+     "erectors": 1,
+     "glutes": 0.5,
+     "adductors": 0.5
+    },
+    "basis": "mixed",
+    "summaryDe": "Hüftstreckung mit Last auf dem Rücken: Beinbeuger und Rückenstrecker waren im EMG stark aktiv und stiegen mit der Last; der Beinbeuger war aber weniger aktiv als beim Rumänischen Kreuzheben. Gesäß und großer Adduktor helfen als Hüftstrecker (biomechanisch; das Gesäß wurde nicht gemessen). Wachstumsstudien fehlen.",
+    "sourceIds": [
+     "E_s16",
+     "E_s17"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "rack_pull": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "glutes": 1,
+     "erectors": 1,
+     "hamstrings": 0.5,
+     "traps_upper": 0.5,
+     "forearm_flex": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Teilkreuzheben ab Kniehöhe: vor allem Hüftstreckung (Gesäß, Beinbeuger) und Rückenstrecker; der Quadrizeps fällt weitgehend weg, weil die Kniestreckung ab Boden fehlt. Oberer Trapez und Griff halten die schwere Last. Keine eigene Studie; abgeleitet vom Kreuzheben-EMG, in dem Quadrizeps und Adduktoren vor allem bei stark gebeugtem Knie aktiv waren.",
+    "sourceIds": [
+     "E_s18"
+    ]
+   }
+  ],
+  "myths": [
+   "Dass Rack Pulls den oberen Rücken 'massiv' aufbauen, ist nicht durch Studien belegt; Trapez und Rücken arbeiten vor allem statisch."
+  ]
+ },
+ "wrist_curl": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "forearm_flex": 1
+    },
+    "basis": "biomech",
+    "summaryDe": "Handgelenkbeugen trainiert die Handgelenk- und Fingerbeuger an der Unterarm-Innenseite. Wachstumsstudien fehlen; in einer Trainingsstudie steigerte zusätzliches Handgelenktraining die Kraft im Handgelenkbeugen, die Muskelgröße wurde nicht gemessen.",
+    "sourceIds": [
+     "E_s19"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "reverse_wrist_curl": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "forearm_flex": 1
+    },
+    "basis": "biomech",
+    "summaryDe": "Trainiert die Handgelenkstrecker an der Unterarm-Außenseite (z. B. Extensor carpi radialis/ulnaris). In der App zählt das unter „Unterarm“, weil die Strecker keine eigene Kategorie haben. Eine Studie zeigte mehr Kraft beim Handgelenkstrecken; Muskelwachstum wurde nicht gemessen.",
+    "sourceIds": [
+     "E_s19"
+    ]
+   }
+  ],
+  "myths": [
+   "Reverse Wrist Curls trainieren nicht den Brachioradialis gezielt; der wird über Ellbogenbeugen (z. B. Hammer-/Reverse-Curls) trainiert."
+  ]
+ },
+ "barbell_preacher_curl": {
+  "variants": [
+   {
+    "key": "ez_bar",
+    "labelDe": "SZ-Stange",
+    "labelEn": "EZ bar",
+    "targets": {
+     "biceps": 1,
+     "brachialis": 1,
+     "brachioradialis": 0.5
+    },
+    "basis": "mixed",
+    "summaryDe": "Trainiert Bizeps und Brachialis gleichwertig, Brachioradialis als Helfer; Scottcurls belasten vor allem die gestreckte Position und haben Wachstum distal bzw. im ganzen Oberarm gezeigt. Der halb-proniert Griff der SZ-Stange verkleinert theoretisch den Bizeps-Hebel etwas zugunsten Brachialis/Brachioradialis, aber im Stehen-Curl-Vergleich (Marcolin 2018) gab es keinen messbaren EMG-Unterschied zur geraden Stange – daher gleiche Zuordnung.",
+    "sourceIds": [
+     "F_s13",
+     "F_s5",
+     "F_s12",
+     "F_s14",
+     "F_s10",
+     "F_s16",
+     "F_s15"
+    ]
+   },
+   {
+    "key": "straight_bar",
+    "labelDe": "Gerade Stange",
+    "labelEn": "Straight bar",
+    "targets": {
+     "biceps": 1,
+     "brachialis": 1,
+     "brachioradialis": 0.5
+    },
+    "basis": "mixed",
+    "summaryDe": "Wie mit SZ-Stange: Bizeps und Brachialis primär, Brachioradialis als Helfer. Der voll supinierte Griff gibt dem Bizeps den größten Hebel (Murray 1995), der Unterschied zur SZ-Stange ist aber zu klein, um die Gewichtung zu ändern; Wahl nach Handgelenk-Komfort.",
+    "sourceIds": [
+     "F_s13",
+     "F_s5",
+     "F_s12",
+     "F_s14",
+     "F_s10",
+     "F_s16"
+    ]
+   }
+  ],
+  "myths": [
+   "Mythos 'Scottcurls trainieren nur den kurzen Bizepskopf': Studien messen Regionen (proximal/distal), nicht Köpfe; Preacher und Bayesian Curls wuchsen im direkten Vergleich gleich (Attarieh 2025).",
+   "SZ- vs. gerade Stange ist laut EMG eher eine Komfortfrage als eine Frage der Muskelauswahl (Marcolin 2018, nur stehende Curls)."
+  ]
+ },
+ "dumbbell_preacher_curl": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Einarmig an der Scottbank",
+    "labelEn": "One-arm on preacher bench",
+    "targets": {
+     "biceps": 1,
+     "brachialis": 1,
+     "brachioradialis": 0.5
+    },
+    "basis": "hypertrophy",
+    "summaryDe": "Einarmige Kurzhantel-Scottcurls belasten Bizeps und Brachialis vor allem nahe der Streckung; einarmige Scottcurl-Studien zeigten Dickenzuwachs von Bizeps und Brachialis, besonders distal bei Training im gestreckten Bereich. Brachioradialis hilft mit.",
+    "sourceIds": [
+     "F_s14",
+     "F_s13",
+     "F_s11",
+     "F_s5"
+    ]
+   }
+  ],
+  "myths": [
+   "Laut EMG (Oliveira 2009) ist der Bizeps beim Scottcurl nur im unteren, gestreckten Bereich stark gefordert; oben (Arm gebeugt) fällt die Spannung ab – die Gewichtung oben bringt wenig."
+  ]
+ },
+ "ez_bar_curl": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "biceps": 1,
+     "brachialis": 1,
+     "brachioradialis": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Klassischer Curl: Bizeps und Brachialis primär, Brachioradialis als Helfer. EMG zeigte keinen Unterschied zur geraden Stange und etwas mehr Aktivität als abwechselnde Kurzhantelcurls (EMG ≠ Wachstum).",
+    "sourceIds": [
+     "F_s10",
+     "F_s8",
+     "F_s15"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "incline_dumbbell_curl": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "biceps": 1,
+     "brachialis": 1,
+     "brachioradialis": 0.5
+    },
+    "basis": "hypertrophy",
+    "summaryDe": "Durch den nach hinten gestreckten Arm ist der Bizeps-Langkopf gedehnt; Bizeps und Brachialis primär. Wachstumsstudien sind gemischt: bei Frauen eher proximales Wachstum (Stavinski 2025) bzw. kein signifikantes (Zabaleta-Korta 2023); der verwandte Bayesian Curl wuchs gleich wie Scottcurls.",
+    "sourceIds": [
+     "F_s6",
+     "F_s12",
+     "F_s13",
+     "F_s11",
+     "F_s9"
+    ]
+   }
+  ],
+  "myths": [
+   "'Schrägbankcurls = langer Kopf / Peak' ist nicht belegt: gemessen wurden Regionen, nicht Köpfe, und der direkte Schulter-gestreckt-vs.-gebeugt-Vergleich (Attarieh 2025) fand keinen Unterschied."
+  ]
+ },
+ "cable_curl": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "biceps": 1,
+     "brachialis": 1,
+     "brachioradialis": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Bizeps und Brachialis primär, Brachioradialis als Helfer; Kabelcurls mit Untergriff zeigten bei Bodybuildern die höchste Bizeps- und auch Brachioradialis-Aktivität der getesteten Griffe (EMG).",
+    "sourceIds": [
+     "F_s8",
+     "F_s15"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "bayesian_cable_curl": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "biceps": 1,
+     "brachialis": 1,
+     "brachioradialis": 0.5
+    },
+    "basis": "hypertrophy",
+    "summaryDe": "Kabelcurl mit dem Rücken zum Kabel, Arm hinter dem Körper (Schulter gestreckt): Bizeps (alle Regionen) und Brachialis wuchsen in einer 10-Wochen-Studie deutlich – aber nicht mehr als bei Kabel-Scottcurls.",
+    "sourceIds": [
+     "F_s13"
+    ]
+   }
+  ],
+  "myths": [
+   "Bayesian Curls sind nicht nachweislich besser als Scottcurls: gleiches Wachstum und gleiche Kraftzuwächse bei gleichem Widerstandsprofil (Attarieh 2025)."
+  ]
+ },
+ "concentration_curl": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "biceps": 1,
+     "brachialis": 1,
+     "brachioradialis": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Keine direkte Wachstumsstudie; mechanisch ähnlich einem einarmigen Scottcurl (Oberarm abgestützt, Schulter leicht gebeugt). Daher Bizeps und Brachialis primär, Brachioradialis als Helfer.",
+    "sourceIds": [
+     "F_s11",
+     "F_s14",
+     "F_s15"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "spider_curl": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "biceps": 1,
+     "brachialis": 1,
+     "brachioradialis": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Keine direkte Studie; bauchlings auf der Schrägbank hängt der Arm senkrecht, Schulter gebeugt wie beim Scott-/Konzentrationscurl, die größte Last liegt aber bei ~90° Ellbogenbeugung. Bizeps und Brachialis primär, Brachioradialis als Helfer.",
+    "sourceIds": [
+     "F_s11",
+     "F_s15"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "reverse_curl": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Obergriff (proniert)",
+    "labelEn": "Pronated grip",
+    "targets": {
+     "brachialis": 1,
+     "brachioradialis": 1,
+     "biceps": 0.5
+    },
+    "basis": "mixed",
+    "summaryDe": "Mit Obergriff steigt der Brachioradialis-Anteil (EMG, Kleiber 2015), und der Bizeps verliert Hebel, weil sein Hebelarm in Supination am größten ist; der Brachialis beugt unabhängig von der Unterarmdrehung. Die Unterarm-/Handgelenksstrecker arbeiten haltend mit (nicht in der Taxonomie).",
+    "sourceIds": [
+     "F_s7",
+     "F_s16",
+     "F_s15"
+    ]
+   }
+  ],
+  "myths": [
+   "Achtung: Kleiber 2015 fand bei langsamen, leichten Beugungen keine geringere Bizeps-Aktivität im Obergriff – die Abwertung des Bizeps auf 0.5 beruht auf Hebelarm-Biomechanik, nicht auf Wachstumsdaten."
+  ]
+ },
+ "cable_rope_hammer_curl": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Neutralgriff am Seil",
+    "labelEn": "Neutral grip, rope",
+    "targets": {
+     "biceps": 1,
+     "brachialis": 1,
+     "brachioradialis": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Gleiche Zuordnung wie normale Curls: Bizeps und Brachialis primär, Brachioradialis als Helfer. EMG-Studien zeigen, dass der Neutralgriff den Brachioradialis NICHT stärker fordert als der Untergriff – nur der Obergriff tut das.",
+    "sourceIds": [
+     "F_s7",
+     "F_s8",
+     "F_s15"
+    ]
+   }
+  ],
+  "myths": [
+   "Mythos 'Hammercurls = Brachioradialis/Brachialis-Übung': Laut EMG (Kleiber 2015, Coratella 2023) erhöht der Neutralgriff die Brachioradialis-Aktivität gegenüber Untergriff nicht."
+  ]
+ },
+ "drag_curl": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "biceps": 1,
+     "brachialis": 1,
+     "brachioradialis": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Keine Studie; die Stange wird am Körper hochgezogen, die Ellbogen wandern nach hinten (Schulterstreckung), was den Bizeps-Langkopf oben verkürzt und den Widerstand im oberen Bereich reduziert. Zuordnung wie normale Curls (Bizeps, Brachialis, Brachioradialis als Helfer).",
+    "sourceIds": [
+     "F_s15",
+     "F_s16"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "zottman_curl": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "biceps": 1,
+     "brachialis": 1,
+     "brachioradialis": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Keine direkte Studie: hoch mit Untergriff (Bizeps, Brachialis), ab mit Obergriff (mehr Brachioradialis laut EMG für Obergriff). Da die exzentrische Phase mit dem gleichen Gewicht submaximal ist, bleibt der Brachioradialis Helfer; die Handgelenksstrecker arbeiten zusätzlich (nicht in der Taxonomie).",
+    "sourceIds": [
+     "F_s7",
+     "F_s16"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "rope_triceps_pushdown": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "tri_lat_med": 1,
+     "tri_long": 1
+    },
+    "basis": "hypertrophy",
+    "summaryDe": "Trizepsdrücken (Arm neben dem Körper) ließ in Maeo 2023 den langen Kopf um ~20 % und Lateral/Medial um ~10 % wachsen – also alle Köpfe, nur weniger als die Überkopf-Variante. Das Seil statt der Stange ist nicht separat untersucht.",
+    "sourceIds": [
+     "F_s1",
+     "F_s17",
+     "F_s20"
+    ]
+   }
+  ],
+  "myths": [
+   "Mythos 'Pushdowns trainieren den langen Kopf nicht': In Maeo 2023 wuchs der lange Kopf auch bei Pushdowns deutlich, nur weniger als überkopf."
+  ]
+ },
+ "reverse_grip_triceps_pushdown": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Untergriff",
+    "labelEn": "Supinated grip",
+    "targets": {
+     "tri_lat_med": 1,
+     "tri_long": 1
+    },
+    "basis": "emg",
+    "summaryDe": "Alle Trizepsköpfe arbeiten wie beim normalen Pushdown. Ein supinierter Griff mit Griff/Stange erhöhte im EMG die Aktivität des langen Kopfes, erlaubte aber weniger Wiederholungen; der mediale Kopf wurde nicht gemessen.",
+    "sourceIds": [
+     "F_s19",
+     "F_s1"
+    ]
+   }
+  ],
+  "myths": [
+   "'Untergriff trifft den medialen Kopf' ist nicht belegt – die einzige gefundene EMG-Studie (Villalba 2024) maß den medialen Kopf gar nicht und sah eher mehr langen Kopf."
+  ]
+ },
+ "overhead_cable_triceps_extension": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "tri_long": 1,
+     "tri_lat_med": 1
+    },
+    "basis": "hypertrophy",
+    "summaryDe": "Arm über Kopf dehnt den langen Kopf; in Maeo 2023 wuchs der lange Kopf ~1,5-mal und Lateral/Medial ~1,4-mal so stark wie bei Pushdowns. Bei Anfängerinnen über 6 Wochen (Stasinaki 2018) war der Unterschied nicht signifikant.",
+    "sourceIds": [
+     "F_s1",
+     "F_s17"
+    ]
+   }
+  ],
+  "myths": [
+   "Überkopf-Extensionen wachsen nicht nur den langen Kopf besser: Maeo 2023 fand auch für Lateral+Medial mehr Wachstum."
+  ]
+ },
+ "ez_bar_skull_crusher": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "tri_lat_med": 1,
+     "tri_long": 1
+    },
+    "basis": "mixed",
+    "summaryDe": "Liegende Trizepsstreckung mit Schulter ~90° gebeugt: langer und medialer Kopf ähnlich aktiv (Wakahara 2012, MRI-Aktivierung), Lateral/Medial voll gefordert. Direkte Kopf-Wachstumsdaten fehlen; Schulterbeugung liegt zwischen Pushdown und Überkopf.",
+    "sourceIds": [
+     "F_s2",
+     "F_s1",
+     "F_s20"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "close_grip_bench_press": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "pec_sternal": 1,
+     "tri_lat_med": 1,
+     "pec_clav": 0.5,
+     "delt_ant": 0.5
+    },
+    "basis": "mixed",
+    "summaryDe": "Brust und Trizeps (Lateral/Medial) primär, vordere Schulter und obere Brust helfen. Engerer Griff erhöht die Trizeps-EMG gegenüber breitem Griff, aber nicht gegenüber mittlerem; der lange Trizepskopf wuchs nach Drückübungen nicht signifikant, daher nicht gezählt.",
+    "sourceIds": [
+     "F_s22",
+     "F_s21",
+     "F_s4",
+     "F_s2"
+    ]
+   }
+  ],
+  "myths": [
+   "Enges Bankdrücken ist weniger 'Trizepsübung' als gedacht: Saeterbakken 2021 fand keinen Trizeps-EMG-Unterschied zwischen engem und mittlerem Griff; der Vorteil gilt nur gegenüber breitem Griff."
+  ]
+ },
+ "dumbbell_kickback": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "tri_lat_med": 1,
+     "tri_long": 1
+    },
+    "basis": "emg",
+    "summaryDe": "Oberarm nach hinten gestreckt: Lateral/Medial voll gefordert, der lange Kopf arbeitet in verkürzter Position (er streckt auch die Schulter). EMG zeigte für Kickbacks hohe Aktivität beider gemessenen Köpfe; Wachstumsdaten fehlen. Belastung ist nur nahe der Streckung hoch.",
+    "sourceIds": [
+     "F_s20",
+     "F_s18"
+    ]
+   }
+  ],
+  "myths": [
+   "'Kickbacks sind die beste Trizepsübung' (ACE-Meldung) beruht auf einer nicht peer-reviewten EMG-Masterarbeit ohne signifikante Unterschiede zu Dips/Diamond-Liegestützen – EMG ≠ Wachstum."
+  ]
+ },
+ "cable_triceps_kickback": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "tri_lat_med": 1,
+     "tri_long": 1
+    },
+    "basis": "biomech",
+    "summaryDe": "Wie Kurzhantel-Kickbacks (Schulter gestreckt, langer Kopf verkürzt), aber das Kabel hält die Spannung auch im gebeugten Bereich. Keine eigene Studie; Zuordnung aus Kurzhantel-Kickback-EMG übertragen.",
+    "sourceIds": [
+     "F_s20",
+     "F_s18"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "triceps_extension_machine": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "tri_lat_med": 1,
+     "tri_long": 1
+    },
+    "basis": "biomech",
+    "summaryDe": "Keine Studie zu der Maschine; bei den meisten Modellen liegt der Oberarm leicht vor dem Körper auf, mechanisch ähnlich einem Pushdown, für den Wachstum aller Köpfe belegt ist. Überkopf-Maschinen entsprechen eher der Überkopf-Extension.",
+    "sourceIds": [
+     "F_s1",
+     "F_s17"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "bench_dips": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "tri_lat_med": 1,
+     "tri_long": 0.5,
+     "delt_ant": 0.5,
+     "pec_clav": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Trizeps primär, vordere Schulter und (obere) Brust helfen; Bank-Dips zeigten etwas geringere Brust-, Schulter- und Trizepsaktivität als Barren-Dips (EMG). Der lange Kopf ist durch die Schulterstreckung eher verkürzt.",
+    "sourceIds": [
+     "F_s3",
+     "F_s20"
+    ]
+   }
+  ],
+  "myths": [
+   "Die tiefe Schulterstreckung belastet die vordere Schulterkapsel; nicht Teil der Muskelzuordnung, aber in der Praxis relevant."
+  ]
+ },
+ "jm_press": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "tri_lat_med": 1,
+     "tri_long": 0.5,
+     "pec_sternal": 0.5,
+     "delt_ant": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Keine Studie; Mischung aus engem Bankdrücken und Skull Crusher mit viel Ellbogenbeugung, daher Trizeps (Lateral/Medial) primär, Brust und vordere Schulter als Helfer; langer Kopf nur geschätzt als Helfer.",
+    "sourceIds": [
+     "F_s22",
+     "F_s2"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "hack_squat": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "quads": 1,
+     "glutes": 0.5,
+     "adductors": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Geführte Kniebeuge mit stabilem Rücken: Hauptziel sind die Vasti, Gesäß und Adduktoren helfen bei tiefer Ausführung mit. Eigene Wachstumsstudien fehlen; abgeleitet von Kniebeuge und Beinpresse (Rectus femoris wächst bei solchen Mehrgelenksübungen kaum).",
+    "sourceIds": [
+     "G_s1",
+     "G_s20"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "pendulum_squat": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "quads": 1,
+     "glutes": 0.5,
+     "adductors": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Wie die Hackenschmidt-Kniebeuge eine geführte, sehr knielastige Kniebeuge mit Fokus auf die Vasti; Gesäß und Adduktoren arbeiten in der Tiefe mit. Es gibt keine Studien zu dieser Maschine; die Zuordnung leitet sich von Kniebeuge und Beinpresse ab.",
+    "sourceIds": [
+     "G_s1",
+     "G_s20"
+    ]
+   }
+  ],
+  "myths": [
+   "Werbeaussagen, die Pendel-Kniebeuge trainiere 'gezielt' bestimmte Quadrizeps-Anteile oder den Rectus femoris, sind nicht durch Studien belegt."
+  ]
+ },
+ "belt_squat": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "quads": 1,
+     "glutes": 0.5,
+     "adductors": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Im EMG gleiche Anforderung an Oberschenkelstrecker wie bei der Langhantel-Kniebeuge, aber deutlich weniger Aktivität von Gesäß, unterem Rücken und Rumpf. Wachstumsstudien fehlen; die Gesäß- und Adduktoren-Werte sind aus der Kniebeuge abgeleitet.",
+    "sourceIds": [
+     "G_s12",
+     "G_s1"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "smith_machine_squat": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "quads": 1,
+     "glutes": 1,
+     "adductors": 0.5
+    },
+    "basis": "mixed",
+    "summaryDe": "Trainiert wie die freie Kniebeuge Vasti und Gesäß; im EMG war die Quadrizeps-Aktivität in der Multipresse etwas geringer, das Gesäß gleich. Wachstumswerte stammen aus Studien zur freien Kniebeuge; der Rückenstrecker wird durch die Führung weniger gefordert.",
+    "sourceIds": [
+     "G_s11",
+     "G_s1",
+     "G_s2"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "front_squat": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "quads": 1,
+     "glutes": 1,
+     "adductors": 1,
+     "erectors": 0.5
+    },
+    "basis": "mixed",
+    "summaryDe": "Trainiert Vasti, Gesäß und Adduktoren ähnlich wie die normale tiefe Kniebeuge; im EMG gab es keinen Unterschied zur Rücken-Kniebeuge, bei geringerer Kniebelastung. Wachstumsdaten stammen aus Studien zur Rücken-Kniebeuge.",
+    "sourceIds": [
+     "G_s10",
+     "G_s1",
+     "G_s14"
+    ]
+   }
+  ],
+  "myths": [
+   "Mythos 'Frontkniebeuge ist viel quadrizepslastiger': Im EMG-Vergleich unterschied sich die Muskelaktivität nicht signifikant von der Rücken-Kniebeuge."
+  ]
+ },
+ "goblet_squat": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "quads": 1,
+     "glutes": 1,
+     "adductors": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Eine Kniebeuge mit Hantel vor der Brust: Vasti und Gesäß sind Hauptziel, die Adduktoren helfen in der Tiefe mit. Eigene Studien fehlen; abgeleitet aus MRT-Studien zur tiefen Kniebeuge. Das Gewicht ist meist durch Arme und Oberkörper begrenzt.",
+    "sourceIds": [
+     "G_s1"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "bulgarian_split_squat": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "quads": 1,
+     "glutes": 1,
+     "adductors": 0.5,
+     "forearm_flex": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Trainiert vorderen Oberschenkel und Gesäß des vorderen Beins; Gesäß- und Quadrizeps-EMG waren wie beim normalen Split Squat, die Beinbeuger-Aktivität etwas höher. Direkte Wachstumsstudien fehlen; von Kniebeugen ist bekannt, dass die Beinbeuger dabei kaum wachsen, daher hier nicht gewertet. Kurzhanteln fordern den Griff.",
+    "sourceIds": [
+     "G_s13",
+     "G_s1"
+    ]
+   }
+  ],
+  "myths": [
+   "Mythos 'Bulgarian Split Squats sind eine Beinbeuger-Übung': Die Beinbeuger sind im EMG zwar aktiver als beim Split Squat, Belege für Wachstum gibt es nicht."
+  ]
+ },
+ "walking_lunge": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "quads": 1,
+     "glutes": 1,
+     "adductors": 0.5,
+     "forearm_flex": 0.5
+    },
+    "basis": "mixed",
+    "summaryDe": "Trainiert Oberschenkelstrecker und Gesäß; lange Schritte erhöhen Gesäß-, Beinbeuger- und Adduktoren-Aktivität. Direkte Wachstumsstudien fehlen; die Zuordnung stützt sich auf EMG und die Ähnlichkeit zur Kniebeuge. Die Hanteln fordern den Griff.",
+    "sourceIds": [
+     "G_s15",
+     "G_s1"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "dumbbell_step_up": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "quads": 1,
+     "glutes": 1,
+     "forearm_flex": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Trainiert vorderen Oberschenkel und Gesäß des Arbeitsbeins; in einem Review erreichten Step-ups die höchsten Gesäß-EMG-Werte aller untersuchten Übungen (bei großer Streuung). Wachstumsstudien fehlen; EMG ist kein direkter Beleg für Muskelwachstum.",
+    "sourceIds": [
+     "G_s14"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "sissy_squat": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "quads": 1,
+     "rectus_femoris": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Kniestreckung bei gestreckter Hüfte und weit gebeugtem Knie: belastet die Vasti stark in gedehnter Position. Weil dabei kaum Hüftstreckung nötig ist, dürfte der Rectus femoris aktiver sein als bei Kniebeuge oder Beinpresse (abgeleitet aus EMG-Daten zu Beinstrecker vs. Beinpresse). Direkte Studien fehlen.",
+    "sourceIds": [
+     "G_s21",
+     "G_s20"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "barbell_hip_thrust": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "glutes": 1
+    },
+    "basis": "hypertrophy",
+    "summaryDe": "Hauptziel ist der große Gesäßmuskel (auch der mittlere Gesäßmuskel wächst mit). In einer MRT-Studie wuchs das Gesäß gleich stark wie mit Kniebeugen, Oberschenkel und Adduktoren aber weniger; Beinbeuger wuchsen kaum, obwohl sie im EMG aktiv sind.",
+    "sourceIds": [
+     "G_s2",
+     "G_s3",
+     "G_s4"
+    ]
+   }
+  ],
+  "myths": [
+   "Mythos 'Hip Thrust ist dem Squat fürs Gesäßwachstum klar überlegen': Trotz höherer EMG-Werte wuchs das Gesäß in einer MRT-Studie gleich stark, in einer Ultraschall-Studie mit trainierten Frauen sogar mit Kniebeugen mehr (9,4 % vs. 3,7 %).",
+   "Hohe EMG-Werte der Beinbeuger beim Hip Thrust führten in der MRT-Studie nicht zu messbarem Beinbeuger-Wachstum."
+  ]
+ },
+ "hip_thrust_machine": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "glutes": 1
+    },
+    "basis": "biomech",
+    "summaryDe": "Gleiche Bewegung wie der Langhantel-Hip-Thrust, nur geführt: Hauptziel ist der große Gesäßmuskel. Zur Maschine selbst gibt es keine Studien; die Zuordnung übernimmt die Ergebnisse zum Langhantel-Hip-Thrust.",
+    "sourceIds": [
+     "G_s2",
+     "G_s4"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "cable_glute_kickback": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "glutes": 1,
+     "hamstrings": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Isolierte Hüftstreckung: Hauptziel ist der große Gesäßmuskel, bei gestrecktem Knie helfen die Beinbeuger mit. Studien zum Kabel-Kickback wurden nicht gefunden; die Zuordnung folgt der Anatomie (beide Muskeln strecken die Hüfte). Der Widerstand ist in der gestreckten Endposition am höchsten, wo das Gesäß verkürzt ist.",
+    "sourceIds": []
+   }
+  ],
+  "myths": []
+ },
+ "hip_abduction_machine": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "glutes": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Trainiert vor allem den mittleren und kleinen Gesäßmuskel (nicht in der Muskelliste); der obere Teil des großen Gesäßmuskels hilft beim Abspreizen, daher nur 0,5 für 'Gesäß'. Wachstumsstudien zur Maschine fehlen; ein nicht begutachteter EMG-Preprint zeigt, dass die Oberkörperneigung die Aktivität des mittleren Gesäßmuskels verändert.",
+    "sourceIds": [
+     "G_s16",
+     "G_s23"
+    ]
+   }
+  ],
+  "myths": [
+   "Die Maschine baut kaum den großen Gesäßmuskel auf, der die Gesäßform hauptsächlich bestimmt; Hip Thrust und Kniebeuge ließen in einer MRT-Studie zudem auch den mittleren/kleinen Gesäßmuskel wachsen."
+  ]
+ },
+ "hip_adduction_machine": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "adductors": 1
+    },
+    "basis": "biomech",
+    "summaryDe": "Trainiert die Adduktoren (v. a. langer, kurzer und großer Adduktor sowie Gracilis) direkt. Wachstumsstudien zur Maschine fehlen; eine kleine Studie mit der Copenhagen-Übung fand keinen Zusatzeffekt. Gut belegt ist dagegen, dass tiefe Kniebeugen die Adduktoren deutlich wachsen lassen.",
+    "sourceIds": [
+     "G_s22",
+     "G_s1",
+     "G_s2"
+    ]
+   }
+  ],
+  "myths": [
+   "Für Adduktoren-Wachstum sind tiefe Kniebeugen besser belegt als die Adduktoren-Maschine."
+  ]
+ },
+ "nordic_hamstring_curl": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "hamstrings": 1
+    },
+    "basis": "hypertrophy",
+    "summaryDe": "Exzentrische Kniebeugung, die die Beinbeuger deutlich wachsen lässt, vor allem Semitendinosus (+20 %) und kurzen Bizepskopf (+22 %), auch den Gracilis. Der lange Bizepskopf und der Semimembranosus wuchsen dagegen nur wenig oder nicht; Hüftstreck-Übungen ergänzen das.",
+    "sourceIds": [
+     "G_s5",
+     "G_s6"
+    ]
+   }
+  ],
+  "myths": [
+   "Mythos 'Nordics trainieren vor allem den langen Bizepskopf (Verletzungsort)': In zwei MRT-Studien wuchs der lange Bizepskopf nur wenig; Hüftstreck-Übungen wirkten dort stärker."
+  ]
+ },
+ "dumbbell_romanian_deadlift": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "hamstrings": 1,
+     "glutes": 0.5,
+     "adductors": 0.5,
+     "erectors": 0.5,
+     "forearm_flex": 0.5
+    },
+    "basis": "mixed",
+    "summaryDe": "Wie das Langhantel-RDL vor allem Beinbeuger über die Hüftstreckung, mit Gesäß, Adduktoren, unterem Rücken und Griff als Helfern. Zur Kurzhantel-Variante gibt es keine eigenen Studien; die Daten stammen vom Langhantel-RDL und von Hüftstreck-Training.",
+    "sourceIds": [
+     "G_s7",
+     "G_s6"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "single_leg_romanian_deadlift": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "hamstrings": 1,
+     "glutes": 1,
+     "adductors": 0.5,
+     "forearm_flex": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Einbeinige Hüftstreckung: Beinbeuger und Gesäß des Standbeins; der mittlere Gesäßmuskel stabilisiert stark (EMG ca. 59 % MVIC für großen und mittleren Gesäßmuskel). Wachstumsstudien fehlen; die Beinbeuger-Zuordnung folgt dem beidbeinigen RDL.",
+    "sourceIds": [
+     "G_s16",
+     "G_s7"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "sumo_deadlift": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "glutes": 1,
+     "quads": 0.5,
+     "hamstrings": 0.5,
+     "adductors": 0.5,
+     "erectors": 0.5,
+     "forearm_flex": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Hüftstreckung mit breitem Stand: Gesäß und Adduktoren arbeiten stark, die Vasti sind im EMG aktiver als beim klassischen Kreuzheben. Wachstumsstudien fehlen; Gewichtung aus EMG und Anatomie (der große Adduktor ist ein starker Hüftstrecker).",
+    "sourceIds": [
+     "G_s8",
+     "G_s14"
+    ]
+   }
+  ],
+  "myths": [
+   "Sumo ist kein reines 'Adduktoren-' oder 'Bein'-Heben: Im EMG ist vor allem der Quadrizeps aktiver als beim klassischen Kreuzheben; direkte Wachstumsvergleiche fehlen."
+  ]
+ },
+ "trap_bar_deadlift": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "glutes": 1,
+     "quads": 0.5,
+     "hamstrings": 0.5,
+     "erectors": 0.5,
+     "forearm_flex": 0.5,
+     "adductors": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Kreuzheben mit mehr Kniebeugung: im EMG mehr Quadrizeps-, aber weniger Beinbeuger- und Rückenstrecker-Aktivität als mit der Langhantel. Wachstumsstudien fehlen.",
+    "sourceIds": [
+     "G_s9"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "kettlebell_swing": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "glutes": 1,
+     "hamstrings": 1,
+     "erectors": 0.5,
+     "forearm_flex": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Explosive Hüftstreckung: im EMG sind Beinbeuger (~79 % MVIC) und großer Gesäßmuskel (~75 %) sehr aktiv. Wachstumsstudien fehlen, und wegen der leichten, schnellen Wiederholungen ist der Muskelaufbau-Reiz unklar; Rückenstrecker nicht gemessen (anatomisch abgeleitet).",
+    "sourceIds": [
+     "G_s17"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "leg_press_calf_raise": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Standard",
+    "labelEn": "Standard",
+    "targets": {
+     "calves": 1
+    },
+    "basis": "biomech",
+    "summaryDe": "Wadenheben mit gestrecktem Knie, mechanisch wie stehendes Wadenheben: Hauptziel ist der Gastrocnemius, der Soleus wächst weniger. Zur Beinpresse selbst gibt es keine Studien; tief in die Dehnung gehen ist laut Studien zum Wadenheben besonders wirksam.",
+    "sourceIds": [
+     "G_s18",
+     "G_s19"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "dragon_flag": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Dragon Flag",
+    "labelEn": "Dragon Flag",
+    "targets": {
+     "abs": 1,
+     "obliques": 0.5,
+     "lats": 0.5,
+     "rectus_femoris": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Keine Studie zum Dragon Flag gefunden; abgeleitet aus Ab-Wheel/Roll-out und beidseitigem Beinheben: Der gerade Bauchmuskel muss den gestreckten Körper gegen ein sehr langes Hebelgewicht halten (Anti-Hohlkreuz), die Schrägen helfen. Die Latissimus-Muskeln halten den Körper über die Schultern hoch, die Hüftbeuger (Iliopsoas, nicht in der Liste; Rectus femoris nur anteilig) verhindern, dass die Beine absacken.",
+    "sourceIds": [
+     "H_s1",
+     "H_s2",
+     "H_s4"
+    ]
+   }
+  ],
+  "myths": [
+   "Es gibt keine EMG- oder Wachstumsstudie zum Dragon Flag – Aussagen wie 'die beste Bauchübung überhaupt' sind nicht belegt; sie ist vor allem sehr schwer."
+  ]
+ },
+ "cable_crunch": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Kabel-Crunch",
+    "labelEn": "Cable Crunch",
+    "targets": {
+     "abs": 1,
+     "obliques": 0.5
+    },
+    "basis": "mixed",
+    "summaryDe": "Ein Crunch mit Zusatzlast: Ziel ist der gerade Bauchmuskel (Wirbelsäule einrollen, nicht aus der Hüfte beugen), die Schrägen helfen. Eigene Studien zum Kabel-Crunch fehlen; der normale Crunch aktivierte den geraden Bauchmuskel stark und ließ die Hüftbeuger vergleichsweise ruhig.",
+    "sourceIds": [
+     "H_s3",
+     "H_s5",
+     "H_s6"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "ab_wheel_rollout": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Ab Wheel (Rollout)",
+    "labelEn": "Ab Wheel Rollout",
+    "targets": {
+     "abs": 1,
+     "obliques": 0.5,
+     "lats": 0.5
+    },
+    "basis": "mixed",
+    "summaryDe": "Roll-outs gehörten in EMG-Studien zu den stärksten Übungen für geraden und schrägen Bauchmuskel bei geringer Hüftbeuger-Aktivität, und 10 Wochen Training auf Rollplattformen ließen den geraden Bauchmuskel (und den inneren Schrägen) im Ultraschall wachsen. Der Latissimus arbeitet mit, weil er die Arme gegen das Wegrollen zurückzieht.",
+    "sourceIds": [
+     "H_s1",
+     "H_s2",
+     "H_s7",
+     "H_s5"
+    ]
+   }
+  ],
+  "myths": [
+   "Eine unveröffentlichte Masterarbeit fand beim knienden Ab Wheel sogar weniger Aktivität im oberen geraden Bauchmuskel als beim Crunch – die Datenlage zur Aktivierung ist also nicht einheitlich, die Wachstumsdaten (Rollplattformen) sprechen aber für die Übung."
+  ]
+ },
+ "russian_twist": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Russian Twist",
+    "labelEn": "Russian Twist",
+    "targets": {
+     "obliques": 1,
+     "abs": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Keine EMG- oder Wachstumsstudie gefunden; die Rumpfdrehung erfolgt anatomisch durch äußeren und inneren schrägen Bauchmuskel, der gerade Bauchmuskel hält die zurückgelehnte Position. Mit angehobenen Füßen arbeiten zusätzlich die Hüftbeuger statisch (nicht in der Liste). Eine kleine Trainingsstudie (Gangal & Raj 2025, IJFMR) maß nur Rumpfausdauer/Leistung, keine Muskeln.",
+    "sourceIds": []
+   }
+  ],
+  "myths": [
+   "Muskelbezogene Aussagen zum Russian Twist stammen fast nur aus Fitness-Webseiten; belastbare EMG-Daten aus Fachzeitschriften wurden nicht gefunden."
+  ]
+ },
+ "lying_leg_raise": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Beinheben liegend",
+    "labelEn": "Lying Leg Raise",
+    "targets": {
+     "abs": 1,
+     "obliques": 0.5,
+     "rectus_femoris": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Die Beine heben eigentlich die Hüftbeuger (vor allem Iliopsoas, nicht in der Liste; Rectus femoris anteilig). Der gerade Bauchmuskel arbeitet beim beidseitigen Beinheben deutlich mit, um das Becken zu stabilisieren, wurde aber im Ultraschall weniger stark verkürzt als beim Crunch oder Sit-up.",
+    "sourceIds": [
+     "H_s4",
+     "H_s6"
+    ]
+   }
+  ],
+  "myths": [
+   "'Beinheben trainiert den unteren Bauch': Akut zeigte sich nur eine leichte Verschiebung zum unteren Abschnitt, insgesamt arbeitet der gerade Bauchmuskel beim Crunch stärker; Studien zu regional unterschiedlichem Wachstum fehlen."
+  ]
+ },
+ "hanging_knee_raise": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Knieheben hängend",
+    "labelEn": "Hanging Knee Raise",
+    "targets": {
+     "abs": 1,
+     "obliques": 0.5,
+     "rectus_femoris": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Hängendes Knieheben (in Schlaufen) gehörte zu den Übungen mit der höchsten Aktivität des geraden und beider schrägen Bauchmuskeln. Die Hüftbeuger (Iliopsoas, Rectus femoris) heben die Knie; der Bauch arbeitet vor allem, wenn das Becken am Ende eingerollt wird. Unterarme/Griff und Latissimus halten den Körper.",
+    "sourceIds": [
+     "H_s1",
+     "H_s5",
+     "H_s4"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "captain_s_chair_knee_raise": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Knieheben am Dipbarren",
+    "labelEn": "Captain's Chair Knee Raise",
+    "targets": {
+     "abs": 1,
+     "obliques": 0.5,
+     "rectus_femoris": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Am Captain's Chair war die Aktivität des äußeren Schrägen und des Rectus femoris höher als beim Crunch, die des geraden Bauchmuskels ähnlich (nur unveröffentlichte Masterarbeit). Mechanisch wie hängendes Knieheben: Hüftbeuger bewegen die Beine, der Bauch rollt das Becken ein.",
+    "sourceIds": [
+     "H_s5",
+     "H_s1"
+    ]
+   }
+  ],
+  "myths": []
+ },
+ "pallof_press": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Pallof Press",
+    "labelEn": "Pallof Press",
+    "targets": {
+     "obliques": 1,
+     "abs": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Keine belastbare EMG- oder Wachstumsstudie zur Pallof Press gefunden. Als Anti-Rotations-Übung müssen vor allem die schrägen Bauchmuskeln (v. a. innerer Schräger der Gegenseite) die Drehung verhindern; beim verwandten einarmigen Kabeldrücken im Stand waren der innere Schräge und der Latissimus der Gegenseite stark aktiv. Die Last ist meist gering, der Wachstumsreiz daher vermutlich klein.",
+    "sourceIds": [
+     "H_s8"
+    ]
+   }
+  ],
+  "myths": [
+   "Pallof Press als 'beste Oblique-Übung' ist nicht belegt; die einzige gefundene Trainingsstudie maß keine Muskeln, und eine Pilotstudie (4 Personen) deutete eher auf mehr Aktivität bei rotierender als bei anti-rotierender Ausführung hin."
+  ]
+ },
+ "dumbbell_side_bend": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Seitbeugen KH",
+    "labelEn": "Dumbbell Side Bend",
+    "targets": {
+     "obliques": 1
+    },
+    "basis": "biomech",
+    "summaryDe": "Keine Studie zum Seitbeugen mit Kurzhantel gefunden; anatomisch erzeugen die schrägen Bauchmuskeln der Gegenseite zur Hantel die Seitneigung, unterstützt vom Quadratus lumborum (nicht in der Liste) und seitlichen Rückenstreckerfasern. Der gerade Bauchmuskel trägt wenig bei.",
+    "sourceIds": []
+   }
+  ],
+  "myths": [
+   "Die Behauptung, Seitbeugen machten die Taille 'breit', ist nicht untersucht – es gibt weder Belege dafür noch dagegen."
+  ]
+ },
+ "cable_woodchopper": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Holzhacker Kabel",
+    "labelEn": "Cable Woodchopper",
+    "targets": {
+     "obliques": 1,
+     "abs": 0.5
+    },
+    "basis": "biomech",
+    "summaryDe": "Keine EMG- oder Wachstumsstudie zum Kabel-Holzhacker gefunden (nur Studien zur Messzuverlässigkeit). Die diagonale Rumpfdrehung mit Beugung trainiert anatomisch vor allem die schrägen Bauchmuskeln, der gerade Bauchmuskel hilft bei der Beugung; Schultern, Latissimus und Hüfte bewegen je nach Ausführung mit.",
+    "sourceIds": []
+   }
+  ],
+  "myths": []
+ },
+ "sit_up": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Sit-ups",
+    "labelEn": "Sit-up",
+    "targets": {
+     "abs": 1,
+     "obliques": 0.5,
+     "rectus_femoris": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Der gerade Bauchmuskel arbeitet beim Sit-up stark (im Ultraschall ähnlich wie beim Crunch), die Schrägen helfen. Der zweite Teil der Bewegung (Oberkörper aufrichten) kommt aber aus den Hüftbeugern: Iliopsoas (nicht in der Liste) und Rectus femoris sind deutlich aktiver als beim Crunch, besonders mit fixierten Füßen.",
+    "sourceIds": [
+     "H_s4",
+     "H_s3",
+     "H_s6",
+     "H_s9"
+    ]
+   }
+  ],
+  "myths": [
+   "'Sit-ups trainieren nur die Hüftbeuger' stimmt nicht: Die Bauchmuskeln waren in Studien bei Sit-ups stark aktiv; die Hüftbeuger kommen nur zusätzlich hinzu."
+  ]
+ },
+ "decline_sit_up": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Sit-ups Negativbank",
+    "labelEn": "Decline Sit-up",
+    "targets": {
+     "abs": 1,
+     "obliques": 0.5,
+     "rectus_femoris": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Auf der Negativbank war die Aktivität des äußeren Schrägen höher und die des Rectus femoris etwa fünfmal so hoch wie beim Crunch, der gerade Bauchmuskel war ähnlich aktiv (unveröffentlichte Masterarbeit). Die Schräglage macht die Übung also vor allem für die Hüftbeuger schwerer.",
+    "sourceIds": [
+     "H_s5",
+     "H_s4"
+    ]
+   }
+  ],
+  "myths": [
+   "Mehr Neigung = mehr Bauch? Laut den vorhandenen Daten steigt vor allem die Hüftbeuger-Arbeit, nicht die des geraden Bauchmuskels."
+  ]
+ },
+ "bicycle_crunch": {
+  "variants": [
+   {
+    "key": "default",
+    "labelDe": "Fahrrad-Crunches",
+    "labelEn": "Bicycle Crunch",
+    "targets": {
+     "abs": 1,
+     "obliques": 0.5,
+     "rectus_femoris": 0.5
+    },
+    "basis": "emg",
+    "summaryDe": "Trainiert den geraden Bauchmuskel etwa wie ein normaler Crunch; die schrägen Bauchmuskeln helfen bei der Drehung, waren aber nicht signifikant aktiver als beim Crunch. Durch das Radeln der Beine arbeitet der Rectus femoris (Hüftbeuger) deutlich mehr.",
+    "sourceIds": [
+     "H_s5"
+    ]
+   }
+  ],
+  "myths": [
+   "Der Ruf als 'beste Bauchübung' geht auf eine nicht begutachtete ACE-Untersuchung zurück; in der späteren UW-La-Crosse-Masterarbeit lag der Fahrrad-Crunch für den geraden Bauchmuskel und den äußeren Schrägen nicht über dem normalen Crunch, nur der Rectus femoris war höher."
+  ]
  }
 };
 
@@ -1536,6 +3921,624 @@ export const SOURCES: Record<string, Source> = {
   "url": "https://www.thieme-connect.com/products/ejournals/pdf/10.1055/s-0043-115377.pdf",
   "type": "hypertrophy-US",
   "finding": "10 weeks of wheeled-platform (ab roller) training increased rectus abdominis thickness, whereas bodyweight core exercises did not."
+ },
+ "D_s1": {
+  "cite": "Rodríguez-Ridao D, et al. (2020) Effect of Five Bench Inclinations on the Electromyographic Activity of the Pectoralis Major, Anterior Deltoid, and Triceps Brachii during the Bench Press Exercise. Int J Environ Res Public Health.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7579505/",
+  "type": "EMG",
+  "finding": "Clavicular pec EMG peaked at 30°, sternal/costal pec highest at 0° and fell with incline, anterior deltoid rose at 45–60°, triceps ~constant."
+ },
+ "D_s2": {
+  "cite": "Chaves SFN, et al. (2020) Effects of Horizontal and Incline Bench Press on Neuromuscular Adaptations in Untrained Young Men. International Journal of Exercise Science.",
+  "url": "https://digitalcommons.wku.edu/ijes/vol13/iss6/12",
+  "type": "hypertrophy-US",
+  "finding": "8-week RCT (untrained): incline group gained more upper-pec (2nd intercostal) thickness; no group differences at the other measured pec sites (abstract only read)."
+ },
+ "D_s3": {
+  "cite": "Trebs AA, et al. (2010) An electromyography analysis of 3 muscles surrounding the shoulder joint during the performance of a chest press exercise at several angles. J Strength Cond Res.",
+  "url": "https://doi.org/10.1519/jsc.0b013e3181ddfae7",
+  "type": "EMG",
+  "finding": "Upper pec higher at 44° than 0°/28°; lower pec highest at 0° and lowest at 56°; anterior deltoid higher at all inclines than flat."
+ },
+ "D_s4": {
+  "cite": "Lauver JD, et al. (2016) Influence of bench angle on upper extremity muscular activation during bench press exercise. European Journal of Sport Science.",
+  "url": "https://doi.org/10.1080/17461391.2015.1022605",
+  "type": "EMG",
+  "finding": "Upper pec higher at 30°/45° only in part of the concentric phase; lower pec similar at -15° (decline), 0° and 30°, lower at 45°."
+ },
+ "D_s5": {
+  "cite": "Ogasawara R, et al. (2013) Low-Load Bench Press Training to Fatigue Results in Muscle Hypertrophy Similar to High-Load Bench Press Training. International Journal of Clinical Medicine.",
+  "url": "https://www.scirp.org/journal/paperinformation?paperid=28182",
+  "type": "hypertrophy-MRI",
+  "finding": "6 weeks bench press: pectoralis major CSA +17.6–21.1%, triceps CSA +9.8–11.9%."
+ },
+ "D_s6": {
+  "cite": "Haugen ME, et al. (2023) Effect of free-weight vs. machine-based strength training on maximal strength, hypertrophy and jump performance: a systematic review and meta-analysis. BMC Sports Sci Med Rehabil.",
+  "url": "https://doaj.org/article/a7282dba5e674176bde2a8239832d2f7",
+  "type": "review",
+  "finding": "Meta-analysis of 13 studies; in the 5 studies measuring hypertrophy, no difference between free-weight and machine training (SMD -0.055, p=0.75)."
+ },
+ "D_s7": {
+  "cite": "Welsch EA, et al. (2005) Electromyographic activity of the pectoralis major and anterior deltoid muscles during three upper-body lifts. J Strength Cond Res.",
+  "url": "https://www.bisp-surf.de/Record/PU201204002593",
+  "type": "EMG",
+  "finding": "Pec major and anterior deltoid activation did not differ between barbell bench, dumbbell bench and dumbbell fly (flys had shorter activation time)."
+ },
+ "D_s8": {
+  "cite": "Rocha Júnior VA, et al. (2007) Comparison among the EMG activity of the pectoralis major, anterior deltoidis and triceps brachii during the bench press and peck deck exercises. Rev Bras Med Esporte.",
+  "url": "https://www.scielo.br/j/rbme/a/wZB7qVqH98pXGzH9p4kyg5Q/?lang=en",
+  "type": "EMG",
+  "finding": "Pec major and anterior deltoid activity did not differ between bench press and pec deck; triceps was much lower on the pec deck."
+ },
+ "D_s9": {
+  "cite": "McKenzie A, et al. (2022) Bench, Bar, and Ring Dips: Do Kinematics and Muscle Activity Differ? Int J Environ Res Public Health.",
+  "url": "https://mdpi.com/1660-4601/19/20/13211",
+  "type": "EMG",
+  "finding": "Clavicular pec, anterior deltoid and triceps (lateral head) were active in all dips, higher on bar/ring than bench dips; trunk lean was measured but its effect on muscle activity was not tested; EMG not MVIC-normalised."
+ },
+ "D_s10": {
+  "cite": "Kikuchi N, Nakazato K. (2017) Low-load bench press and push-up induce similar muscle hypertrophy and strength gain. Journal of Exercise Science & Fitness.",
+  "url": "https://doaj.org/article/f70cce826f3348b5b4f3ace8cf8ac33e",
+  "type": "hypertrophy-US",
+  "finding": "8-week RCT: push-ups and load-matched bench press produced similar increases in pectoralis major and triceps thickness."
+ },
+ "D_s11": {
+  "cite": "Saeterbakken AH, Fimland MS. (2013) Effects of body position and loading modality on muscle activity and strength in shoulder presses. J Strength Cond Res.",
+  "url": "https://www.bisp-surf.de/Record/PU201311007613",
+  "type": "EMG",
+  "finding": "Anterior, medial and posterior deltoid plus triceps active in all presses; seated lowered medial (~15%) and posterior (~24%) deltoid activity vs standing dumbbell press."
+ },
+ "D_s12": {
+  "cite": "Larsen S, et al. (2025) Dumbbell versus cable lateral raises for lateral deltoid hypertrophy: an experimental study. Frontiers in Physiology.",
+  "url": "https://doaj.org/article/3c93be70ff61469c9cf475fb4f5360ea",
+  "type": "hypertrophy-US",
+  "finding": "8 weeks, arm-vs-arm in trained lifters: lateral deltoid thickness grew ~3–5% with strong evidence of no difference between cable and dumbbell."
+ },
+ "D_s13": {
+  "cite": "Coratella G, et al. (2020) An Electromyographic Analysis of Lateral Raise Variations and Frontal Raise in Competitive Bodybuilders. Int J Environ Res Public Health.",
+  "url": "https://www.mdpi.com/1660-4601/17/17/6015",
+  "type": "EMG",
+  "finding": "Medial deltoid highest in neutral lateral raise; internal-rotation raise maximised posterior deltoid and upper trapezius; front raise maximised anterior deltoid."
+ },
+ "D_s14": {
+  "cite": "Kim, Kang (2020) Influence of Pre-Emptive Scapular Posterior Tilt on Scapular Muscle Activation and Scapulohumeral Movements during Shoulder Horizontal Abduction in the Prone Position. J Int Acad Phys Ther Res.",
+  "url": "https://koreascience.kr/article/JAKO202022558937288.pdf",
+  "type": "EMG",
+  "finding": "Prone horizontal abduction (related to, not identical with, face pulls) strongly activated lower/middle trapezius (~49–69% MVIC) and posterior deltoid (~38–42%)."
+ },
+ "D_s15": {
+  "cite": "Botton CE et al. (2013) Electromyographical analysis of the deltoid between different strength training exercises. Medicina Sportiva.",
+  "url": "https://www.bisp-surf.de/Record/PU201312008451",
+  "type": "EMG",
+  "finding": "Reverse pec deck produced the highest posterior deltoid activation (~90%) of eight exercises, ahead of incline lat pulldown (~58%) and seated row (~54%)."
+ },
+ "D_s16": {
+  "cite": "Christian JR, et al. (2023) Analysis of the Activation of Upper-Extremity Muscles During Various Chest Press Modalities. J Strength Cond Res 37(2):265-269.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36026487/",
+  "type": "EMG",
+  "finding": "In 20 trained adults (barbell and dumbbell at incline/flat/decline, 70% 1RM), pec major EMG was lower in incline than decline dumbbell press and anterior deltoid was higher in incline barbell than in both decline presses; pec regions were not separated (abstract only read)."
+ },
+ "D_s17": {
+  "cite": "Schick EE, et al. (2010) A comparison of muscle activation between a Smith machine and free weight bench press. J Strength Cond Res.",
+  "url": "https://read.qxmd.com/read/20093960/a-comparison-of-muscle-activation-between-a-smith-machine-and-free-weight-bench-press",
+  "type": "EMG",
+  "finding": "Medial deltoid activation was greater in the free-weight than in the Smith machine bench press; the abstract reports no such difference for pectoralis major or anterior deltoid (abstract only read)."
+ },
+ "D_s18": {
+  "cite": "Marcolin G, et al. (2015) Selective Activation of Shoulder, Trunk, and Arm Muscles: A Comparative Analysis of Different Push-Up Variants. Journal of Athletic Training 50(11):1126-1132.",
+  "url": "https://iris.unipa.it/bitstream/10447/215355/1/MARCOLIN%202015.pdf",
+  "type": "EMG",
+  "finding": "Pilot study (n=8): a narrow push-up (hands together under the sternum) produced greater triceps (long and lateral head) and greater clavicular and sternal pec activation than a wide push-up; anterior deltoid did not differ."
+ },
+ "D_s19": {
+  "cite": "McAllister MJ, Schilling BK, Hammond KG, Weiss LW, Farney TM (2013) Effect of grip width on electromyographic activity during the upright row. J Strength Cond Res 27(1):181-187.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22362088/",
+  "type": "EMG",
+  "finding": "In the barbell upright row, deltoid and trapezius activity rose and biceps activity fell as grip widened from 50% to 200% of biacromial width; lateral deltoid and upper trapezius were among the muscles most affected."
+ },
+ "D_s20": {
+  "cite": "Coratella G, et al. (2022) Front vs Back and Barbell vs Machine Overhead Press: An Electromyographic Analysis and Implications For Resistance Training. Frontiers in Physiology 13:825880.",
+  "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2022.825880/pdf",
+  "type": "EMG",
+  "finding": "In 8 bodybuilders, front presses produced more pectoralis major activity than behind-neck presses, behind-neck barbell presses more medial/posterior deltoid, upper trapezius did not differ, and barbell presses generally produced more activity than machine presses."
+ },
+ "D_s21": {
+  "cite": "Campos YAC, Silva SF (2014) Comparison of electromyographic activity during the bench press and barbell pullover exercises. Motriz 20(2):200-205.",
+  "url": "https://scielo.br/j/motriz/a/jbfGfJrRsXbfc9BrfXgVSPy/?lang=en",
+  "type": "EMG",
+  "finding": "In 12 trained men, pec major activity in the barbell pullover was roughly half that of the bench press, while latissimus and triceps long head activity were slightly higher in the pullover (small effects)."
+ },
+ "D_s22": {
+  "cite": "Muyor JM, López-Miñarro PÁ, Alacid F (2022) Comparison of Electromyographic Activity during Barbell Pullover and Straight Arm Pulldown Exercises. Applied Sciences 12(21):11138.",
+  "url": "https://digitum.um.es/entities/publication/ef7df07d-cfcb-49eb-a134-843acdc608f4",
+  "type": "EMG",
+  "finding": "The barbell pullover produced higher pectoralis major activity (especially sternal/lower portions) than the straight-arm pulldown, whereas the straight-arm pulldown produced the highest latissimus activity (abstract-level read)."
+ },
+ "D_s23": {
+  "cite": "Teixeira LFM, et al. (2022) Differences Between Pullover and Pulldown Exercises on Maximal Isometric Force and Myoelectric Activity in Recreationally-Trained Men. Int J Exerc Sci 15(4):797-807.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9362894",
+  "type": "EMG",
+  "finding": "Isometric pullover at five shoulder angles: both pec major and latissimus activity depended on shoulder angle; the paper gives no direct pec-vs-lat comparison and its text on where latissimus peaks is internally inconsistent."
+ },
+ "D_s24": {
+  "cite": "Ekstrom RA, Donatelli RA, Soderberg GL (2003) Surface electromyographic analysis of exercises for the trapezius and serratus anterior muscles. J Orthop Sports Phys Ther 33(5):247-258.",
+  "url": "https://europepmc.org/abstract/MED/12774999",
+  "type": "EMG",
+  "finding": "Lower trapezius activity was highest in the prone overhead arm raise in line with the lower trapezius (a prone 'Y'); middle trapezius was highest in prone horizontal extension with external rotation and the prone overhead raise; serratus anterior was highest in movements with large upward rotation (abstract read)."
+ },
+ "D_s25": {
+  "cite": "Schoenfeld BJ, et al. (2013) Effect of hand position on EMG activity of the posterior shoulder musculature during a horizontal abduction exercise. J Strength Cond Res 27(10):2644-2649.",
+  "url": "https://scholars.nova.edu/en/publications/effect-of-hand-position-on-emg-activity-of-the-posterior-shoulder/",
+  "type": "EMG",
+  "finding": "On a reverse-fly machine, a neutral grip produced slightly higher posterior deltoid (95% CI 0.1-7.4% MVIC) and infraspinatus activity than a pronated grip; trapezius was not measured."
+ },
+ "D_s26": {
+  "cite": "Campos YAC, et al. (2020) Different Shoulder Exercises Affect the Activation of Deltoid Portions in Resistance-Trained Individuals. Journal of Human Kinetics.",
+  "url": "https://johk.pl/?p=5707",
+  "type": "EMG",
+  "finding": "In 13 trained men: anterior deltoid highest in the shoulder press (33% MVIC) with bench press, lateral raise and dumbbell fly similar (~19-21%); medial deltoid high in lateral raise and shoulder press but very low in bench press (5%) and dumbbell fly (3%); posterior deltoid low in all presses/flys."
+ },
+ "D_s27": {
+  "cite": "Santana JC, Vera-Garcia FJ, McGill SM (2007) A kinetic and electromyographic comparison of the standing cable press and bench press. J Strength Cond Res 21(4):1271-1279.",
+  "url": "https://www.backfitpro.com/medical-scientific-articles/2007/Santana-and-McGill.pdf",
+  "type": "EMG",
+  "finding": "At 1RM, the standing one-arm cable press produced lower pec major activity than the bench press (~61% vs ~99% MVIC) but similar anterior deltoid activity, high contralateral internal oblique and latissimus activity, and the 1RM was only ~26 kg (limited by trunk stability)."
+ },
+ "D_s28": {
+  "cite": "Lulic-Kuryllo T, Negro F, Jiang N, Dickerson CR (2022) Differential regional pectoralis major activation indicates functional diversity in healthy females. Journal of Biomechanics (doi:10.1016/j.jbiomech.2022.110966).",
+  "url": "https://uwspace.uwaterloo.ca/handle/10012/17964",
+  "type": "EMG",
+  "finding": "High-density EMG in isometric tasks: the middle sternocostal region was more active than the clavicular region in shoulder extension and some adduction tasks, while in forward and horizontal flexion all regions were mostly similarly active (clavicular slightly higher only in forward flexion at 25% force)."
+ },
+ "E_s1": {
+  "cite": "Andersen V et al. (2014) Effects of grip width on muscle strength and activation in the lat pull-down. Journal of Strength and Conditioning Research.",
+  "url": "https://www.pubmed.gov/24662157/",
+  "type": "EMG",
+  "finding": "Narrow, medium and wide pronated grips (1-2x biacromial width) produced similar latissimus, trapezius and infraspinatus activation over the whole movement; wide grip was slightly higher only in the eccentric phase and allowed less load."
+ },
+ "E_s2": {
+  "cite": "Lusk SJ et al. (2010) Grip width and forearm orientation effects on muscle activity during the lat pull-down. Journal of Strength and Conditioning Research.",
+  "url": "https://europepmc.org/abstract/MED/20543740",
+  "type": "EMG",
+  "finding": "Pronated grips produced greater latissimus activity than supinated grips regardless of width; grip had no significant effect on middle trapezius or biceps."
+ },
+ "E_s3": {
+  "cite": "Youdas JW et al. (2010) Surface electromyographic activation patterns and elbow joint motion during a pull-up, chin-up, or perfect-pullup rotational exercise. Journal of Strength and Conditioning Research.",
+  "url": "https://europepmc.org/abstract/MED/21068680",
+  "type": "EMG",
+  "finding": "Latissimus was the most active muscle in both; biceps and pectoralis major were more active in the chin-up, lower trapezius more active in the pull-up."
+ },
+ "E_s4": {
+  "cite": "Dickie JA et al. (2017) Electromyographic analysis of muscle activation during pull-up variations. Journal of Electromyography and Kinesiology.",
+  "url": "https://europepmc.org/abstract/MED/28011412",
+  "type": "EMG",
+  "finding": "Across supinated, pronated, neutral and rope pull-ups, activation was mostly similar; only middle trapezius was higher with pronated vs neutral grip."
+ },
+ "E_s5": {
+  "cite": "Signorile JF et al. (2002) A comparative electromyographical investigation of muscle utilization patterns using various hand positions during the lat pull-down. Journal of Strength and Conditioning Research.",
+  "url": "https://paulogentil.com/pdf/TREINO%20DE%20FORC%CC%A7A/Treinamento%20com%20pesos/S60.pdf",
+  "type": "EMG",
+  "finding": "Wide-grip anterior pulldown produced the highest latissimus activity vs close (V-bar), supinated and behind-neck grips; close grip produced the most pectoralis major activity."
+ },
+ "E_s6": {
+  "cite": "Lehman GJ et al. (2004) Variations in muscle activation levels during traditional latissimus dorsi weight training exercises: an experimental study. Dynamic Medicine.",
+  "url": "https://doi.org/10.1186/1476-5918-3-4",
+  "type": "EMG",
+  "finding": "The seated row (protracted) produced higher latissimus activity than both pulldowns and seated rows more middle trapezius/rhomboid activity than the reverse-grip pulldown; biceps activity did not differ significantly between wide-grip, reverse-grip pulldowns and rows; scapular retraction did not significantly change activity."
+ },
+ "E_s7": {
+  "cite": "Fenwick CMJ et al. (2009) Comparison of different rowing exercises: trunk muscle activation and lumbar spine motion, load, and stiffness. Journal of Strength and Conditioning Research.",
+  "url": "https://www.backfitpro.com/medical-scientific-articles/2009/[80]Fenwick,C.M.J.(2009)Comparison-of-different-rowing-exercises[J.Strength-and-Cond.].pdf",
+  "type": "EMG",
+  "finding": "Compared inverted row, standing bent-over barbell row and standing one-arm cable row: the inverted row produced the highest latissimus (~65% MVC) and thoracic erector (~91% MVC) activity, the bent-over row the highest lumbar erector activity (~43% MVC) and spine load; the standing one-arm cable row had low latissimus activity (~15% MVC); gluteal/hamstring activity was low in all (<=26% MVC)."
+ },
+ "E_s8": {
+  "cite": "Gentil P et al. (2015) Single vs. multi-joint resistance exercises: effects on muscle strength and hypertrophy. Asian Journal of Sports Medicine.",
+  "url": "https://brieflands.com/articles/asjsm-21609.html",
+  "type": "hypertrophy-US",
+  "finding": "In untrained men, 10 weeks of lat pulldown vs barbell curl produced similar elbow flexor thickness gains (+6.1% vs +5.8%, ultrasound) and similar strength gains."
+ },
+ "E_s9": {
+  "cite": "Lee ELY et al. (2024) Electromyographic activation during unilateral and bilateral bent over row exercises among trained men. AIP Conference Proceedings.",
+  "url": "https://update.library.uitm.edu.my/Record/2-s2.0-85189340484/Details",
+  "type": "EMG",
+  "finding": "No significant EMG differences in latissimus, posterior deltoid or biceps between unilateral and bilateral bent-over rows (low-quality conference paper)."
+ },
+ "E_s10": {
+  "cite": "Padovan R et al. (2025) High-density surface electromyography excitation of prime movers in the narrow vs. wide grip seated row exercise. Journal of Human Kinetics (epub).",
+  "url": "https://johk.pl/?p=9499",
+  "type": "EMG",
+  "finding": "Narrow-grip seated row produced greater latissimus excitation, while wide grip produced greater upper, middle and lower trapezius and lateral deltoid excitation."
+ },
+ "E_s11": {
+  "cite": "Botton CE et al. (2013) Electromyographical analysis of the deltoid between different strength training exercises. Medicina Sportiva.",
+  "url": "https://www.bisp-surf.de/Record/PU201312008451",
+  "type": "EMG",
+  "finding": "Reverse pec deck produced the highest posterior deltoid activation (~90%) of eight exercises, ahead of incline lat pulldown (~58%) and seated row (~54%)."
+ },
+ "E_s12": {
+  "cite": "Ackland DC, Pak P, Richardson M, Pandy MG. (2008) Moment arms of the muscles crossing the anatomical shoulder. Journal of Anatomy 213(4):383-390.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/2644775/",
+  "type": "biomech",
+  "finding": "Cadaver study: in the sagittal plane teres major had the largest shoulder-extensor moment arm, posterior deltoid was the other main extensor, and the superior (thoracic) latissimus was the largest extensor over the first ~60° of flexion; triceps long head was not analysed."
+ },
+ "E_s13": {
+  "cite": "Snarr RL, Esco MR. (2013) Comparison of electromyographic activity when performing an inverted row with and without a suspension device. Journal of Exercise Physiology online 16(6):51-58.",
+  "url": "https://www.asep.org/asep/asep/JEPonlineDecember2013_Snarr_Esco.pdf",
+  "type": "EMG",
+  "finding": "Inverted rows on a bar and with suspension handles produced similar, very high latissimus, middle trapezius and posterior deltoid activity (~100% MVC); biceps was lower (~70-77% MVC) and somewhat lower with suspension handles."
+ },
+ "E_s14": {
+  "cite": "Ekstrom RA, Donatelli RA, Soderberg GL. (2003) Surface electromyographic analysis of exercises for the trapezius and serratus anterior muscles. Journal of Orthopaedic & Sports Physical Therapy 33(5):247-258.",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:12774999&resultType=core&format=json",
+  "type": "EMG",
+  "finding": "Of 10 exercises in 30 healthy subjects, the shoulder shrug produced the highest upper trapezius activity, whereas middle and lower trapezius were most active in prone horizontal extension / prone overhead raise, not in the shrug (abstract only read)."
+ },
+ "E_s15": {
+  "cite": "Pizzari T, Wickham J, Balster S, Ganderton C, Watson L. (2014) Modifying a shrug exercise can facilitate the upward rotator muscles of the scapula. Clinical Biomechanics 29(2):201-205.",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24342452&resultType=core&format=json",
+  "type": "EMG",
+  "finding": "A shrug performed at 30° shoulder abduction ('upward rotation shrug') produced significantly higher upper and lower trapezius activity than a standard shrug with arms at the sides (light-load rehab setting; abstract only read)."
+ },
+ "E_s16": {
+  "cite": "Vigotsky AD, Harper EN, Ryan DR, Contreras B. (2015) Effects of load on good morning kinematics and EMG activity. PeerJ 3:e708.",
+  "url": "https://peerj.com/articles/708",
+  "type": "EMG",
+  "finding": "In the good morning, medial/lateral hamstring and thoracic/lumbar erector EMG generally rose with load (hamstring mean EMG plateaued at 80-90% 1RM); gluteus maximus was not measured."
+ },
+ "E_s17": {
+  "cite": "McAllister MJ et al. (2014) Muscle activation during various hamstring exercises. Journal of Strength and Conditioning Research 28(6):1573-1580.",
+  "url": "https://www.unboundmedicine.com/medline/citation/24149748/Muscle_activation_during_various_hamstring_exercises_",
+  "type": "EMG",
+  "finding": "Among leg curl, good morning, glute-ham raise and RDL at 85% 1RM, hamstring activity was maximized in the RDL and glute-ham raise."
+ },
+ "E_s18": {
+  "cite": "Escamilla RF et al. (2002) An electromyographic analysis of sumo and conventional style deadlifts. Medicine and Science in Sports and Exercise.",
+  "url": "https://read.qxmd.com/read/11932579/an-electromyographic-analysis-of-sumo-and-conventional-style-deadlifts",
+  "type": "EMG",
+  "finding": "Deadlifts activated quadriceps, gluteus maximus, adductors and erector spinae mainly at greater knee flexion and hamstrings/gastrocnemius at smaller knee angles; sumo increased vasti activity."
+ },
+ "E_s19": {
+  "cite": "Szymanski DJ, Szymanski JM, Molloy JM, Pascoe DD. (2004) Effect of 12 weeks of wrist and forearm training on high school baseball players. Journal of Strength and Conditioning Research 18(3):432-440.",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:15320673&resultType=core&format=json",
+  "type": "review",
+  "finding": "Adding wrist/forearm training to a general program gave greater gains in 10RM wrist flexion and extension and other forearm strength measures (not grip) over 12 weeks; muscle size was not measured (abstract only read; type is strength-RCT, not hypertrophy)."
+ },
+ "E_s20": {
+  "cite": "Haugen ME, et al. (2023) Effect of free-weight vs. machine-based strength training on maximal strength, hypertrophy and jump performance: a systematic review and meta-analysis. BMC Sports Sci Med Rehabil.",
+  "url": "https://doaj.org/article/a7282dba5e674176bde2a8239832d2f7",
+  "type": "review",
+  "finding": "Meta-analysis of 13 studies; in the 5 studies measuring hypertrophy, no difference between free-weight and machine training (SMD -0.055, p=0.75)."
+ },
+ "E_s21": {
+  "cite": "Kholinne E, Zulkarnain RF, Sun YC, Lim S, Chun JM, Jeon IH. (2018) The different role of each head of the triceps brachii muscle in elbow extension. Acta Orthopaedica et Traumatologica Turcica 52(3):201-205.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6136322",
+  "type": "biomech",
+  "finding": "Describes the long head as the only bi-articular (shoulder-crossing) triceps head and shows its length changes with shoulder elevation; it does not test shoulder extension directly."
+ },
+ "F_s1": {
+  "cite": "Maeo S, et al. (2023) Triceps brachii hypertrophy is substantially greater after elbow extension training performed in the overhead versus neutral arm position. European Journal of Sport Science.",
+  "url": "https://doi.org/10.1080/17461391.2022.2100279",
+  "type": "hypertrophy-MRI",
+  "finding": "12 weeks, arm-vs-arm: long head volume +28.5% overhead vs +19.6% neutral (pushdown-type), lateral+medial +14.6% vs +10.5%."
+ },
+ "F_s2": {
+  "cite": "Wakahara T, et al. (2013) Nonuniform Muscle Hypertrophy: Its Relation to Muscle Activation in Training Session. Med Sci Sports Exerc. (also summarises Wakahara 2012, Eur J Appl Physiol, lying triceps extension)",
+  "url": "https://paulogentil.com/pdf/Nonuniform%20Muscle%20Hypertrophy%20-%20Its%20Relation%20to%20Muscle%20Activation%20in%20Training%20Session.pdf",
+  "type": "hypertrophy-MRI",
+  "finding": "After 12 weeks of supine dumbbell pressing the triceps long head thickness did not change significantly; in lying triceps extension (2012 study) long-head activation was similar to the medial head."
+ },
+ "F_s3": {
+  "cite": "McKenzie A, et al. (2022) Bench, Bar, and Ring Dips: Do Kinematics and Muscle Activity Differ? Int J Environ Res Public Health.",
+  "url": "https://mdpi.com/1660-4601/19/20/13211",
+  "type": "EMG",
+  "finding": "Clavicular pec, anterior deltoid and triceps (lateral head) were active in all dips, higher on bar/ring than bench dips; trunk lean was measured but its effect on muscle activity was not tested; EMG not MVIC-normalised."
+ },
+ "F_s4": {
+  "cite": "Ogasawara R, et al. (2013) Low-Load Bench Press Training to Fatigue Results in Muscle Hypertrophy Similar to High-Load Bench Press Training. International Journal of Clinical Medicine.",
+  "url": "https://www.scirp.org/journal/paperinformation?paperid=28182",
+  "type": "hypertrophy-MRI",
+  "finding": "6 weeks bench press: pectoralis major CSA +17.6–21.1%, triceps CSA +9.8–11.9%."
+ },
+ "F_s5": {
+  "cite": "Pedrosa GF et al. (2023) Training in the initial range of motion promotes greater muscle adaptations than at final in the arm curl. Sports (Basel).",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9960616",
+  "type": "hypertrophy-US",
+  "finding": "Preacher curl training in the initial (elbow-extended) range produced greater biceps CSA gain at the distal site (70% humerus length) than final-range training, with similar mid-belly gains."
+ },
+ "F_s6": {
+  "cite": "Stavinski N et al. (2025) Distinct muscle growth and strength adaptations after preacher and incline biceps curls. International Journal of Sports Medicine.",
+  "url": "https://nutrition-evidence.com/article/530213/distinct-muscle-growth-and-strength-adaptations-after-preacher-and-incline-biceps-curls",
+  "type": "hypertrophy-US",
+  "finding": "Over 8 weeks in women, incline curls grew the proximal elbow flexors more and preacher curls the distal elbow flexors more (muscle thickness)."
+ },
+ "F_s7": {
+  "cite": "Kleiber T et al. (2015) Muscular coordination of biceps brachii and brachioradialis in elbow flexion with respect to hand position. Frontiers in Physiology.",
+  "url": "https://frontiersin.org/journals/physiology/articles/10.3389/fphys.2015.00215/full",
+  "type": "EMG",
+  "finding": "Brachioradialis contribution was higher only with a pronated hand, not different between neutral and supinated; biceps activation was unchanged across hand positions (slow 20°/s flexion)."
+ },
+ "F_s8": {
+  "cite": "Coratella G et al. (2023) Biceps brachii and brachioradialis excitation in biceps curl exercise: different handgrips, different synergy. Sports (Basel).",
+  "url": "https://www.mdpi.com/2075-4663/11/3/64",
+  "type": "EMG",
+  "finding": "In bodybuilders doing 8-RM cable curls, the supinated grip produced the highest biceps and also the highest brachioradialis excitation in the lifting phase; neutral grip did not increase brachioradialis."
+ },
+ "F_s9": {
+  "cite": "Varovic D et al. (2024) Regional hypertrophy with resistance training - does muscle length matter? A systematic review and meta-analysis. SportRxiv (preprint).",
+  "url": "https://sportrxiv.org/index.php/server/preprint/view/464",
+  "type": "review",
+  "finding": "Across studies, training at longer vs shorter muscle lengths produced only trivial differences in regional (proximal/mid/distal) hypertrophy."
+ },
+ "F_s10": {
+  "cite": "Marcolin G, et al. (2018) Differences in electromyographic activity of biceps brachii and brachioradialis while performing three variants of curl. PeerJ 6:e5165.",
+  "url": "https://peerj.com/articles/5165",
+  "type": "EMG",
+  "finding": "12 trained men, standing curls at 65% 1RM: no significant EMG difference between EZ-bar and straight-bar curl for biceps or brachioradialis; EZ-bar was higher than alternating dumbbell curl for both muscles (preacher curls were not tested)."
+ },
+ "F_s11": {
+  "cite": "Oliveira LF, et al. (2009) Effect of the shoulder position on the biceps brachii EMG in different dumbbell curls. Journal of Sports Science and Medicine 8(1):24-29.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3737788/",
+  "type": "EMG",
+  "finding": "Standing and incline dumbbell curls kept high biceps activity through the whole range, whereas the dumbbell preacher curl (shoulder flexed) was highly active only near full elbow extension and had a shorter range of motion."
+ },
+ "F_s12": {
+  "cite": "Zabaleta-Korta A, et al. (2023) Regional Hypertrophy: The Effect of Exercises at Long and Short Muscle Lengths in Recreationally Trained Women. Journal of Human Kinetics 88:259-270.",
+  "url": "https://johk.pl/?p=7757",
+  "type": "hypertrophy-US",
+  "finding": "9 weeks in 38 trained women: preacher curls significantly increased elbow-flexor thickness only at the distal (70%) site, incline curls showed no significant regional growth, and there were no significant group, region or interaction effects."
+ },
+ "F_s13": {
+  "cite": "Attarieh P, et al. (2025) Comparison between shoulder flexed and extended positions in elbow flexion resistance training on regional hypertrophy and maximum strength: Preacher versus Bayesian cable curls. European Journal of Sport Science 25(4):e12279.",
+  "url": "https://ro.ecu.edu.au/ecuworks2022-2026/5998",
+  "type": "hypertrophy-US",
+  "finding": "10 weeks, arm-vs-arm in 15 men: unilateral cable preacher and Bayesian curls both grew biceps (proximal, mid, distal ~6-9%) and brachialis (~8-10%) with no significant differences between conditions, and similar 1RM gains."
+ },
+ "F_s14": {
+  "cite": "Sato S, et al. (2021) Elbow Joint Angles in Elbow Flexor Unilateral Resistance Exercise Training Determine Its Effects on Muscle Strength and Thickness of Trained and Non-trained Arms. Frontiers in Physiology 12:734509.",
+  "url": "https://www.frontiersin.org/articles/10.3389/fphys.2021.734509/full",
+  "type": "hypertrophy-US",
+  "finding": "5 weeks of one-arm dumbbell preacher curls: training at 0-50 deg elbow flexion (extended) increased biceps+brachialis thickness more (~9%) than at 80-130 deg (~3%), with distal (70%) growth only in the extended-range group."
+ },
+ "F_s15": {
+  "cite": "Murray WM, Buchanan TS, Delp SL. (2000) The isometric functional capacity of muscles that cross the elbow. Journal of Biomechanics 33:943-952.",
+  "url": "https://swap.stanford.edu/was/20151211033644mp_/http://nmbl.stanford.edu/publications/pdf/Murray2000.pdf",
+  "type": "biomech",
+  "finding": "Cadaver data (forearm neutral): biceps and brachialis have similar PCSA (~5 cm2) while brachioradialis is small (~1.2 cm2) but has the largest moment arm; biceps has the largest flexion moment potential of the flexors."
+ },
+ "F_s16": {
+  "cite": "Murray WM, Delp SL, Buchanan TS. (1995) Variation of muscle moment arms with elbow and forearm position. Journal of Biomechanics 28(5):513-525.",
+  "url": "https://europepmc.org/abstract/MED/7775488",
+  "type": "biomech",
+  "finding": "The biceps elbow-flexion moment arm has a larger peak when the forearm is supinated (abstract only read)."
+ },
+ "F_s17": {
+  "cite": "Stasinaki AN, et al. (2018) Triceps Brachii Muscle Strength and Architectural Adaptations with Resistance Training Exercises at Short or Long Fascicle Length. Journal of Functional Morphology and Kinesiology 3(2):28.",
+  "url": "https://mdpi.com/2411-5142/3/2/28",
+  "type": "hypertrophy-US",
+  "finding": "6 weeks, arm-vs-arm in 9 novice women: cable pushdowns and overhead cable extensions both increased triceps thickness (~11-16% vs ~14-19%) and 1RM similarly; no significant between-exercise differences."
+ },
+ "F_s18": {
+  "cite": "Kholinne E, et al. (2018) The different role of each head of the triceps brachii muscle in elbow extension. Acta Orthopaedica et Traumatologica Turcica 52(3):201-205.",
+  "url": "https://doaj.org/article/24ce3f1b270b4d65bc4ecdcf3b1c51a8",
+  "type": "EMG",
+  "finding": "In 10 adults doing elbow extension at five shoulder elevation angles (EMG + OpenSim model), the long head dominated at 0 deg shoulder elevation and the medial head at 90-180 deg; light/unloaded movements, not a training study."
+ },
+ "F_s19": {
+  "cite": "Villalba MM, et al. (2024) Forearm Position Influences Triceps Brachii Activation During Triceps Push-Down Exercise. International Journal of Strength and Conditioning 4(1).",
+  "url": "https://doaj.org/article/057b76722f1943c58c30d63d1b0533a1",
+  "type": "EMG",
+  "finding": "In single-arm pushdowns (22 adults), the supinated grip with a handle produced the highest long-head EMG of four conditions but fewer repetitions; lateral head was also measured, medial head was not."
+ },
+ "F_s20": {
+  "cite": "Boehler B. (2011) Electromyographic analysis of the triceps brachii muscle during a variety of triceps exercises. Master's thesis, University of Wisconsin-La Crosse (ACE-sponsored, not peer-reviewed).",
+  "url": "https://minds.wisc.edu/items/4876923b-3a14-47c3-9a69-decf731bd027/full",
+  "type": "EMG",
+  "finding": "Of eight triceps exercises, triangle push-ups, kickbacks and dips showed the highest long- and lateral-head EMG without significant differences among them; long and lateral head differed in rope/bar pushdowns and lying barbell extensions."
+ },
+ "F_s21": {
+  "cite": "Saeterbakken AH, et al. (2021) The Effect of Grip Width on Muscle Strength and Electromyographic Activity in Bench Press among Novice- and Resistance-Trained Men. Int J Environ Res Public Health 18(12):6444.",
+  "url": "https://ideas.repec.org/a/gam/jijerp/v18y2021i12p6444-d574831.html",
+  "type": "EMG",
+  "finding": "6-RM bench press in 28 men: wide grip produced lower triceps EMG than medium and narrow grips; narrow and medium grips did not differ."
+ },
+ "F_s22": {
+  "cite": "Lehman GJ. (2005) The influence of grip width and forearm pronation/supination on upper-body myoelectric activity during the flat bench press. J Strength Cond Res 19(3):587-591.",
+  "url": "https://europepmc.org/abstract/MED/16095407",
+  "type": "EMG",
+  "finding": "Narrowing the bench press grip increased triceps EMG; forearm supination did not change this (abstract only read)."
+ },
+ "G_s1": {
+  "cite": "Kubo K et al. (2019) Effects of squat training with different depths on lower limb muscle volumes. European Journal of Applied Physiology 119:1933-1942.",
+  "url": "https://link.springer.com/doi/10.1007/s00421-019-04181-y",
+  "type": "hypertrophy-MRI",
+  "finding": "Full and half squats grew knee extensors (~5%), full squats grew gluteus maximus (6.7%) and adductors (6.2%) more than half squats, while rectus femoris and hamstrings did not change."
+ },
+ "G_s2": {
+  "cite": "Plotkin DL et al. (2023) Hip thrust and back squat training elicit similar gluteus muscle hypertrophy and transfer similarly to the deadlift. Frontiers in Physiology 14:1279170.",
+  "url": "https://public-pages-files-2025.frontiersin.org/journals/physiology/articles/10.3389/fphys.2023.1279170/text",
+  "type": "hypertrophy-MRI",
+  "finding": "9 weeks in untrained adults: hip thrust and back squat produced similar growth of upper/middle/lower gluteus maximus and gluteus medius+minimus, the squat grew quadriceps and adductors more, and hamstrings showed little to no growth."
+ },
+ "G_s3": {
+  "cite": "Barbalho M et al. (2020) Back squat vs. hip thrust resistance-training programs in well-trained women. International Journal of Sports Medicine 41(5):306-310.",
+  "url": "https://lida.sport-iat.de/ta/Record/4061616?lng=en",
+  "type": "hypertrophy-US",
+  "finding": "12 weeks in trained women: gluteus maximus thickness +9.4% with back squat vs +3.7% with hip thrust, quadriceps +12.2% vs +2% (abstract only read)."
+ },
+ "G_s4": {
+  "cite": "Contreras B et al. (2015) A comparison of gluteus maximus, biceps femoris, and vastus lateralis electromyographic activity in the back squat and barbell hip thrust exercises. Journal of Applied Biomechanics 31(6):452-458.",
+  "url": "https://read.qxmd.com/read/26214739/a-comparison-of-gluteus-maximus-biceps-femoris-and-vastus-lateralis-electromyographic-activity-in-the-back-squat-and-barbell-hip-thrust-exercises",
+  "type": "EMG",
+  "finding": "At 10RM loads in 13 trained women, the hip thrust produced higher upper/lower gluteus maximus and biceps femoris EMG than the back squat, with no difference for vastus lateralis; the authors state training studies are needed."
+ },
+ "G_s5": {
+  "cite": "Maeo S et al. (2024) Hamstrings hypertrophy is specific to the training exercise: Nordic hamstring versus lengthened state eccentric training. Medicine and Science in Sports and Exercise 56(10).",
+  "url": "https://eprints.whiterose.ac.uk/id/eprint/226448/1/hamstrings_hypertrophy_is_specific_to_the_training.4.pdf",
+  "type": "hypertrophy-MRI",
+  "finding": "12 weeks of Nordic curls grew semitendinosus +20%, biceps femoris short head +22% and gracilis +30%, but biceps femoris long head only +5% and semimembranosus not significantly."
+ },
+ "G_s6": {
+  "cite": "Bourne MN et al. (2017) Impact of the Nordic hamstring and hip extension exercises on hamstring architecture and morphology: implications for injury prevention. British Journal of Sports Medicine 51(5):469.",
+  "url": "https://bjsm.bmj.com/content/51/5/469",
+  "type": "hypertrophy-MRI",
+  "finding": "10 weeks of hip-extension training increased biceps femoris long head volume more than Nordic curls, and both increased semitendinosus volume (hip extension exercise was not an RDL)."
+ },
+ "G_s7": {
+  "cite": "McAllister MJ et al. (2014) Muscle activation during various hamstring exercises. Journal of Strength and Conditioning Research 28(6):1573-1580.",
+  "url": "https://www.unboundmedicine.com/medline/citation/24149748/Muscle_activation_during_various_hamstring_exercises_",
+  "type": "EMG",
+  "finding": "Among leg curl, good morning, glute-ham raise and RDL at 85% 1RM, hamstring activity was maximized in the RDL and glute-ham raise."
+ },
+ "G_s8": {
+  "cite": "Escamilla RF et al. (2002) An electromyographic analysis of sumo and conventional style deadlifts. Medicine and Science in Sports and Exercise 34(4):682-688.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11932579/",
+  "type": "EMG",
+  "finding": "Vastus medialis, vastus lateralis and tibialis anterior EMG was greater in the sumo deadlift, medial gastrocnemius EMG greater in the conventional deadlift."
+ },
+ "G_s9": {
+  "cite": "Camara KD et al. (2016) An examination of muscle activation and power characteristics while performing the deadlift exercise with straight and hexagonal barbells. Journal of Strength and Conditioning Research 30(5):1183-1188.",
+  "url": "https://hhd.fullerton.edu/knes/_resources/pdfs/research-lab/bmep/Camara-%20An%20examination%20of.pdf",
+  "type": "EMG",
+  "finding": "The hexagonal (trap) bar produced greater vastus lateralis EMG, while the straight bar produced greater biceps femoris EMG (concentric) and erector spinae EMG (eccentric)."
+ },
+ "G_s10": {
+  "cite": "Gullett JC et al. (2009) A biomechanical comparison of back and front squats in healthy trained individuals. Journal of Strength and Conditioning Research 23(1):284-292.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19002072/",
+  "type": "EMG",
+  "finding": "Bar position did not significantly change muscle activity; the front squat had lower knee compressive forces and knee extensor moments than the back squat."
+ },
+ "G_s11": {
+  "cite": "Svensson F, Aasa U, Strong A (2022) Textile electromyography electrodes reveal differences in lower limb muscle activation during loaded squats when comparing fixed and free barbell movement paths. Frontiers in Sports and Active Living 4:1021323.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9745169/",
+  "type": "EMG",
+  "finding": "Quadriceps activation was higher with the free barbell than in the Smith machine, hamstrings differed only in single phases, and gluteus maximus did not differ."
+ },
+ "G_s12": {
+  "cite": "Joseph L et al. (2020) Activity of trunk and lower extremity musculature: comparison between parallel back squats and belt squats. Journal of Human Kinetics 72.",
+  "url": "https://johk.pl/?p=5520",
+  "type": "EMG",
+  "finding": "Compared with the back squat, the belt squat showed lower lumbar erector, gluteus maximus, gluteus medius and abdominal EMG, with similar quadriceps, hamstring and plantar flexor demands."
+ },
+ "G_s13": {
+  "cite": "Mausehund L, Skard AE, Krosshaug T (2019) Muscle activation in unilateral barbell exercises: implications for strength training and rehabilitation. Journal of Strength and Conditioning Research 33(Suppl 1):S85-S94.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29870422/",
+  "type": "EMG",
+  "finding": "Gluteus maximus and vastus lateralis EMG did not differ between split squat, single-leg squat and rear-foot-elevated split squat; the rear-foot-elevated split squat had higher biceps femoris EMG and hamstring-to-quadriceps ratio."
+ },
+ "G_s14": {
+  "cite": "Krause Neto W et al. (2020) Gluteus maximus activation during common strength and hypertrophy exercises: a systematic review. Journal of Sports Science and Medicine 19(1):195-203.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7039033",
+  "type": "review",
+  "finding": "Step-up variations showed the highest gluteus maximus EMG; loaded bilateral exercises (hip thrust, squat, deadlift, lunge) also reached >60% MVIC, but normalization differences limit comparisons."
+ },
+ "G_s15": {
+  "cite": "Escamilla RF et al. (2025) Effects of step length and stride variation during forward lunges on lower-extremity muscle activity. Journal of Functional Morphology and Kinesiology 10(1):42.",
+  "url": "https://mdpi.com/2411-5142/10/1/42",
+  "type": "EMG",
+  "finding": "Loaded forward lunges produced high to very high quadriceps and gluteus maximus/medius EMG; a long step increased gluteus maximus, hamstring and adductor activity."
+ },
+ "G_s16": {
+  "cite": "Distefano LJ et al. (2009) Gluteal muscle activation during common therapeutic exercises. Journal of Orthopaedic and Sports Physical Therapy 39(7):532-540.",
+  "url": "https://read.qxmd.com/read/19574661/gluteal-muscle-activation-during-common-therapeutic-exercises",
+  "type": "EMG",
+  "finding": "Side-lying hip abduction produced the highest gluteus medius EMG (81% MVIC); the single-limb deadlift reached ~59% MVIC for both gluteus medius and maximus (abstract only read)."
+ },
+ "G_s17": {
+  "cite": "Van Gelder LH et al. (2015) EMG analysis and sagittal plane kinematics of the two-handed and single-handed kettlebell swing: a descriptive study. International Journal of Sports Physical Therapy 10(6):811-826.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4637916",
+  "type": "EMG",
+  "finding": "During kettlebell swings, biceps femoris averaged ~79% MVIC, gluteus maximus ~75% and gluteus medius ~55%; erector spinae was not measured."
+ },
+ "G_s18": {
+  "cite": "Kinoshita M et al. (2023) Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training. Frontiers in Physiology 14:1272106.",
+  "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2023.1272106/full",
+  "type": "hypertrophy-MRI",
+  "finding": "12 weeks standing vs seated calf raises: gastrocnemius grew 9-12% vs ~1% (n.s.), soleus 2.1% vs 2.9% (no difference), whole triceps surae 5.6% vs 2.1%."
+ },
+ "G_s19": {
+  "cite": "Kassiano W et al. (2023) Greater gastrocnemius muscle hypertrophy after partial range of motion training performed at long muscle lengths. Journal of Strength and Conditioning Research.",
+  "url": "https://read.qxmd.com/read/37015016/greater-gastrocnemius-muscle-hypertrophy-after-partial-range-of-motion-training-performed-at-long-muscle-lengths",
+  "type": "hypertrophy-US",
+  "finding": "Calf raises in the stretched (initial) half of the ROM grew medial gastrocnemius ~15% vs ~7% full ROM and ~3% final ROM."
+ },
+ "G_s20": {
+  "cite": "Kinoshita M et al. (2026) Hypertrophic effects of single- versus multi-joint exercise: a direct comparison between knee extension and leg press. Medicine and Science in Sports and Exercise (ahead of print).",
+  "url": "https://www.fisiologiadelejercicio.com/wp-content/uploads/2026/02/hypertrophic_effects_of_single__versus_multi_joint.1002-1.pdf",
+  "type": "hypertrophy-MRI",
+  "finding": "12-week within-subject study: rectus femoris grew +13.2% with knee extension vs +1.1% (n.s.) with leg press, while all vasti grew similarly (~4-7%) with both."
+ },
+ "G_s21": {
+  "cite": "Ema R et al. (2016) Unique activation of the quadriceps femoris during single- and multi-joint exercises. European Journal of Applied Physiology 116(5).",
+  "url": "https://www.springermedicine.com/unique-activation-of-the-quadriceps-femoris-during-single-and-mu/21072252",
+  "type": "EMG",
+  "finding": "Rectus femoris activation was higher in knee extension than leg press and fell when hip extension torque was added, whereas vasti activation did not differ."
+ },
+ "G_s22": {
+  "cite": "Alonso-Calvete A et al. (2021) Effects of Copenhagen adduction exercise on the architectural characteristics of adductors in U-17 male soccer players: a randomized controlled trial. International Journal of Environmental Research and Public Health 18(24):12956.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8701296/",
+  "type": "hypertrophy-US",
+  "finding": "8 weeks of Copenhagen adduction (n=6) did not increase adductor longus thickness more than regular training alone (n=6); very small sample."
+ },
+ "G_s23": {
+  "cite": "Farias AM et al. (2026) Not all hip abductions are equal: the 45° paradox between gluteus medius and tensor fasciae latae. Research Square preprint (not peer-reviewed), doi:10.21203/rs.3.rs-8523653/v1.",
+  "url": "https://www.researchsquare.com/article/rs-8523653/latest",
+  "type": "EMG",
+  "finding": "Seated machine hip abduction (n=14): gluteus medius EMG was higher at 45° than 135° hip flexion, while the gluteus medius:TFL ratio was highest at 135°; gluteus maximus was not measured."
+ },
+ "H_s1": {
+  "cite": "Escamilla RF et al. (2006) Electromyographic analysis of traditional and nontraditional abdominal exercises: implications for rehabilitation and training. Physical Therapy 86(5):656-671.",
+  "url": "https://scholars.csus.edu/esploro/outputs/journalArticle/Electromyographic-Analysis-of-Traditional-and-Nontraditional/99257847129401671",
+  "type": "EMG",
+  "finding": "In 21 adults, Power Wheel exercises (roll-out, pike, knee-up), hanging knee-up with straps and 30-degree reverse crunch produced the highest rectus abdominis, oblique and latissimus activity; rectus femoris was highest in Power Wheel pike/knee-up, reverse crunch and bent-knee sit-up (abstract read; roll-out values not reported separately)."
+ },
+ "H_s2": {
+  "cite": "Escamilla RF et al. (2010) Core muscle activation during Swiss ball and traditional abdominal exercises. Journal of Orthopaedic & Sports Physical Therapy 40(5):265-276.",
+  "url": "https://data.zhenzhi.com/details/1/910696228",
+  "type": "EMG",
+  "finding": "Swiss-ball roll-out and pike were the most effective of 10 exercises for upper/lower rectus abdominis, obliques and latissimus, while rectus femoris and lumbar paraspinal activity stayed low in the roll-out."
+ },
+ "H_s3": {
+  "cite": "Escamilla RF et al. (2006) An electromyographic analysis of commercial and common abdominal exercises: implications for rehabilitation and training. Journal of Orthopaedic & Sports Physical Therapy 36(2):45-57.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16494072/",
+  "type": "EMG",
+  "finding": "Rectus abdominis activity was highest for Ab Slide, Torso Track, crunch and Ab Roller; obliques were high in crunch and bent-knee sit-up; rectus femoris was among the highest in the bent-knee sit-up."
+ },
+ "H_s4": {
+  "cite": "Andersson EA, Nilsson J, Ma Z, Thorstensson A (1997) Abdominal and hip flexor muscle activation during various training exercises. European Journal of Applied Physiology 75:115-123.",
+  "url": "https://data.zhenzhi.com/details/1/896420912",
+  "type": "EMG",
+  "finding": "In 38 sit-up and leg-lift variants, hip flexors (iliacus, rectus femoris, sartorius) were highly active only when the hip flexed; abdominals were strongly active in both trunk- and hip-flexion sit-ups; bilateral (not unilateral) leg lifts required abdominal activation; fixed/flexed legs increased hip flexor but not abdominal activity."
+ },
+ "H_s5": {
+  "cite": "Stenger EM (2013) Electromyographic comparison of a variety of abdominal exercises to the traditional crunch. Master's thesis, University of Wisconsin-La Crosse (unpublished, not peer-reviewed).",
+  "url": "https://minds.wisc.edu/items/13f23340-bc92-4049-9c47-6fcc60df9852",
+  "type": "EMG",
+  "finding": "In 14 subjects no exercise exceeded the crunch for upper/lower rectus abdominis; bicycle crunch had higher rectus femoris only, captain's chair and decline curl-up higher external oblique and rectus femoris (decline ~5x crunch RF), kneeling ab wheel lower upper-RA but higher external oblique."
+ },
+ "H_s6": {
+  "cite": "Gomirato AP, Grenier SG (2023) Diagnostic ultrasound shows preferential activation of rectus abdominis segments with exercises targeting upper versus lower segments. International Journal of Exercise Science 16(1):1077-1086.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10824285/",
+  "type": "EMG",
+  "finding": "Acute ultrasound in 15 subjects: rectus abdominis thickening was ~36% greater in a crunch and ~32% greater in a sit-up than in a leg raise, with a slight bias toward the segment nearest the moving load."
+ },
+ "H_s7": {
+  "cite": "Takai Y et al. (2017) Effect of core training on trunk flexor musculature in male soccer players. Sports Medicine International Open 1:E147-E154.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226075",
+  "type": "hypertrophy-US",
+  "finding": "10 weeks of wheeled-platform training (roll-outs and related exercises) increased rectus abdominis thickness at all sites and internal oblique thickness, whereas plank/push-up training increased only internal oblique; external oblique did not change."
+ },
+ "H_s8": {
+  "cite": "Vera-Garcia FJ, Santana JC, Gray JR, McGill SM (2005) Trunk and shoulder muscle response comparing one repetition maximum bench and standing cable press. ISB XXth Congress / ASB 29th Annual Meeting (conference abstract).",
+  "url": "https://media.isbweb.org/images/conf/2005/abstracts/0108.pdf",
+  "type": "EMG",
+  "finding": "In a single-arm standing cable press (an anti-rotation load related to, not identical with, the Pallof press), the contralateral abdominals and latissimus were more active than in bench press, with left internal oblique about as active as the anterior deltoid."
+ },
+ "H_s9": {
+  "cite": "Andersson E, Oddsson L, Grundström H, Thorstensson A (1995) The role of the psoas and iliacus muscles for stability and movement of the lumbar spine, pelvis and hip. Scandinavian Journal of Medicine & Science in Sports 5(1):10-16.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7882121/",
+  "type": "EMG",
+  "finding": "Fine-wire EMG showed psoas and iliacus are coactivated when hip flexor torque is needed, and their contributions during sit-ups changed with range of motion and leg position/support."
  }
 };
 

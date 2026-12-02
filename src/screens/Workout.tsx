@@ -5,7 +5,7 @@ import {
   setExerciseNote, setSkipped, contextOfWe, moveToEnd, swapExercise, finishWorkout, discardWorkout, addExerciseToWorkout, stations, toggleLink
 } from '../repo';
 import { useT, exName, num, setText, shortDate, ctxLabel, dicts } from '../i18n';
-import { similarity, fold, matchesQuery } from '../calc';
+import { similarity, fold, matchesQuery, nameMatches } from '../calc';
 import { SUB_MUSCLES, SUB_LABELS } from '../muscles';
 import { go } from '../App';
 import { Icon, Sheet, ask, NumField } from '../ui';
@@ -324,7 +324,7 @@ function SwapSheet({ d, we, ex, list, planId, onClose, onSkipped }: {
     .filter((e) => e.id !== ex.id)
     .map((e) => ({ e, sim: similarity(ex, e) }))
     .filter(({ e, sim }) => (words.length ? matchesQuery(e, words, { equip: [dicts.de.equip[e.equipment], dicts.en.equip[e.equipment]], muscles: muscleLabels }) : sim >= 0.3))
-    .sort((a, b) => (words.length ? 0 : b.sim - a.sim) || b.e.isMine - a.e.isMine || exName(a.e, lang).localeCompare(exName(b.e, lang)))
+    .sort((a, b) => (words.length ? Number(nameMatches(b.e, words)) - Number(nameMatches(a.e, words)) : b.sim - a.sim) || b.e.isMine - a.e.isMine || exName(a.e, lang).localeCompare(exName(b.e, lang)))
     .map(({ e }) => e);
 
   const i = list.findIndex((x) => x.id === we.id);
