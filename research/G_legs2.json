@@ -1,0 +1,664 @@
+{
+ "exercises": [
+  {
+   "nameEn": "Hack Squat",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "quads": 1,
+      "glutes": 0.5,
+      "adductors": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Geführte Kniebeuge mit stabilem Rücken: Hauptziel sind die Vasti, Gesäß und Adduktoren helfen bei tiefer Ausführung mit. Eigene Wachstumsstudien fehlen; abgeleitet von Kniebeuge und Beinpresse (Rectus femoris wächst bei solchen Mehrgelenksübungen kaum).",
+     "sourceIds": [
+      "s1",
+      "s20"
+     ]
+    }
+   ],
+   "myths": []
+  },
+  {
+   "nameEn": "Pendulum Squat",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "quads": 1,
+      "glutes": 0.5,
+      "adductors": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Wie die Hackenschmidt-Kniebeuge eine geführte, sehr knielastige Kniebeuge mit Fokus auf die Vasti; Gesäß und Adduktoren arbeiten in der Tiefe mit. Es gibt keine Studien zu dieser Maschine; die Zuordnung leitet sich von Kniebeuge und Beinpresse ab.",
+     "sourceIds": [
+      "s1",
+      "s20"
+     ]
+    }
+   ],
+   "myths": [
+    "Werbeaussagen, die Pendel-Kniebeuge trainiere 'gezielt' bestimmte Quadrizeps-Anteile oder den Rectus femoris, sind nicht durch Studien belegt."
+   ]
+  },
+  {
+   "nameEn": "Belt Squat",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "quads": 1,
+      "glutes": 0.5,
+      "adductors": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Im EMG gleiche Anforderung an Oberschenkelstrecker wie bei der Langhantel-Kniebeuge, aber deutlich weniger Aktivität von Gesäß, unterem Rücken und Rumpf. Wachstumsstudien fehlen; die Gesäß- und Adduktoren-Werte sind aus der Kniebeuge abgeleitet.",
+     "sourceIds": [
+      "s12",
+      "s1"
+     ]
+    }
+   ],
+   "myths": []
+  },
+  {
+   "nameEn": "Smith Machine Squat",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "quads": 1,
+      "glutes": 1,
+      "adductors": 0.5
+     },
+     "basis": "mixed",
+     "summaryDe": "Trainiert wie die freie Kniebeuge Vasti und Gesäß; im EMG war die Quadrizeps-Aktivität in der Multipresse etwas geringer, das Gesäß gleich. Wachstumswerte stammen aus Studien zur freien Kniebeuge; der Rückenstrecker wird durch die Führung weniger gefordert.",
+     "sourceIds": [
+      "s11",
+      "s1",
+      "s2"
+     ]
+    }
+   ],
+   "myths": []
+  },
+  {
+   "nameEn": "Front Squat",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "quads": 1,
+      "glutes": 1,
+      "adductors": 1,
+      "erectors": 0.5
+     },
+     "basis": "mixed",
+     "summaryDe": "Trainiert Vasti, Gesäß und Adduktoren ähnlich wie die normale tiefe Kniebeuge; im EMG gab es keinen Unterschied zur Rücken-Kniebeuge, bei geringerer Kniebelastung. Wachstumsdaten stammen aus Studien zur Rücken-Kniebeuge.",
+     "sourceIds": [
+      "s10",
+      "s1",
+      "s14"
+     ]
+    }
+   ],
+   "myths": [
+    "Mythos 'Frontkniebeuge ist viel quadrizepslastiger': Im EMG-Vergleich unterschied sich die Muskelaktivität nicht signifikant von der Rücken-Kniebeuge."
+   ]
+  },
+  {
+   "nameEn": "Goblet Squat",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "quads": 1,
+      "glutes": 1,
+      "adductors": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Eine Kniebeuge mit Hantel vor der Brust: Vasti und Gesäß sind Hauptziel, die Adduktoren helfen in der Tiefe mit. Eigene Studien fehlen; abgeleitet aus MRT-Studien zur tiefen Kniebeuge. Das Gewicht ist meist durch Arme und Oberkörper begrenzt.",
+     "sourceIds": [
+      "s1"
+     ]
+    }
+   ],
+   "myths": []
+  },
+  {
+   "nameEn": "Bulgarian Split Squat",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "quads": 1,
+      "glutes": 1,
+      "adductors": 0.5,
+      "forearm_flex": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Trainiert vorderen Oberschenkel und Gesäß des vorderen Beins; Gesäß- und Quadrizeps-EMG waren wie beim normalen Split Squat, die Beinbeuger-Aktivität etwas höher. Direkte Wachstumsstudien fehlen; von Kniebeugen ist bekannt, dass die Beinbeuger dabei kaum wachsen, daher hier nicht gewertet. Kurzhanteln fordern den Griff.",
+     "sourceIds": [
+      "s13",
+      "s1"
+     ]
+    }
+   ],
+   "myths": [
+    "Mythos 'Bulgarian Split Squats sind eine Beinbeuger-Übung': Die Beinbeuger sind im EMG zwar aktiver als beim Split Squat, Belege für Wachstum gibt es nicht."
+   ]
+  },
+  {
+   "nameEn": "Walking Lunge",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "quads": 1,
+      "glutes": 1,
+      "adductors": 0.5,
+      "forearm_flex": 0.5
+     },
+     "basis": "mixed",
+     "summaryDe": "Trainiert Oberschenkelstrecker und Gesäß; lange Schritte erhöhen Gesäß-, Beinbeuger- und Adduktoren-Aktivität. Direkte Wachstumsstudien fehlen; die Zuordnung stützt sich auf EMG und die Ähnlichkeit zur Kniebeuge. Die Hanteln fordern den Griff.",
+     "sourceIds": [
+      "s15",
+      "s1"
+     ]
+    }
+   ],
+   "myths": []
+  },
+  {
+   "nameEn": "Dumbbell Step-up",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "quads": 1,
+      "glutes": 1,
+      "forearm_flex": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Trainiert vorderen Oberschenkel und Gesäß des Arbeitsbeins; in einem Review erreichten Step-ups die höchsten Gesäß-EMG-Werte aller untersuchten Übungen (bei großer Streuung). Wachstumsstudien fehlen; EMG ist kein direkter Beleg für Muskelwachstum.",
+     "sourceIds": [
+      "s14"
+     ]
+    }
+   ],
+   "myths": []
+  },
+  {
+   "nameEn": "Sissy Squat",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "quads": 1,
+      "rectus_femoris": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Kniestreckung bei gestreckter Hüfte und weit gebeugtem Knie: belastet die Vasti stark in gedehnter Position. Weil dabei kaum Hüftstreckung nötig ist, dürfte der Rectus femoris aktiver sein als bei Kniebeuge oder Beinpresse (abgeleitet aus EMG-Daten zu Beinstrecker vs. Beinpresse). Direkte Studien fehlen.",
+     "sourceIds": [
+      "s21",
+      "s20"
+     ]
+    }
+   ],
+   "myths": []
+  },
+  {
+   "nameEn": "Barbell Hip Thrust",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "glutes": 1
+     },
+     "basis": "hypertrophy",
+     "summaryDe": "Hauptziel ist der große Gesäßmuskel (auch der mittlere Gesäßmuskel wächst mit). In einer MRT-Studie wuchs das Gesäß gleich stark wie mit Kniebeugen, Oberschenkel und Adduktoren aber weniger; Beinbeuger wuchsen kaum, obwohl sie im EMG aktiv sind.",
+     "sourceIds": [
+      "s2",
+      "s3",
+      "s4"
+     ]
+    }
+   ],
+   "myths": [
+    "Mythos 'Hip Thrust ist dem Squat fürs Gesäßwachstum klar überlegen': Trotz höherer EMG-Werte wuchs das Gesäß in einer MRT-Studie gleich stark, in einer Ultraschall-Studie mit trainierten Frauen sogar mit Kniebeugen mehr (9,4 % vs. 3,7 %).",
+    "Hohe EMG-Werte der Beinbeuger beim Hip Thrust führten in der MRT-Studie nicht zu messbarem Beinbeuger-Wachstum."
+   ]
+  },
+  {
+   "nameEn": "Hip Thrust Machine",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "glutes": 1
+     },
+     "basis": "biomech",
+     "summaryDe": "Gleiche Bewegung wie der Langhantel-Hip-Thrust, nur geführt: Hauptziel ist der große Gesäßmuskel. Zur Maschine selbst gibt es keine Studien; die Zuordnung übernimmt die Ergebnisse zum Langhantel-Hip-Thrust.",
+     "sourceIds": [
+      "s2",
+      "s4"
+     ]
+    }
+   ],
+   "myths": []
+  },
+  {
+   "nameEn": "Cable Glute Kickback",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "glutes": 1,
+      "hamstrings": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Isolierte Hüftstreckung: Hauptziel ist der große Gesäßmuskel, bei gestrecktem Knie helfen die Beinbeuger mit. Studien zum Kabel-Kickback wurden nicht gefunden; die Zuordnung folgt der Anatomie (beide Muskeln strecken die Hüfte). Der Widerstand ist in der gestreckten Endposition am höchsten, wo das Gesäß verkürzt ist.",
+     "sourceIds": []
+    }
+   ],
+   "myths": []
+  },
+  {
+   "nameEn": "Hip Abduction Machine",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "glutes": 0.5
+     },
+     "basis": "biomech",
+     "summaryDe": "Trainiert vor allem den mittleren und kleinen Gesäßmuskel (nicht in der Muskelliste); der obere Teil des großen Gesäßmuskels hilft beim Abspreizen, daher nur 0,5 für 'Gesäß'. Wachstumsstudien zur Maschine fehlen; ein nicht begutachteter EMG-Preprint zeigt, dass die Oberkörperneigung die Aktivität des mittleren Gesäßmuskels verändert.",
+     "sourceIds": [
+      "s16",
+      "s23"
+     ]
+    }
+   ],
+   "myths": [
+    "Die Maschine baut kaum den großen Gesäßmuskel auf, der die Gesäßform hauptsächlich bestimmt; Hip Thrust und Kniebeuge ließen in einer MRT-Studie zudem auch den mittleren/kleinen Gesäßmuskel wachsen."
+   ]
+  },
+  {
+   "nameEn": "Hip Adduction Machine",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "adductors": 1
+     },
+     "basis": "biomech",
+     "summaryDe": "Trainiert die Adduktoren (v. a. langer, kurzer und großer Adduktor sowie Gracilis) direkt. Wachstumsstudien zur Maschine fehlen; eine kleine Studie mit der Copenhagen-Übung fand keinen Zusatzeffekt. Gut belegt ist dagegen, dass tiefe Kniebeugen die Adduktoren deutlich wachsen lassen.",
+     "sourceIds": [
+      "s22",
+      "s1",
+      "s2"
+     ]
+    }
+   ],
+   "myths": [
+    "Für Adduktoren-Wachstum sind tiefe Kniebeugen besser belegt als die Adduktoren-Maschine."
+   ]
+  },
+  {
+   "nameEn": "Nordic Hamstring Curl",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "hamstrings": 1
+     },
+     "basis": "hypertrophy",
+     "summaryDe": "Exzentrische Kniebeugung, die die Beinbeuger deutlich wachsen lässt, vor allem Semitendinosus (+20 %) und kurzen Bizepskopf (+22 %), auch den Gracilis. Der lange Bizepskopf und der Semimembranosus wuchsen dagegen nur wenig oder nicht; Hüftstreck-Übungen ergänzen das.",
+     "sourceIds": [
+      "s5",
+      "s6"
+     ]
+    }
+   ],
+   "myths": [
+    "Mythos 'Nordics trainieren vor allem den langen Bizepskopf (Verletzungsort)': In zwei MRT-Studien wuchs der lange Bizepskopf nur wenig; Hüftstreck-Übungen wirkten dort stärker."
+   ]
+  },
+  {
+   "nameEn": "Dumbbell Romanian Deadlift",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "hamstrings": 1,
+      "glutes": 0.5,
+      "adductors": 0.5,
+      "erectors": 0.5,
+      "forearm_flex": 0.5
+     },
+     "basis": "mixed",
+     "summaryDe": "Wie das Langhantel-RDL vor allem Beinbeuger über die Hüftstreckung, mit Gesäß, Adduktoren, unterem Rücken und Griff als Helfern. Zur Kurzhantel-Variante gibt es keine eigenen Studien; die Daten stammen vom Langhantel-RDL und von Hüftstreck-Training.",
+     "sourceIds": [
+      "s7",
+      "s6"
+     ]
+    }
+   ],
+   "myths": []
+  },
+  {
+   "nameEn": "Single-Leg Romanian Deadlift",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "hamstrings": 1,
+      "glutes": 1,
+      "adductors": 0.5,
+      "forearm_flex": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Einbeinige Hüftstreckung: Beinbeuger und Gesäß des Standbeins; der mittlere Gesäßmuskel stabilisiert stark (EMG ca. 59 % MVIC für großen und mittleren Gesäßmuskel). Wachstumsstudien fehlen; die Beinbeuger-Zuordnung folgt dem beidbeinigen RDL.",
+     "sourceIds": [
+      "s16",
+      "s7"
+     ]
+    }
+   ],
+   "myths": []
+  },
+  {
+   "nameEn": "Sumo Deadlift",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "glutes": 1,
+      "quads": 0.5,
+      "hamstrings": 0.5,
+      "adductors": 0.5,
+      "erectors": 0.5,
+      "forearm_flex": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Hüftstreckung mit breitem Stand: Gesäß und Adduktoren arbeiten stark, die Vasti sind im EMG aktiver als beim klassischen Kreuzheben. Wachstumsstudien fehlen; Gewichtung aus EMG und Anatomie (der große Adduktor ist ein starker Hüftstrecker).",
+     "sourceIds": [
+      "s8",
+      "s14"
+     ]
+    }
+   ],
+   "myths": [
+    "Sumo ist kein reines 'Adduktoren-' oder 'Bein'-Heben: Im EMG ist vor allem der Quadrizeps aktiver als beim klassischen Kreuzheben; direkte Wachstumsvergleiche fehlen."
+   ]
+  },
+  {
+   "nameEn": "Trap Bar Deadlift",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "glutes": 1,
+      "quads": 0.5,
+      "hamstrings": 0.5,
+      "erectors": 0.5,
+      "forearm_flex": 0.5,
+      "adductors": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Kreuzheben mit mehr Kniebeugung: im EMG mehr Quadrizeps-, aber weniger Beinbeuger- und Rückenstrecker-Aktivität als mit der Langhantel. Wachstumsstudien fehlen.",
+     "sourceIds": [
+      "s9"
+     ]
+    }
+   ],
+   "myths": []
+  },
+  {
+   "nameEn": "Kettlebell Swing",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "glutes": 1,
+      "hamstrings": 1,
+      "erectors": 0.5,
+      "forearm_flex": 0.5
+     },
+     "basis": "emg",
+     "summaryDe": "Explosive Hüftstreckung: im EMG sind Beinbeuger (~79 % MVIC) und großer Gesäßmuskel (~75 %) sehr aktiv. Wachstumsstudien fehlen, und wegen der leichten, schnellen Wiederholungen ist der Muskelaufbau-Reiz unklar; Rückenstrecker nicht gemessen (anatomisch abgeleitet).",
+     "sourceIds": [
+      "s17"
+     ]
+    }
+   ],
+   "myths": []
+  },
+  {
+   "nameEn": "Leg Press Calf Raise",
+   "variants": [
+    {
+     "key": "default",
+     "labelDe": "Standard",
+     "labelEn": "Standard",
+     "targets": {
+      "calves": 1
+     },
+     "basis": "biomech",
+     "summaryDe": "Wadenheben mit gestrecktem Knie, mechanisch wie stehendes Wadenheben: Hauptziel ist der Gastrocnemius, der Soleus wächst weniger. Zur Beinpresse selbst gibt es keine Studien; tief in die Dehnung gehen ist laut Studien zum Wadenheben besonders wirksam.",
+     "sourceIds": [
+      "s18",
+      "s19"
+     ]
+    }
+   ],
+   "myths": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "cite": "Kubo K et al. (2019) Effects of squat training with different depths on lower limb muscle volumes. European Journal of Applied Physiology 119:1933-1942.",
+   "url": "https://link.springer.com/doi/10.1007/s00421-019-04181-y",
+   "type": "hypertrophy-MRI",
+   "finding": "Full and half squats grew knee extensors (~5%), full squats grew gluteus maximus (6.7%) and adductors (6.2%) more than half squats, while rectus femoris and hamstrings did not change."
+  },
+  {
+   "id": "s2",
+   "cite": "Plotkin DL et al. (2023) Hip thrust and back squat training elicit similar gluteus muscle hypertrophy and transfer similarly to the deadlift. Frontiers in Physiology 14:1279170.",
+   "url": "https://public-pages-files-2025.frontiersin.org/journals/physiology/articles/10.3389/fphys.2023.1279170/text",
+   "type": "hypertrophy-MRI",
+   "finding": "9 weeks in untrained adults: hip thrust and back squat produced similar growth of upper/middle/lower gluteus maximus and gluteus medius+minimus, the squat grew quadriceps and adductors more, and hamstrings showed little to no growth."
+  },
+  {
+   "id": "s3",
+   "cite": "Barbalho M et al. (2020) Back squat vs. hip thrust resistance-training programs in well-trained women. International Journal of Sports Medicine 41(5):306-310.",
+   "url": "https://lida.sport-iat.de/ta/Record/4061616?lng=en",
+   "type": "hypertrophy-US",
+   "finding": "12 weeks in trained women: gluteus maximus thickness +9.4% with back squat vs +3.7% with hip thrust, quadriceps +12.2% vs +2% (abstract only read)."
+  },
+  {
+   "id": "s4",
+   "cite": "Contreras B et al. (2015) A comparison of gluteus maximus, biceps femoris, and vastus lateralis electromyographic activity in the back squat and barbell hip thrust exercises. Journal of Applied Biomechanics 31(6):452-458.",
+   "url": "https://read.qxmd.com/read/26214739/a-comparison-of-gluteus-maximus-biceps-femoris-and-vastus-lateralis-electromyographic-activity-in-the-back-squat-and-barbell-hip-thrust-exercises",
+   "type": "EMG",
+   "finding": "At 10RM loads in 13 trained women, the hip thrust produced higher upper/lower gluteus maximus and biceps femoris EMG than the back squat, with no difference for vastus lateralis; the authors state training studies are needed."
+  },
+  {
+   "id": "s5",
+   "cite": "Maeo S et al. (2024) Hamstrings hypertrophy is specific to the training exercise: Nordic hamstring versus lengthened state eccentric training. Medicine and Science in Sports and Exercise 56(10).",
+   "url": "https://eprints.whiterose.ac.uk/id/eprint/226448/1/hamstrings_hypertrophy_is_specific_to_the_training.4.pdf",
+   "type": "hypertrophy-MRI",
+   "finding": "12 weeks of Nordic curls grew semitendinosus +20%, biceps femoris short head +22% and gracilis +30%, but biceps femoris long head only +5% and semimembranosus not significantly."
+  },
+  {
+   "id": "s6",
+   "cite": "Bourne MN et al. (2017) Impact of the Nordic hamstring and hip extension exercises on hamstring architecture and morphology: implications for injury prevention. British Journal of Sports Medicine 51(5):469.",
+   "url": "https://bjsm.bmj.com/content/51/5/469",
+   "type": "hypertrophy-MRI",
+   "finding": "10 weeks of hip-extension training increased biceps femoris long head volume more than Nordic curls, and both increased semitendinosus volume (hip extension exercise was not an RDL)."
+  },
+  {
+   "id": "s7",
+   "cite": "McAllister MJ et al. (2014) Muscle activation during various hamstring exercises. Journal of Strength and Conditioning Research 28(6):1573-1580.",
+   "url": "https://www.unboundmedicine.com/medline/citation/24149748/Muscle_activation_during_various_hamstring_exercises_",
+   "type": "EMG",
+   "finding": "Among leg curl, good morning, glute-ham raise and RDL at 85% 1RM, hamstring activity was maximized in the RDL and glute-ham raise."
+  },
+  {
+   "id": "s8",
+   "cite": "Escamilla RF et al. (2002) An electromyographic analysis of sumo and conventional style deadlifts. Medicine and Science in Sports and Exercise 34(4):682-688.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11932579/",
+   "type": "EMG",
+   "finding": "Vastus medialis, vastus lateralis and tibialis anterior EMG was greater in the sumo deadlift, medial gastrocnemius EMG greater in the conventional deadlift."
+  },
+  {
+   "id": "s9",
+   "cite": "Camara KD et al. (2016) An examination of muscle activation and power characteristics while performing the deadlift exercise with straight and hexagonal barbells. Journal of Strength and Conditioning Research 30(5):1183-1188.",
+   "url": "https://hhd.fullerton.edu/knes/_resources/pdfs/research-lab/bmep/Camara-%20An%20examination%20of.pdf",
+   "type": "EMG",
+   "finding": "The hexagonal (trap) bar produced greater vastus lateralis EMG, while the straight bar produced greater biceps femoris EMG (concentric) and erector spinae EMG (eccentric)."
+  },
+  {
+   "id": "s10",
+   "cite": "Gullett JC et al. (2009) A biomechanical comparison of back and front squats in healthy trained individuals. Journal of Strength and Conditioning Research 23(1):284-292.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19002072/",
+   "type": "EMG",
+   "finding": "Bar position did not significantly change muscle activity; the front squat had lower knee compressive forces and knee extensor moments than the back squat."
+  },
+  {
+   "id": "s11",
+   "cite": "Svensson F, Aasa U, Strong A (2022) Textile electromyography electrodes reveal differences in lower limb muscle activation during loaded squats when comparing fixed and free barbell movement paths. Frontiers in Sports and Active Living 4:1021323.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9745169/",
+   "type": "EMG",
+   "finding": "Quadriceps activation was higher with the free barbell than in the Smith machine, hamstrings differed only in single phases, and gluteus maximus did not differ."
+  },
+  {
+   "id": "s12",
+   "cite": "Joseph L et al. (2020) Activity of trunk and lower extremity musculature: comparison between parallel back squats and belt squats. Journal of Human Kinetics 72.",
+   "url": "https://johk.pl/?p=5520",
+   "type": "EMG",
+   "finding": "Compared with the back squat, the belt squat showed lower lumbar erector, gluteus maximus, gluteus medius and abdominal EMG, with similar quadriceps, hamstring and plantar flexor demands."
+  },
+  {
+   "id": "s13",
+   "cite": "Mausehund L, Skard AE, Krosshaug T (2019) Muscle activation in unilateral barbell exercises: implications for strength training and rehabilitation. Journal of Strength and Conditioning Research 33(Suppl 1):S85-S94.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29870422/",
+   "type": "EMG",
+   "finding": "Gluteus maximus and vastus lateralis EMG did not differ between split squat, single-leg squat and rear-foot-elevated split squat; the rear-foot-elevated split squat had higher biceps femoris EMG and hamstring-to-quadriceps ratio."
+  },
+  {
+   "id": "s14",
+   "cite": "Krause Neto W et al. (2020) Gluteus maximus activation during common strength and hypertrophy exercises: a systematic review. Journal of Sports Science and Medicine 19(1):195-203.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7039033",
+   "type": "review",
+   "finding": "Step-up variations showed the highest gluteus maximus EMG; loaded bilateral exercises (hip thrust, squat, deadlift, lunge) also reached >60% MVIC, but normalization differences limit comparisons."
+  },
+  {
+   "id": "s15",
+   "cite": "Escamilla RF et al. (2025) Effects of step length and stride variation during forward lunges on lower-extremity muscle activity. Journal of Functional Morphology and Kinesiology 10(1):42.",
+   "url": "https://mdpi.com/2411-5142/10/1/42",
+   "type": "EMG",
+   "finding": "Loaded forward lunges produced high to very high quadriceps and gluteus maximus/medius EMG; a long step increased gluteus maximus, hamstring and adductor activity."
+  },
+  {
+   "id": "s16",
+   "cite": "Distefano LJ et al. (2009) Gluteal muscle activation during common therapeutic exercises. Journal of Orthopaedic and Sports Physical Therapy 39(7):532-540.",
+   "url": "https://read.qxmd.com/read/19574661/gluteal-muscle-activation-during-common-therapeutic-exercises",
+   "type": "EMG",
+   "finding": "Side-lying hip abduction produced the highest gluteus medius EMG (81% MVIC); the single-limb deadlift reached ~59% MVIC for both gluteus medius and maximus (abstract only read)."
+  },
+  {
+   "id": "s17",
+   "cite": "Van Gelder LH et al. (2015) EMG analysis and sagittal plane kinematics of the two-handed and single-handed kettlebell swing: a descriptive study. International Journal of Sports Physical Therapy 10(6):811-826.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4637916",
+   "type": "EMG",
+   "finding": "During kettlebell swings, biceps femoris averaged ~79% MVIC, gluteus maximus ~75% and gluteus medius ~55%; erector spinae was not measured."
+  },
+  {
+   "id": "s18",
+   "cite": "Kinoshita M et al. (2023) Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training. Frontiers in Physiology 14:1272106.",
+   "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2023.1272106/full",
+   "type": "hypertrophy-MRI",
+   "finding": "12 weeks standing vs seated calf raises: gastrocnemius grew 9-12% vs ~1% (n.s.), soleus 2.1% vs 2.9% (no difference), whole triceps surae 5.6% vs 2.1%."
+  },
+  {
+   "id": "s19",
+   "cite": "Kassiano W et al. (2023) Greater gastrocnemius muscle hypertrophy after partial range of motion training performed at long muscle lengths. Journal of Strength and Conditioning Research.",
+   "url": "https://read.qxmd.com/read/37015016/greater-gastrocnemius-muscle-hypertrophy-after-partial-range-of-motion-training-performed-at-long-muscle-lengths",
+   "type": "hypertrophy-US",
+   "finding": "Calf raises in the stretched (initial) half of the ROM grew medial gastrocnemius ~15% vs ~7% full ROM and ~3% final ROM."
+  },
+  {
+   "id": "s20",
+   "cite": "Kinoshita M et al. (2026) Hypertrophic effects of single- versus multi-joint exercise: a direct comparison between knee extension and leg press. Medicine and Science in Sports and Exercise (ahead of print).",
+   "url": "https://www.fisiologiadelejercicio.com/wp-content/uploads/2026/02/hypertrophic_effects_of_single__versus_multi_joint.1002-1.pdf",
+   "type": "hypertrophy-MRI",
+   "finding": "12-week within-subject study: rectus femoris grew +13.2% with knee extension vs +1.1% (n.s.) with leg press, while all vasti grew similarly (~4-7%) with both."
+  },
+  {
+   "id": "s21",
+   "cite": "Ema R et al. (2016) Unique activation of the quadriceps femoris during single- and multi-joint exercises. European Journal of Applied Physiology 116(5).",
+   "url": "https://www.springermedicine.com/unique-activation-of-the-quadriceps-femoris-during-single-and-mu/21072252",
+   "type": "EMG",
+   "finding": "Rectus femoris activation was higher in knee extension than leg press and fell when hip extension torque was added, whereas vasti activation did not differ."
+  },
+  {
+   "id": "s22",
+   "cite": "Alonso-Calvete A et al. (2021) Effects of Copenhagen adduction exercise on the architectural characteristics of adductors in U-17 male soccer players: a randomized controlled trial. International Journal of Environmental Research and Public Health 18(24):12956.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8701296/",
+   "type": "hypertrophy-US",
+   "finding": "8 weeks of Copenhagen adduction (n=6) did not increase adductor longus thickness more than regular training alone (n=6); very small sample."
+  },
+  {
+   "id": "s23",
+   "cite": "Farias AM et al. (2026) Not all hip abductions are equal: the 45° paradox between gluteus medius and tensor fasciae latae. Research Square preprint (not peer-reviewed), doi:10.21203/rs.3.rs-8523653/v1.",
+   "url": "https://www.researchsquare.com/article/rs-8523653/latest",
+   "type": "EMG",
+   "finding": "Seated machine hip abduction (n=14): gluteus medius EMG was higher at 45° than 135° hip flexion, while the gluteus medius:TFL ratio was highest at 135°; gluteus maximus was not measured."
+  }
+ ]
+}
