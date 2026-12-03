@@ -37,7 +37,7 @@ const de = {
   history: 'Verlauf', allWorkouts: 'Alle Trainings', noWorkouts: 'Noch keine abgeschlossenen Trainings.', edit: 'Bearbeiten',
   deleteWorkout: 'Training löschen', confirmDeleteWorkout: 'Training wirklich löschen? Alle Sätze gehen verloren.',
   editHint: 'Änderungen werden sofort gespeichert. Nur abgehakte Sätze (✓) zählen in Statistik und Rekorden.',
-  searchHint: 'z. B. Scott, Kabel Bizeps, Latissimus', allEquipment: 'Alle Geräte', hitsDirectly: 'trifft direkt', searchAll: 'Suche in allen',
+  searchHint: 'z. B. Preacher, Kabel Bizeps, Latissimus', allEquipment: 'Alle Geräte', hitsDirectly: 'trifft direkt', searchAll: 'Suche in allen',
   similar: 'Ähnliches Muskelprofil',
   trains: 'Trainiert', muscleDetail: 'Muskeln im Detail', periods: { week: 'Diese Woche', '7d': '7 Tage', month: 'Monat', '30d': '30 Tage' } as Record<string, string>, perWeek: 'pro Woche', whereFrom: 'Woher die Sätze kommen', direct: 'direkt', indirect: 'unterstützend',
   countingNote: 'Ein Satz zählt 1 für direkt trainierte Muskeln und 0,5 für unterstützende.', countingSource: 'Zählweise nach Pelland et al. 2024',

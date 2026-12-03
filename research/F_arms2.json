@@ -13,7 +13,7 @@
       "brachioradialis": 0.5
      },
      "basis": "mixed",
-     "summaryDe": "Trainiert Bizeps und Brachialis gleichwertig, Brachioradialis als Helfer; Scottcurls belasten vor allem die gestreckte Position und haben Wachstum distal bzw. im ganzen Oberarm gezeigt. Der halb-proniert Griff der SZ-Stange verkleinert theoretisch den Bizeps-Hebel etwas zugunsten Brachialis/Brachioradialis, aber im Stehen-Curl-Vergleich (Marcolin 2018) gab es keinen messbaren EMG-Unterschied zur geraden Stange – daher gleiche Zuordnung.",
+     "summaryDe": "Trainiert Bizeps und Brachialis gleichwertig, Brachioradialis als Helfer; Preacher Curls belasten vor allem die gestreckte Position und haben Wachstum distal bzw. im ganzen Oberarm gezeigt. Der halb-proniert Griff der SZ-Stange verkleinert theoretisch den Bizeps-Hebel etwas zugunsten Brachialis/Brachioradialis, aber im Stehen-Curl-Vergleich (Marcolin 2018) gab es keinen messbaren EMG-Unterschied zur geraden Stange – daher gleiche Zuordnung.",
      "sourceIds": [
       "s13",
       "s5",
@@ -46,7 +46,7 @@
     }
    ],
    "myths": [
-    "Mythos 'Scottcurls trainieren nur den kurzen Bizepskopf': Studien messen Regionen (proximal/distal), nicht Köpfe; Preacher und Bayesian Curls wuchsen im direkten Vergleich gleich (Attarieh 2025).",
+    "Mythos 'Preacher Curls trainieren nur den kurzen Bizepskopf': Studien messen Regionen (proximal/distal), nicht Köpfe; Preacher und Bayesian Curls wuchsen im direkten Vergleich gleich (Attarieh 2025).",
     "SZ- vs. gerade Stange ist laut EMG eher eine Komfortfrage als eine Frage der Muskelauswahl (Marcolin 2018, nur stehende Curls)."
    ]
   },
@@ -55,7 +55,7 @@
    "variants": [
     {
      "key": "default",
-     "labelDe": "Einarmig an der Scottbank",
+     "labelDe": "Einarmig an der Preacher-Bank",
      "labelEn": "One-arm on preacher bench",
      "targets": {
       "biceps": 1,
@@ -63,7 +63,7 @@
       "brachioradialis": 0.5
      },
      "basis": "hypertrophy",
-     "summaryDe": "Einarmige Kurzhantel-Scottcurls belasten Bizeps und Brachialis vor allem nahe der Streckung; einarmige Scottcurl-Studien zeigten Dickenzuwachs von Bizeps und Brachialis, besonders distal bei Training im gestreckten Bereich. Brachioradialis hilft mit.",
+     "summaryDe": "Einarmige Kurzhantel-Preacher Curls belasten Bizeps und Brachialis vor allem nahe der Streckung; einarmige Preacher Curl-Studien zeigten Dickenzuwachs von Bizeps und Brachialis, besonders distal bei Training im gestreckten Bereich. Brachioradialis hilft mit.",
      "sourceIds": [
       "s14",
       "s13",
@@ -73,7 +73,7 @@
     }
    ],
    "myths": [
-    "Laut EMG (Oliveira 2009) ist der Bizeps beim Scottcurl nur im unteren, gestreckten Bereich stark gefordert; oben (Arm gebeugt) fällt die Spannung ab – die Gewichtung oben bringt wenig."
+    "Laut EMG (Oliveira 2009) ist der Bizeps beim Preacher Curl nur im unteren, gestreckten Bereich stark gefordert; oben (Arm gebeugt) fällt die Spannung ab – die Gewichtung oben bringt wenig."
    ]
   },
   {
@@ -111,7 +111,7 @@
       "brachioradialis": 0.5
      },
      "basis": "hypertrophy",
-     "summaryDe": "Durch den nach hinten gestreckten Arm ist der Bizeps-Langkopf gedehnt; Bizeps und Brachialis primär. Wachstumsstudien sind gemischt: bei Frauen eher proximales Wachstum (Kassiano 2025) bzw. kein signifikantes (Zabaleta-Korta 2023); der verwandte Bayesian Curl wuchs gleich wie Scottcurls.",
+     "summaryDe": "Durch den nach hinten gestreckten Arm ist der Bizeps-Langkopf gedehnt; Bizeps und Brachialis primär. Wachstumsstudien sind gemischt: bei Frauen eher proximales Wachstum (Kassiano 2025) bzw. kein signifikantes (Zabaleta-Korta 2023); der verwandte Bayesian Curl wuchs gleich wie Preacher Curls.",
      "sourceIds": [
       "s6",
       "s12",
@@ -159,14 +159,14 @@
       "brachioradialis": 0.5
      },
      "basis": "hypertrophy",
-     "summaryDe": "Kabelcurl mit dem Rücken zum Kabel, Arm hinter dem Körper (Schulter gestreckt): Bizeps (alle Regionen) und Brachialis wuchsen in einer 10-Wochen-Studie deutlich – aber nicht mehr als bei Kabel-Scottcurls.",
+     "summaryDe": "Kabelcurl mit dem Rücken zum Kabel, Arm hinter dem Körper (Schulter gestreckt): Bizeps (alle Regionen) und Brachialis wuchsen in einer 10-Wochen-Studie deutlich – aber nicht mehr als bei Kabel-Preacher Curls.",
      "sourceIds": [
       "s13"
      ]
     }
    ],
    "myths": [
-    "Bayesian Curls sind nicht nachweislich besser als Scottcurls: gleiches Wachstum und gleiche Kraftzuwächse bei gleichem Widerstandsprofil (Attarieh 2025)."
+    "Bayesian Curls sind nicht nachweislich besser als Preacher Curls: gleiches Wachstum und gleiche Kraftzuwächse bei gleichem Widerstandsprofil (Attarieh 2025)."
    ]
   },
   {
@@ -182,7 +182,7 @@
       "brachioradialis": 0.5
      },
      "basis": "biomech",
-     "summaryDe": "Keine direkte Wachstumsstudie; mechanisch ähnlich einem einarmigen Scottcurl (Oberarm abgestützt, Schulter leicht gebeugt). Daher Bizeps und Brachialis primär, Brachioradialis als Helfer.",
+     "summaryDe": "Keine direkte Wachstumsstudie; mechanisch ähnlich einem einarmigen Preacher Curl (Oberarm abgestützt, Schulter leicht gebeugt). Daher Bizeps und Brachialis primär, Brachioradialis als Helfer.",
      "sourceIds": [
       "s11",
       "s14",
@@ -204,7 +204,7 @@
       "brachioradialis": 0.5
      },
      "basis": "biomech",
-     "summaryDe": "Keine direkte Studie; bauchlings auf der Schrägbank hängt der Arm senkrecht, Schulter gebeugt wie beim Scott-/Konzentrationscurl, die größte Last liegt aber bei ~90° Ellbogenbeugung. Bizeps und Brachialis primär, Brachioradialis als Helfer.",
+     "summaryDe": "Keine direkte Studie; bauchlings auf der Schrägbank hängt der Arm senkrecht, Schulter gebeugt wie beim Preacher- oder Konzentrationscurl, die größte Last liegt aber bei ~90° Ellbogenbeugung. Bizeps und Brachialis primär, Brachioradialis als Helfer.",
      "sourceIds": [
       "s11",
       "s15"

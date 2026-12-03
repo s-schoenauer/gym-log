@@ -422,7 +422,7 @@
    "variants": [
     {
      "key": "default",
-     "labelDe": "Bizepsmaschine (Scott-/Preacher-Art)",
+     "labelDe": "Bizepsmaschine (Preacher-Art)",
      "labelEn": "Biceps curl machine (preacher-style)",
      "targets": {
       "biceps": 1,

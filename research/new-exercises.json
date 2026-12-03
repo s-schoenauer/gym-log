@@ -47,8 +47,8 @@
  ["Frontheben Hantelscheibe","Plate Front Raise","shoulders","other","weight",5],
  ["Y-Raise Kabel","Cable Y-Raise","shoulders","cable","weight",2.5],
 
- ["Scottcurls LH","Barbell Preacher Curl","arms","barbell","weight",2.5],
- ["Scottcurls KH","Dumbbell Preacher Curl","arms","dumbbell","perHand",2],
+ ["Preacher Curls LH","Barbell Preacher Curl","arms","barbell","weight",2.5],
+ ["Preacher Curls KH","Dumbbell Preacher Curl","arms","dumbbell","perHand",2],
  ["SZ-Curls","EZ-Bar Curl","arms","barbell","weight",2.5],
  ["Schrägbankcurls KH","Incline Dumbbell Curl","arms","dumbbell","perHand",2],
  ["Kabelcurls","Cable Curl","arms","cable","weight",2.5],

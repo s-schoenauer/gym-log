@@ -95,6 +95,8 @@ export async function seedIfEmpty() {
  * Adds library exercises that are missing in this database (e.g. exercises added in an app update).
  * Matches by library key, so renamed or user-edited exercises are never duplicated.
  */
+const RENAMED_DE: Record<string, string> = { 'Scottcurls LH': 'Preacher Curls LH', 'Scottcurls KH': 'Preacher Curls KH' };
+
 export async function syncLibrary() {
   await db.transaction('rw', db.exercises, async () => {
     const have = new Set((await db.exercises.toArray()).map((e) => e.key ?? slug(e.nameEn)));
@@ -106,5 +108,8 @@ export async function syncLibrary() {
       have.add(key);
     }
     if (add.length) await db.exercises.bulkAdd(add);
+    // renamed library names: only if the user has not changed the name themselves
+    const now = Date.now();
+    await db.exercises.filter((e) => !e.isCustom && e.nameDe in RENAMED_DE).modify((e) => { e.nameDe = RENAMED_DE[e.nameDe]; e.updatedAt = now; });
   });
 }
