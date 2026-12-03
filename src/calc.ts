@@ -126,13 +126,13 @@ export function heatmap(d: Data, weeks = 12) {
 
 /** Best set per finished workout for one exercise, oldest first, with its context. */
 export function exerciseHistory(d: Data, exerciseId: string) {
-  const out: { ts: number; set: WorkoutSet; ctx: string }[] = [];
+  const out: { ts: number; set: WorkoutSet; ctx: string; workoutId: string }[] = [];
   for (const w of d.workouts) {
     if (!w.finishedAt) continue;
     for (const we of exercisesOf(d, w.id)) {
       if (we.exerciseId !== exerciseId) continue;
       const b = bestSet(doneSets(d, we.id));
-      if (b) out.push({ ts: w.startedAt, set: b, ctx: contextOfWe(d, we) });
+      if (b) out.push({ ts: w.startedAt, set: b, ctx: contextOfWe(d, we), workoutId: w.id });
     }
   }
   return out;

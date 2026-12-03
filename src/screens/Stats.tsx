@@ -2,7 +2,7 @@ import type { Data } from '../repo';
 import { dayKey } from '../day';
 import { heatmap, exerciseHistory, bestSet } from '../calc';
 import { MuscleDetail } from './MuscleDetail';
-import { useT, exName, num, shortDate, ctxLabel } from '../i18n';
+import { useT, exName, num, shortDate, ctxLabel, setText } from '../i18n';
 import { go } from '../App';
 
 
@@ -109,12 +109,22 @@ export function Stats({ d, q }: { d: Data; q: URLSearchParams }) {
         <svg width="100%" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`${exName(e, lang)}: ${num(lo, lang)} → ${num(vals[vals.length - 1], lang)} ${unit}`}>
           <line x1="0" y1={H - 1} x2={W} y2={H - 1} stroke="#262626" />
           {h.length > 1 && <polyline points={pts} fill="none" stroke="#fff" strokeWidth="3" strokeLinejoin="round" strokeLinecap="round" />}
+          {vals.map((v, i) => i < vals.length - 1 && <circle key={i} cx={X(i)} cy={Y(v)} r="4" fill="#fff" />)}
           <circle cx={X(h.length - 1)} cy={Y(vals[vals.length - 1])} r="6" fill="var(--accent)" />
         </svg>
         <div className="between cond" style={{ fontSize: 13, fontWeight: 700, letterSpacing: 1.5, color: 'var(--dim)', textTransform: 'uppercase' }}>
           <span>{shortDate(h[0].ts, lang)}</span>
           <span>{num(lo, lang)}–{num(hi, lang)} {unit}</span>
           <span>{shortDate(h[h.length - 1].ts, lang)}</span>
+        </div>
+        <span className="small muted">{t.sessionsN(h.length)}</span>
+        <div className="list">
+          {[...h].reverse().slice(0, 8).map((x) => (
+            <a key={x.workoutId} href={`#/session/${x.workoutId}`} className="item" style={{ textDecoration: 'none', padding: '6px 0', minHeight: 44 }}>
+              <span className="grow sub">{shortDate(x.ts, lang)}</span>
+              <span className="val">{setText(x.set, e.loadType, lang)}</span>
+            </a>
+          ))}
         </div>
       </>
     );
