@@ -1,5 +1,6 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { trainingDate, dateKey, dayKey } from './day';
+import { dicts } from './i18n';
 import {
   db, base, uuid7, type Exercise, type Plan, type PlanItem, type Workout, type WorkoutExercise,
   type WorkoutSet, type ExtraLog, type ExtraKind, type Settings, type Muscle, type Equipment, type LoadType
@@ -388,10 +389,47 @@ export async function setLanguage(language: 'de' | 'en') {
 
 const TABLES = ['exercises', 'plans', 'planItems', 'workouts', 'workoutExercises', 'sets', 'extraLogs', 'settings'] as const;
 
+/** Local view preferences (not in the database) – included so a backup really holds everything. */
+const PREF_KEYS = ['gymlog.musclePeriod', 'gymlog.muscleWeighted'];
+const readPrefs = () => {
+  const out: Record<string, string> = {};
+  try { for (const k of PREF_KEYS) { const v = localStorage.getItem(k); if (v !== null) out[k] = v; } } catch { /* storage blocked */ }
+  return out;
+};
+
+/** Complete backup: every table, every row (incl. deleted ones, for a later server sync), plus view preferences. */
 export async function exportJson() {
-  const out: Record<string, unknown> = { app: 'gymlog', version: 1, exportedAt: new Date().toISOString() };
+  const out: Record<string, unknown> = { app: 'gymlog', version: 1, dbVersion: db.verno, exportedAt: new Date().toISOString(), prefs: readPrefs() };
   for (const t of TABLES) out[t] = await db.table(t).toArray();
-  return JSON.stringify(out);
+  return JSON.stringify(out, null, 1);
+}
+
+/** Readable table of every logged set and ticked extra, for Excel / Numbers. Deleted rows are left out. */
+export async function exportCsv(lang: 'de' | 'en') {
+  const de = lang === 'de';
+  const [ex, ws, wes, sets, extras] = await Promise.all([db.exercises.toArray(), db.workouts.toArray(), db.workoutExercises.toArray(), db.sets.toArray(), db.extraLogs.toArray()]);
+  const live = <T extends { deletedAt: number | null }>(a: T[]) => a.filter((x) => x.deletedAt === null);
+  const exById = new Map(ex.map((e) => [e.id, e]));
+  const weById = new Map(live(wes).map((w) => [w.id, w]));
+  const wById = new Map(live(ws).map((w) => [w.id, w]));
+  const sep = de ? ';' : ',';
+  const n = (v: number) => (de ? String(v).replace('.', ',') : String(v));
+  const time = (ts: number | null) => (ts ? new Date(ts).toLocaleString(de ? 'de-DE' : 'en-GB') : '');
+  const cell = (v: string | number) => { const s = String(v); return s.includes(sep) || /["\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
+  const head = de
+    ? ['Trainingstag', 'Start', 'Ende', 'Training', 'Übung', 'Exercise', 'Supersatz mit', 'Satz', 'kg', 'Wdh', 'Abgehakt', 'Übungsnotiz', 'Trainingsnotiz']
+    : ['Training day', 'Start', 'End', 'Workout', 'Übung', 'Exercise', 'Superset with', 'Set', 'kg', 'Reps', 'Done', 'Exercise note', 'Workout note'];
+  const rows: { sort: string; cells: (string | number)[] }[] = [];
+  for (const s of live(sets)) {
+    const we = weById.get(s.workoutExerciseId); const w = we && wById.get(we.workoutId); if (!we || !w) continue;
+    const e = exById.get(we.exerciseId);
+    const partners = we.supersetId ? [...weById.values()].filter((o) => o.workoutId === w.id && o.supersetId === we.supersetId && o.id !== we.id).map((o) => exById.get(o.exerciseId)?.[de ? 'nameDe' : 'nameEn'] ?? '').join(' + ') : '';
+    rows.push({ sort: `${dayKey(w.startedAt)}-${w.startedAt.toString().padStart(15, '0')}-${String(we.sortOrder).padStart(4, '0')}-${String(s.position).padStart(3, '0')}`,
+      cells: [dayKey(w.startedAt), time(w.startedAt), time(w.finishedAt), w.planName, e?.nameDe ?? '', e?.nameEn ?? '', partners, s.position + 1, n(s.weightKg), s.reps, s.done ? (de ? 'ja' : 'yes') : (de ? 'nein' : 'no'), we.note, w.note] });
+  }
+  for (const x of live(extras)) rows.push({ sort: `${x.date}-z`, cells: [x.date, '', '', 'Extra', dicts.de.extrasL[x.kind], dicts.en.extrasL[x.kind], '', '', '', '', de ? 'ja' : 'yes', '', ''] });
+  rows.sort((a, b) => a.sort.localeCompare(b.sort));
+  return '\uFEFF' + [head, ...rows.map((r) => r.cells)].map((r) => r.map(cell).join(sep)).join('\r\n');
 }
 
 export async function importJson(text: string) {
@@ -403,4 +441,5 @@ export async function importJson(text: string) {
       if (Array.isArray(data[t])) await db.table(t).bulkAdd(data[t]);
     }
   });
+  try { for (const [k, v] of Object.entries(data.prefs ?? {})) if (PREF_KEYS.includes(k) && typeof v === 'string') localStorage.setItem(k, v); } catch { /* storage blocked */ }
 }
